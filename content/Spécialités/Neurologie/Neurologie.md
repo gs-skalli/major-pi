@@ -1,16 +1,16 @@
 ---
 publish: true
 created: 2026-08-11T22:49:16.553Z
-modified: 2026-11-25T05:29:01.320Z
+modified: 2026-12-20T12:26:33.118Z
 ---
 ### 📗 Bases Fondamentales:
 - [[Système Nerveux]]
-- [[Spécialités/Neurologie/Système Nerveux Central]]
+- [[Système Nerveux Central]]
 - [[Système Nerveux Périphérique]]
 - [[Neurone]]
 ### 🦴 Anatomie Morphologique:
-- [[Spécialités/Neurologie/Neurocrâne]]
-- [[Spécialités/Neurologie/Nerfs crâniens]]
+- [[Neurocrâne]]
+- [[Nerfs crâniens]]
 - [[Moelle épinière]]
 ### 🔬 Anatomie Fonctionnelle:
 - 

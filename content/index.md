@@ -1,13 +1,44 @@
 ---
 publish: true
-title: Bienvenue sur mon site
+title: Major PI
 created: 2026-12-19T13:44:00.835Z
-modified: 2026-12-20T11:29:12.937Z
+modified: 2026-12-20T12:47:00.452Z
 ---
 
+بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+Bienvenue sur la page d’accueil de mon site.
+Il regroupe l’intégralité des notes que j’ai prise durant mon long trajet sur la voie de la médecine.
+En espérant qu’elles peuvent aider un maximum de personnes.
+Cordialement,
 
-Ceci est la page d'accueil de mon jardin numérique.
-![[Ressources/Attachements/tobey.png]]
+Ghali Skalli.
 
-- [[Roadmap Neuro.canvas|Roadmap Neurologie]]
-- [[Dashboard.canvas|Dashboard]]
+---
+# 📖 Comment utiliser le site ?
+Vous pouvez naviguer le site à l’aide des outils des **barres latérales**:
+- **Recherche**: vous pouvez rechercher des notes par **titre**, **tags** (spécialité, semestre, etc…), ou contenu (mot clés)
+- **Navigateur de fichier**: les notes sont organisées par **dossier**, chacun correspondant à une **spécialité**(neurologie, ophtalmologie, etc…)
+- **Roadmaps**: j’ai crée – pour certains sujets, spécialité ou semestre – des feuilles de routes, qui vous permettes d’accéder rapidement à toute les notes associées, et dans un ordre qui facilite au mieux l’apprentissage.
+- **Graph View**: c’est une “carte” interactive qui relie les notes selon leurs liens internes. Elle permet de repérer facilement les thématiques, idées, et notes associées.
+- **Table des Matières**: aperçu du plan de chaque fiche, permet de naviguer au sein de la fiche.
+
+Chaque **fiche** est organisée par:
+- **Titre**, ex: “Cerveau”, “Hypertension Intra Crânienne” etc…
+- **Tags**: spécialité, semestre, module, idée, auteur etc…
+- **Dossier**: par **spécialité** ou thématique. Les ressources utilisées (schéma, image, etc…) sont trouvables dans le dossier **Ressource**.
+Les fiches en cours de “traitement” (sans tags, incomplète, etc…) sont quand même trouvable dans le dossier **Inbox**.
+# 🎲 Quelques notes pour commencer
+- [[Roadmap S3]]
+# 🗃️ Liens Utiles
+- [[Medical Ressources]]: Ressources, liens, livres, drives etc…
+# ✅ Progression
+```tasks
+path includes Cursus
+sort by description
+hide backlink
+hide toolbar
+hide task count
+hide edit button
+```
+2 / 8 complétées — 25%
+

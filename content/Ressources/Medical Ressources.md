@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-08-11T22:49:16.568Z
-modified: 2026-12-06T13:39:07.942Z
+modified: 2026-12-20T12:46:36.187Z
 ---
 ## 🎥 Chaînes Youtube:
 - Ninja Nerd
@@ -12,8 +12,12 @@ modified: 2026-12-06T13:39:07.942Z
 - [USMLE Materials](https://usmlematerials.net/last-uploads/)
 ## 🦴 Anatomie:
 - [Collection Médicales (Atlas, Grays, etc...)](https://drive.google.com/drive/folders/115MIcnbOCVfi21qEjAWZp5r-3R1bAjEW?usp=drive_link)
-- [Human Atlas Anatomy 3d for Windows](http://www.mediafire.com/file/vhosdcbxoq81d2x/Human.Anatomy.Atlas_7.4.01_DVT.exe/file)
 - [Livres](https://drive.google.com/drive/folders/1bnIZv0Z_0rkYTW7e0No35RpCxJMwu9En)
+- [Human Atlas Anatomy 3d for Windows](http://www.mediafire.com/file/vhosdcbxoq81d2x/Human.Anatomy.Atlas_7.4.01_DVT.exe/file)
+- [Easy Anat](https://easyanat.com/) : Vues 3D, Radio/Scanner, Anatomie fonctionnelle, Coupes etc… Site très complet pour apprendre l’anatomie et la pathologie
+- [Anatomie-Humaine.com](https://www.anatomie-humaine.com/): Illustrations d’anatomie
+## 🧠 Neurologie
+- [Le cerveau à tous les niveaux](https://www.lecerveau.ca/) : Excellent site expliquant (avec des schémas) le fonctionnement du cerveau « à tous les niveaux » (débutant, intermédiaire etc… et cérébral, cellulaire etc…)
 - [Neurotorium](https://neurotorium.org/): Atlas 3d de Neuroanatomie
 - [Chapitre 1 : Anatomie descriptive et fonctionnelle | www.cen-neurologie.fr](https://www.cen-neurologie.fr/premier-cycle/les-fondamentaux-de-la-pathologie-neurologique/notions-fondamentales/chapitre-1-anatomie-descriptive-et-fonctionnelle)
 - [Atlas anatomique et photographique du cerveau](https://books.openedition.org/pup/81727): livre, dissection de l’[[Encéphale]]

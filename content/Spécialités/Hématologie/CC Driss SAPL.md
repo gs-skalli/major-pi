@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-08-16T15:33:36.983Z
-modified: 2026-11-15T15:21:11.147Z
+modified: 2026-12-20T11:59:38.300Z
 tags:
   - SAPL
   - thrombose
@@ -18,4 +18,4 @@ tags:
 - Légère rougeur et douleur sur le mollet droit. Examen clinique: mollet souple légèrement plus tendu que le gauche, tension normale → Préscription [[Echographie Doppler]].
 - Echo Doppler: **Veine saphène externe droite**, siège d'un matériel échogène non compressible sous la sonde = **Phlébite superficielle**. Le reste des axes veineux du membre inférieur droit sont libres. La VCI et la veine iliaque droite sont libres.
 ![[Ressources/Attachements/echodoppler_driss.png]]
-- Le patient a été diagnostiqué d’un **phlébite** au mollet droit sur la veine saphène externe → administration d’[[héparine]] (Lovenox) +12 mg de warfarine le soir même.
+- Le patient a été diagnostiqué d’un **phlébite** au mollet droit sur la veine saphène externe → administration d’[[Héparine]] (Lovenox) +12 mg de warfarine le soir même.

@@ -5,14 +5,14 @@ aliases:
   - système orthosympathique
   - système sympathique
 created: 2026-10-17T13:43:08.252Z
-modified: 2026-12-16T17:18:43.196Z
+modified: 2026-12-20T11:59:38.416Z
 tags:
   - neuro
   - anatomie
 ---
 
 Le SN **sympathique** ou orthosympathique ou **adrénergique**, est fait partie du SNA: c’est le système de l’**alerte**.
-Son principal [[Neurotransmetteurs|NT]] est la [[noradrénaline]].
+Son principal [[Neurotransmetteurs|NT]] est la [[Noradrénaline]].
 # Anatomie
 ![[Ressources/Attachements/Pasted image 20261017145228.png|696]]
 
@@ -39,7 +39,7 @@ Le mécanisme repose sur la transmission [[Neurone|synaptique]] électrique rapi
 ## A. Le mécanisme synaptique
 1. **L'influx nerveux** part de la moelle épinière et se propage le long du neurone préganglionnaire.
 2. Au niveau du ganglion, ce neurone libère de l'[[Acétylcholine]] qui se fixe sur les récepteurs **nicotiniques** du second neurone.
-3. Le neurone post-ganglionnaire propage le signal électrique jusqu'à l'organe cible et libère de la [[noradrénaline]] dans la fente synaptique.
+3. Le neurone post-ganglionnaire propage le signal électrique jusqu'à l'organe cible et libère de la [[Noradrénaline]] dans la fente synaptique.
 ## B. Récepteurs et Spécificité
 L'effet est spécifique du **récepteur adrénergique** présent sur l'organe cible :
 
@@ -51,7 +51,7 @@ L'effet est spécifique du **récepteur adrénergique** présent sur l'organe ci
 | $\beta _{3}$      | Tissu adipeux                               | Lipolyse (destruction des graisses pour l'énergie)          |
 
 ## Amplification hormonale (L'axe médullosurrénale)
-En parallèle des synapses, le système sympathique stimule directement la [[Glande Surrénale|glande médullosurrénale]]: Celle-ci déverse massivement de l'[[adrénaline]] (80%) et de la **noradrénaline** (20%) directement dans la **circulation sanguine**. 
+En parallèle des synapses, le système sympathique stimule directement la [[Glande Surrénale|glande médullosurrénale]]: Celle-ci déverse massivement de l'[[Adrénaline]] (80%) et de la **noradrénaline** (20%) directement dans la **circulation sanguine**. 
 $\implies$Ces hormones agissent partout dans le corps pour **prolonger** et **intensifier** la réponse de stress, même là où les nerfs sympathiques ne se rendent pas directement.
 # Rôles principaux
 - **Système cardiovasculaire :** Tachycardie (effet [[Chronotrope]] **+**) et augmentation de la force des contractions du cœur ([[Inotrope]] **+**) = $P_A \nearrow$.

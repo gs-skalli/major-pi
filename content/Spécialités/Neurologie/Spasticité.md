@@ -3,7 +3,7 @@ publish: true
 aliases:
   - hypertonie spastique
 created: 2026-10-14T20:23:55.831Z
-modified: 2026-11-25T17:20:40.833Z
+modified: 2026-12-20T11:59:38.369Z
 tags:
   - neuro
   - patho
@@ -13,7 +13,7 @@ La **spasticité** est un trouble moteur caractérisé par une raideur musculair
 
 Causes principales:
 - Accident vasculaire cérébral (AVC)
-- [[Sclérose en plaques]] (SEP)
+- [[Sclérose en Plaques]] (SEP)
 - Lésions de la moelle épinière (traumatismes)
 - Paralysie cérébrale
 - Traumatismes crâniens ou tumeurs
