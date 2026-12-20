@@ -1,9 +1,13 @@
 ---
+publish: true
+created: 2026-09-27T18:36:12.116Z
+modified: 2026-11-15T15:21:19.262Z
 tags:
   - choc
   - cardio
   - urgence
 ---
+
 Le choc **obstructif** est une type de [[choc]] secondaire à la présence d’un **obstacle** le long du système cardio-vasculaire.
 
 Elle peut être causé par:
@@ -47,10 +51,10 @@ $\implies P_A\searrow$ quand la vasoconstriction **n’est plus suffisante** pou
 
 - Dans une embolie pulmonaire, la **pression de remplissage** du cœur droit est **augmentée**, puisque l’artère pulmonaire est “bouchée”
 - La pression de remplissage gauche est diminuée voire normale
-![[echo_cardiaque_ep.png|567]]
+![[Ressources/Attachements/echo_cardiaque_ep.png|567]]
 ## 2. Tamponnade Cardiaque
 Le choc obstructif par tamponnade est provoqué par un épanchement du péricarde qui comprime le cœur.
-![[echo_cardique_tamponnade.png|561]]
+![[Ressources/Attachements/echo_cardique_tamponnade.png|561]]
 
 > [!info]- Point Clinique: Tuberculose
 > L’épanchement péricardique peut être secondaire à une **tuberculose**, et donc du liquide inflammatoire dans le péricarde. 

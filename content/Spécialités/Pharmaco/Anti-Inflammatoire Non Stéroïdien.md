@@ -1,10 +1,14 @@
 ---
+publish: true
 aliases:
   - AINS
+created: 2026-09-24T16:02:08.221Z
+modified: 2026-11-15T15:21:17.941Z
 tags:
   - inflam
   - drugs
 ---
+
 AINS chez sujet diabétique/HTA = nécrose papillaire
 AINS inhibe prostaglandines VasoD et empêche autoregulation renale
 AINS = contre indication absolu chez patient âgé

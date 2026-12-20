@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-23T18:34:11.977Z
+modified: 2026-11-15T15:21:11.162Z
+---
 Le **syndrome de Budd-Chiari (SBC)** est une maladie rare caractérisée par l'**obstruction du flux veineux sus-hépatique**, allant des petites veines sus-hépatiques jusqu'à l'embouchure de la veine cave inférieure dans l'oreillette droite.
 
 L'interruption de la circulation veineuse hépatique entraîne une **stagnation** du sang (stase) et une **hyperpression** importante dans le foie.
@@ -24,6 +29,6 @@ La prise en charge repose sur une stratégie par étapes ("escalade thérapeutiq
 3. **Contrôle des complications de l'hypertension portale :** Régime hyposodé et diurétiques pour l'ascite.
 4. **Procédures de revascularisation :**
     - Angioplastie / Stent en cas de sténose focalisée.
-    ![[angioplastie.png|497]]
+    ![[Ressources/Attachements/angioplastie.png|497]]
     - **TIPS** (_Transjugular Intrahepatic Portosystemic Shunt_) : Dérivation portosystémique intrahépatique en cas d'échec du traitement médical.
 5. **Transplantation hépatique :** Indiquée en dernier recours dans les formes fulminantes ou les cirrhoses décompensées.

@@ -1,9 +1,12 @@
 ---
+publish: true
+created: 2026-09-13T09:58:39.061Z
+modified: 2026-11-15T15:21:09.753Z
 tags:
   - cardio
   - patho
-type: pathologie
 ---
+
 L'**athérosclérose** est une maladie évolutive qui touche les artères de gros et moyen calibre. Elle se caractérise par la formation de **plaques de graisse** sur la paroi interne des vaisseaux.
 
 Le mécanisme de formation:

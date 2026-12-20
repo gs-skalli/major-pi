@@ -1,15 +1,17 @@
 ---
+publish: true
+aliases:
+  - ICA
+  - insuffisance circulatoire aigue
+created: 2026-09-10T16:11:39.179Z
+modified: 2026-11-15T15:21:19.282Z
 tags:
   - choc
   - urgence
   - casclinique
   - S3
-type: cours
-retention: 🟢 Bien retenu
-aliases:
-  - ICA
-  - insuffisance circulatoire aigue
 ---
+
 L’état de choc est une **insuffisance circulatoire aiguë** (ICA), responsable d’un déséquilibre entre les apports et les besoins tissulaires en O2 → **Besoin > Apport**→ **hypoxie tissulaire** = un manque d’oxygène au niveau des cellules (soit pas assez, soit ils n’arrivent pas à l’utiliser).
 
 >L’hypoxie tissulaire n’est **pas nécessairement** causé par un état de choc ou un ICA, ex: l’anémie sévère; l’altitude etc…
@@ -37,10 +39,10 @@ Les **besoins métaboliques de base** d’un adulte sont de 250mL
 
 Au repos, $EO_2 = 25\%$.
 Donc au repos seul $25\%$ de l’$O_2$ transporté sont extraits puis consommé. L’extraction est variable est peut atteindre $80\%$ en exercice intense par exemple:
-![[EO2_TAO2.png|478]]
+![[Ressources/Attachements/EO2_TAO2.png|478]]
 Quand $TaO_2$ baisse on a une augmentation compensatrice de l’$EO_2$.
 
-![[VO2_TAO2.png|484]]
+![[Ressources/Attachements/VO2_TAO2.png|484]]
 À partir du seuil $TaO_2$ critique, l’augmentation de l’$EO_2$ n’est plus suffisante pour maintenir un apport suffisant au besoin en $O_2$ → Baisse du $VO_2$ avec **hypoxie tissulaire**: c’est l’état de **choc**.
 
 # II. Critères de l’état de choc
@@ -66,13 +68,13 @@ Ex: dans le **choc distributif** les resistances vasculaires s’effondrent, et 
 En choc, donc en hypoxie tissulaire (anaérobiose), le manque d’oxygène entraîne le métabolisme à produire de l’énergie par anaérobie soit la production d’**acide lactique**.
 >Le taux de normal d’acide lactique dans le sang est de $2 mmol/L$.
 
-![[Lactate_TAO2.png|492]]
+![[Ressources/Attachements/Lactate_TAO2.png|492]]
 ### C) Altération de la perfusion des organes
 En EdC tout les tissus sont mal perfusés à des échelles différentes.
 L’hypoxie cause des symptômes **facilement et immédiatement** évaluables cliniquement:
 - **Cerveau**: altération de l’état mental (= somnolence, confusion, agitation, colère etc…)
 - **Peau**: **marbrures** (tâches violacées imitant les veines, voir photo), froideur, augmentation du temps de recoloration capillaire etc…
-![[marbrures.png|371]]
+![[Ressources/Attachements/marbrures.png|371]]
 
 Et d’autres symptômes moins directement évaluables cliniquement:
 - **Rein**: oligurie (= peu d’urine)
@@ -98,7 +100,7 @@ On distingue plusieurs type de chocs en fonction des causes/circonstances du cho
 # IV. Cas clinique
 - Un jeune homme de 24 ans est amené aux urgences de l’HIS à la suite d’un AVP. Pris en charge sur les lieux de l’accident par un passant puis transporté par le SAMU
 - A l’examen clinique, il n’a pas de point d’impact crânien ni d’hémorragie extériorisée. Il y a une **ecchymose** (cf. photo) de l’hypochondre gauche et au niveau du thorax
-![[ecchymose.png|363]]
+![[Ressources/Attachements/ecchymose.png|363]]
 
 - Il est agité, ses genoux sont marbrés et froids
 - Sa $P_A = 80 / 60 mmHg$, sa $Fc = 130$ $battements /min$

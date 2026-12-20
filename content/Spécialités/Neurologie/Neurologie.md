@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-08-11T22:49:16.553Z
+modified: 2026-11-25T05:29:01.320Z
+---
 ### 📗 Bases Fondamentales:
 - [[Système Nerveux]]
 - [[Spécialités/Neurologie/Système Nerveux Central]]

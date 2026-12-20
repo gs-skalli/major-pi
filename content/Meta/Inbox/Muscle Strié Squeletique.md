@@ -1,12 +1,16 @@
 ---
+publish: true
 aliases:
   - MSS
   - MSK
+created: 2026-10-17T13:23:19.689Z
+modified: 2026-12-17T15:28:04.567Z
 ---
+
 Le **muscle strié squelettique** est l'organe effecteur de la motricité **volontaire**, qui regroupe l'ensemble des fonctions permettant à un organisme de se déplacer ou d'interagir avec son milieu en mobilisant les pièces de son squelette.
 # 🦴 Anatomie
 ## I. Géneralités
-![[Pasted image 20261216193157.png|584]]
+![[Ressources/Attachements/Pasted image 20261216193157.png|584]]
 - Le **muscle** est un être **vivant** qui se régénère (puisqu’il est vascularisé).
 	
 - Il est caractérisé par une/plusieurs **origine**(s) **fixe**(s), une/plusieurs **terminaison**(s) **mobile**(s), et un **trajet**.
@@ -21,7 +25,7 @@ Le **muscle strié squelettique** est l'organe effecteur de la motricité **volo
 ## II. Structure
 La structure du muscle strié squelettique s'organise de manière **hiérarchique**, du **muscle entier** jusqu'aux **protéines contractiles**, un peu comme des poupées russes entourées de tissus conjonctifs.
 
-![[Pasted image 20261024201102.png]]
+![[Ressources/Attachements/Pasted image 20261024201102.png]]
 
 Le muscle strié squelettique est enveloppé et compartimenté par trois couches de t**issu conjonctif** qui fusionnent aux extrémités pour former les **tendons** :
 
@@ -38,7 +42,7 @@ Le **sarcomère** est l’unité contractile de la myofibrille, constituée de *
 La fibre musculaire ou **rhabdomyocyte** est une cellule cylindrique géante **plurinucléé**.
 >**NB**: Pour la fibre musculaire, on parle de **sarcoplasme** (cytoplasme), de **sarcolemme** (membrane cellulaire), et de **réticulum sarcoplasmique** (REL)
 
-![[Pasted image 20261217125138.png]]
+![[Ressources/Attachements/Pasted image 20261217125138.png]]
 
 - C’est un ensemble de cellules dont le cytoplasme a fusionnés: les nombreux **noyaux** de ces cellules sont situés en **périphérie**.
 - La cellule contient des faisceaux de **myofilaments** (protéines = filaments d’actine/myosine): c’est les **myofibrilles**, formées d’une série de **sarcomères** (unité fonctionnelle).
@@ -52,7 +56,7 @@ Le muscle strié est dit "strié" en raison de son aspect au microscope optique:
 Cette striation est due à la présence de **filaments** contractiles d'**actine** et de **myosine**, disposés longitudinalement.
 
 Le **sarcomère** est l’**unité fonctionnelle** contractile de la cellule musculaire, elle est limité entre deux **stries Z** (= ligne étroite, sombre) successives.
-![[Pasted image 20261217155954.png]]
+![[Ressources/Attachements/Pasted image 20261217155954.png]]
 Il présente 3 bandes:
 - **Bande A sombre** (ou anisotrope alterne) = **myosine + actine**
 - **Bande I claire** (ou isotrope) = **actine**
@@ -60,7 +64,7 @@ Il présente 3 bandes:
 $\implies$Lors de la contraction, les deux stries Z se **rapprochent**, et la **bande H** se **réduit**.
 ##### Filaments
 Le sarcomère se contracte à l’aide de filaments fins et épais.
-![[Pasted image 20261217161631.png|673]]
+![[Ressources/Attachements/Pasted image 20261217161631.png|673]]
 
 Les filaments **fins** du sarcomère sont les myofilaments d’[[actine]]: ils sont composés de monomères d’Actine-G disposés en **hélice à double chaîne**.
 Ils sont liée à deux protéines:

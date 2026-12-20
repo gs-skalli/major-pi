@@ -1,6 +1,11 @@
+---
+publish: true
+created: 2026-12-05T15:27:48.443Z
+modified: 2026-12-07T22:44:50.985Z
+---
 La **face** est la partie de la tête située sous la partie antérieure du crâne. Elle est portée par le [[Splanchnocrâne]] (massif facial).
 # Région de la Face
-![[visage.png]]
+![[Ressources/Attachements/visage.png]]
 La face présente 8 régions principales:
 - Le **cuir chevelu**, ou **scalpe**
 - R. **Frontale**
@@ -29,12 +34,12 @@ $\implies$ Ils permettent l’expression du visage : ce sont les muscles de la *
 
 > [!info]- Ride
 > La contraction répète des muscles peauciers déterminent des plis cutanés: c’est les **rides**. 
-> ![[Pasted image 20261206143612.png]]
+> ![[Ressources/Attachements/Pasted image 20261206143612.png]]
 > Ils sont favorisés par l’exposition aux UV (cause le vieillissement de la peau), la génétique, et la mimique répétée.
 >Elles sont traitées par la paralysie sectorielle de certains muscles peauciers par la toxine botulique (botox).
 ### Muscles de la Fente Palpébrale
 C’est les muscles de la région orbitaire:
-![[Capture d'écran 2026-12-06 120643.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 120643.png]]
 - **Orbiculaire de l’œil**: fait le tour des yeux (orifice orbitaire)
 	$\implies$Sa contraction **ferme la fente palpébrale** et protège l’œil des agressions mécanique et lumineuse.
 	Sa contraction répétée détermine les rides de la **patte d’oie**.
@@ -50,16 +55,16 @@ C’est les muscles de la région orbitaire:
 ### Muscles de l'Oreille Externe
 C’est les muscle auriculaires (ant, post, et sup).
 Très développées chez l’animal mais peu développées chez l’homme (**vestigial**): permettent d’orienter l’auricule.
-![[Illustration_sans_titre-3.png|574]]
+![[Ressources/Attachements/Illustration_sans_titre-3.png|574]]
 ### Muscles de la Pyramide Nasale
 C’est les muscles du nez:
-![[Capture d'écran 2026-12-06 124214.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 124214.png]]
 - **Procérus** : plisse la peau du nez, **retrousse les narines** = exprime le **dégoût**
 - **Nasal** : situé au niveau des ailes du nez (cartilage alaire), il est **dilatateur des narines**
 - **Abaisseur du septum nasal**: abaisse la **columelle** (=bande de peau entre les narines) **dilatateur** des narines
 ### Muscles de la Fente Orale
 On distingue 4 groupes selon leur position par rapport à la fente orale:
-![[Capture d'écran 2026-12-06 132319.png|700]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 132319.png|700]]
 - Central, ou **Orbiculaire de la bouche**: circulaire, **impair** et central.
 	$\implies$Permet de parler et de siffler
 	Détermines les **rides d’amertume**.
@@ -77,7 +82,7 @@ On distingue 4 groupes selon leur position par rapport à la fente orale:
 >Les muscles supra oraux permettent la mimique du bonheur, et les intra-oraux du malheur.
 ## B) Muscles Masticateurs
 Les muscles masticateurs sont les muscles de l’**articulation temporo-mandibulaire** (ATM).
-![[Capture d'écran 2026-12-06 135755.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 135755.png]]
 Ils sont **pairs**, symétriques et se **terminent** tous sur les **Ramus** mandibulaire
 Ils sont tous innervés par le nerf **mandibulaire** ([[Nerfs crâniens|V.3]]).
 $\implies$Participent à la **mastication** et à la **parole**
@@ -88,4 +93,4 @@ $\implies$Participent à la **mastication** et à la **parole**
 | **Masséter**             | Elévateur de la mandibule                                                                            | Zygomatique                    | Quadrilatère            | Angle mandibulaire          |
 | **Ptérygoïdien Médial**  | Elévateur de la mandibule                                                                            | Fosse ptérygoïde               | Quadrilatère            | Angle mandibulaire          |
 | **Ptérygoïdien Latéral** | Tous les mouvements de l’ATM, surtout la **diduction** (latéral) et la **propulsion** (vers l’avant) | Lame latérale du p. ptérygoïde | Cône à sommet supérieur | Col du condyle mandibulaire |
-![[Pasted image 20261206145420.png|477]]
+![[Ressources/Attachements/Pasted image 20261206145420.png|477]]

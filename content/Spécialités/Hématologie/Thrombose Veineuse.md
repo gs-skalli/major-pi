@@ -1,14 +1,16 @@
 ---
+publish: true
 aliases:
   - phlébite
   - thrombophlébite
   - TVP
-type: pathologie
+created: 2026-08-16T14:11:04.623Z
+modified: 2026-11-15T15:21:12.407Z
 tags:
   - patho
   - hemato
-specialite: Hématologie
 ---
+
 La **thrombose veineuse** (ou phlébite) est la formation d'un caillot de sang (= **thrombus**) à l'intérieur d'une veine, qui bloque partiellement/totalement la circulation sanguine. 
 
 Elle se décline en deux types selon la zone touchée:

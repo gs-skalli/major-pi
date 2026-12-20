@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-14T14:07:30.082Z
+modified: 2026-11-15T15:21:07.125Z
+---
 Tant que le corps étranger, l’OVA partielle peut devenir complète.
 Signe du partielle:
 - peut avoir un son lorsque l’obstruction est haut situé = **stridor** = son respiratoire se voit dans les laryngites chez l’enfant

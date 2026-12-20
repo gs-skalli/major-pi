@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-08-11T22:49:21.177Z
+modified: 2026-11-15T15:19:55.650Z
+---
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">

@@ -1,16 +1,20 @@
 ---
+publish: true
 aliases:
   - système cholinergique
   - système parasympathique
   - système vagal
+created: 2026-10-17T13:47:50.641Z
+modified: 2026-12-16T17:20:01.900Z
 tags:
   - neuro
   - anatomie
 ---
+
 Le SN **parasympathique** ou **cholinergique** fait partie du SNA: c’est le système du repos et de digestion : *« rest and digest »*). 
 Son principal [[Neurotransmetteurs|NT]] est l'[[Acétylcholine]].
 # Anatomie
-![[Pasted image 20261216165939.png|693]]
+![[Ressources/Attachements/Pasted image 20261216165939.png|693]]
 1. **Hypothalamus**: Centre neuro-végétatif
 	Décide et coordonne la réponse globale (stress, thermorégulation, pression artérielle) en envoyant ses ordres vers le bas via le cordon latéral de la moelle: c’est le premier neurone du système sympathique, le neurone **central (N1)**
 	
@@ -20,7 +24,7 @@ Son principal [[Neurotransmetteurs|NT]] est l'[[Acétylcholine]].
 		- [[Nerfs crâniens|III]] (noyau d'Edinger-Westphal) $\rightarrow$ œil.
 		- [[Nerfs crâniens|VII]] (noyaux lacrymal et salivaire supérieur) $\rightarrow$ glandes lacrymales, nasales, submandibulaires et sublinguales.
 		- [[Nerfs crâniens|IX]] (noyau salivaire inférieur) $\rightarrow$ glande parotide.
-		- [[Nerfs crâniens|X]] (noyau dorsal du vague et noyau ambigu) $\rightarrow$ cœur, poumons et tube digestif jusqu'à l'angle colique gauche *(assure ~75 % de l'activité parasympathique)*.
+		- [[Nerfs crâniens|X]] (noyau dorsal du vague et noyau ambigu) $\rightarrow$ cœur, poumons et tube digestif jusqu'à l'angle colique gauche *(assure \~75 % de l'activité parasympathique)*.
 	- **Étage sacré (moelle spinale) :** Dans la substance grise intermédiaire latérale des segments sacrés **S2 à S4** (nerfs splanchniques pelviens) $\rightarrow$ côlon descendant, sigmoïde, rectum, vessie et organes génitaux.
 	
 3. Le **relais** : Les **ganglions** et les deux neurones

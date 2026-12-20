@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-19T08:09:16.191Z
+modified: 2026-11-30T08:26:41.265Z
+---
 # Hémogramme
 anomalie hémogramme apres NFS sans frottis = resultat seulement par machine → il faut analyse qualitative
 toute anomalie hémogrammie = frottis systèmique

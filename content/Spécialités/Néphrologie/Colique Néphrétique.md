@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-19T12:40:02.691Z
+modified: 2026-11-15T15:21:16.551Z
+---
 C’est une douleur lombaire intense, due à l’obstruction de l’uretère par lithiase (= dépôts dans les cavités excrétrices) provoques l’apparition de **calculs** urinaires:
 1. La saturation des urines, de cause génétique ou alimentaire, entraîne la sédimentation des urines dans le rein, qui migrent vers la vessie et bloque l’uretère
 2. Accumulation d’urine dans le rein et une douleur lombaire **intense** et **intermittente**: **spasmodique**, due au **péristaltisme** de l’uretère → attention à la période d’**accalmie**

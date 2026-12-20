@@ -1,9 +1,14 @@
+---
+publish: true
+created: 2026-12-03T19:34:06.554Z
+modified: 2026-12-07T12:45:24.229Z
+---
 Le **cou** est la région anatomique qui relie la tête au tronc, délimitée en bas par le thorax (clavicules, sternum, C7).
 # Régions du cou
 Le cou s’étend du bord inférieur de la mandibule/crâne postérieur jusqu'au bord supérieur du sternum, clavicule et de l’acromion.
 
 Le cou comprend 4 **compartiments** principaux, entourées par l’**aponévrose cervicale externe**:
-![[Pasted image 20261206152423.png|499]]
+![[Ressources/Attachements/Pasted image 20261206152423.png|499]]
 - **Vertébrale**: contient les vertèbres cervicales et les muscles de maintien
 - **Viscérale**: contient les glandes du cou (thyroïde, parathyroïde et thymus), et les portions des appareils respiratoire et digestif qui cheminent de la tête vers le thorax (œsophage, trachée etc...).
 - **Vasculaires**: un de chaque côté, entouré de la **gaine vasculaire**. Contiennent (de l’extérieur vers l’intérieur) l’**ACC**, la **VJI** et les nerfs **vagues** ([[Nerfs crâniens|X]]).
@@ -16,7 +21,7 @@ Les muscles du cou sont **pairs**, ils peuvent être classés selon leur positio
 Les muscles latéraux du cou sont regroupés en deux plan musculaires: 2 muscles **superficiels** et 3 muscles **profonds**.
 Ils protègent l’axe **vasculaire** du cou.
 ### 1. Plan superficiel
-![[Capture d'écran 2026-12-06 160600.png|483]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 160600.png|483]]
 
 | Muscle                             | Action                                                                                             | Origine                                                                                                             | Corps                                                                                                   | Terminaison                                                                            |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -25,7 +30,7 @@ Ils protègent l’axe **vasculaire** du cou.
 Le **SCM** est recouvert d’une fascia: l’**aponévrose cervicale superficielle**.
 ### 1. Plan profond
 Ce sont les 3 muscles **scalènes**:
-![[Capture d'écran 2026-12-06 160915.png|583]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 160915.png|583]]
 - **Scalène antérieur**
 - **Scalène moyen**
 - **Scalène postérieur**
@@ -39,7 +44,7 @@ Ils sont décrits selon leur situation par rapport à l’os **hyoïde**:
 Ils protègent l’axe **viscéral** du cou.
 ### 1. Infra-hyoïdiens
 Ils présentes deux plans musculaires: **2** muscles **superficiels** et **2 profonds**.
-![[Capture d'écran 2026-12-06 163948.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 163948.png]]
 
 | Plan        | Muscle                     | Action                                | Origine                      | Corps                                                   | Terminaison                                    |
 | ----------- | -------------------------- | ------------------------------------- | ---------------------------- | ------------------------------------------------------- | ---------------------------------------------- |
@@ -54,7 +59,7 @@ Ils sont recouvert par l’**aponévrose cervicale moyenne**, qui donne deux **f
 
 Ils sont tous innervés par les **nerfs rachidiens** spinaux cervicaux **C2-C3**.
 ### 2. Supra-hyoïdien
-![[Capture d'écran 2026-12-06 170212.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-06 170212.png]]
 
 | Muscle             | Action                                               | Origine                                          | Corps                                       | Terminaison                                                                                                | Innervation                                                                     |
 | ------------------ | ---------------------------------------------------- | ------------------------------------------------ | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
@@ -71,7 +76,7 @@ L’A **carotide commune** prend des **origines différentes** à droite et à g
 - à **droite**: naît au niveau de la base du cou, de la **bifurcation** du tronc artériel brachio-céphalique (**TABC**)
 - à **gauche**: naît dans le thorax de la **crosse** de l’aorte
 L'ACC monte verticalement dans la **loge carotidienne** du cou, pour se **bifurquer** en C4 (bord sup du cartilage thyroïde/grande corne de l'os hyoïde) en deux segments **terminaux**: la **carotide interne** et **externe**.
-![[Pasted image 20261122185200.png|425]]
+![[Ressources/Attachements/Pasted image 20261122185200.png|425]]
 La bifurcation terminale présente: 
 - un **renflement**: le **Sinus** carotidien
 - un organe spécialisé: le **Glomus** (ou corps) carotidien, postérieur
@@ -80,7 +85,7 @@ La bifurcation terminale présente:
 #### 1. Carotide Interne (ACI)
 L’artère **carotide interne** assure la vascularisation de la région **antérieure** de l'encéphale et de l'œil.
 Elle prend **origine** de l'**ACC** au niveau de la bifurcation carotidienne.
-![[Pasted image 20261122191744.png]]
+![[Ressources/Attachements/Pasted image 20261122191744.png]]
 Elle suit un trajet à 4 **segments**:
 - **Cervical**: de C4 à la base du crâne
 - **Pétreux**: dans le **canal carotidien** du rocher (du temporal)
@@ -93,7 +98,7 @@ Elle se **termine**, en dehors du chiasma optique, en 5 branches terminales: ACA
 L’**artère carotide externe** vascularise la **face**, le **cou**, les **téguments** de la tête (cuir chevelu, aponévrose etc…) et les **méninges**.
 >**NB**: L’ACE ne **participe pas** à la vascularisation du **parenchyme** cérébral, mais elle irrigue seule la **dure-mère**
 
-![[Pasted image 20261124201400.png]]
+![[Ressources/Attachements/Pasted image 20261124201400.png]]
 Elle prend **origine** de l’**ACC** au niveau de la bifurcation carotidienne.
 Elle suit un **trajet** à deux portions:
 - **Cervicale**: elle est oblique en haut et en avant 
@@ -116,7 +121,7 @@ Elle donne dans son trajet 6 **collatérales**.
 > - **M**: Maxillaire → fosses nasales
 ### B) Système Sous Clavier
 Il est constitué des artères **collatérales** cervicales de l’**artère sous-clavière**:
-![[Pasted image 20261206183357.png]]
+![[Ressources/Attachements/Pasted image 20261206183357.png]]
 - **Vertébrale**
 - **Tronc thyro-bicervico-scapulaire**
 - **Tronc costo-cervicale**
@@ -124,7 +129,7 @@ Il est constitué des artères **collatérales** cervicales de l’**artère sou
 L’artère **vertébrale** prend **origine** de l'artère **subclavière** (c’est sa 1re branche collatérale) au niveau de la base du cou.
 >Variante physiologique (< 5 % ): elle peut naître directement de la crosse aortique.
 
-![[Pasted image 20261122201022.png]]
+![[Ressources/Attachements/Pasted image 20261122201022.png]]
 Elle suit un trajet à 4 **segments**:
 - **V1** ou **Prévertébral**: De l'origine à l'entrée dans C6. 
 - **V2** ou **Transversaire**: Remonte par les foramens transversaires de C6 à C2. 
@@ -158,7 +163,7 @@ La **jugulaire interne (VJI)** est le collecteur veineux principal de la tête e
 
 Elle naît (fait suite) du **sinus sigmoïde**, qui se prolonge vers le **foramen jugulaire** (trou déchiré postérieur).
 Elle suit un trajet oblique en bas et en avant ($\swarrow$), **latéral** par rapport au système **carotidien**.
-![[Pasted image 20261207110444.png|700]]
+![[Ressources/Attachements/Pasted image 20261207110444.png|700]]
 Elle se termine (de la même manière à droite et à gauche ≠ ACC) à la base du cou, en confluant avec la veine **sous clavière** pour former le **tronc veineux brachio-céphalique** (**TVBC**).
 Elle reçoit sur son trajet **3 collatérales**:
 - **Tronc thyro-linguo facial**: formée de la confluence des veines faciale, linguales et thyroïdienne supérieure.
@@ -176,7 +181,7 @@ La jugulaire externe naît dans la glande parotide, par la confluence des veines
 
 Elle suit un trajet d’abord **intra parotidien**: située entre le VII en dehors et l’artère carotide externe en dedans, puis émerge au pôle inférieur de la parotide et chemine jusqu’au creux sous-claviculaire.
 Elle s’**anastomose** avec la veine **faciale** par l’intermédiaire de la veine **communicante intra parotidienne** (ou rétromandibulaire).
-![[Pasted image 20261207114542.png]]
+![[Ressources/Attachements/Pasted image 20261207114542.png]]
 
 Elle se termine en se jetant dans la **sous clavière**.
 Elle reçoit sur son trajet **3 collatérales**:
@@ -185,7 +190,7 @@ Elle reçoit sur son trajet **3 collatérales**:
 - Superficielle de la nuque
 #### 2. Jugulaire Antérieure
 La jugulaire antérieure naît de la **veine faciale**.
-![[Capture d'écran 2026-12-07 105449.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-07 105449.png]]
 Elle suit un trajet **vertical** en avant des muscles sous-hyoïdiens pour rejoindre la région sus-sternale.
 Elle se termine en se jetant dans la **sous clavière**.
 Elle reçoit dans son trajet les veines **superficielles** de la région cervicale antérieure.
@@ -196,13 +201,13 @@ Les chaînes de ganglions et les vaisseaux lymphatiques forment 3 **voies descen
 - Voie jugulaire interne = **tronc jugulaire**
 - Voie sus-claviculaire = **tronc sus-claviculaire**
 - Voie récurrentielle = **tronc récurrentiel** (qui se jette dans le tronc sus-claviculaire)
-![[Pasted image 20261207134056.png]]
+![[Ressources/Attachements/Pasted image 20261207134056.png]]
 Ils se drainent dans le **TVBC**, soit directement, soit indirectement par l’intermédiaire du **canal lymphatique droit** ou grande veine lymphatique (à droite) et du **canal thoracique** (à gauche)
 ### A) Tête
 Les **vaisseaux lymphatiques** de la tête se collectent dans les **nœuds lymphatiques** (ganglions) disposés en groupes: ils se drainent au niveau des **chaînes lymphatiques profondes** du cou.
 
 Ces groupes lymphatiques sont au nombre de 6, **paires** (sauf le submental!), disposés en **collier** à la jonction de la tête et du cou, et forment le **cercle lymphatique péri-cervical**:
-![[Pasted image 20261207123618.png]]
+![[Ressources/Attachements/Pasted image 20261207123618.png]]
 - Groupe **Occipital**: superficiel, proche de l’insertion du trapèze et du SCM
 	$\implies$Draine la région **occipitale**
 - Groupe **Mastoïdien**: superficiel, en regard de la mastoïde
@@ -228,7 +233,7 @@ Elles sont **satellites** des veines jugulaires superficielles:
 Deux groupes de chaînes: latérales et centrales. 
 Ils drainent les **viscères** du cou.
 ##### a) Chaînes Profonde Latérales
-![[Pasted image 20261207130811.png|575]]
+![[Ressources/Attachements/Pasted image 20261207130811.png|575]]
 Constituées de **3 chaînes** lymphatiques formant le **triangle de Rouvière**:
 - **Chaîne jugulaire interne**: voie descendante **principale**, suit la **VJI**
 	Situé entre la gaine **vasculaire** et l’aponévrose cervicale superficielle qui englobe le SCM = elle est dite **extra vasculaire**. 
@@ -239,6 +244,6 @@ Constituées de **3 chaînes** lymphatiques formant le **triangle de Rouvière**
 - **Chaîne spinale** (accessoire) : suit le trajet du nerf **accessoire** ([[Nerfs crâniens|XI]]),  voie descendante accessoire. Elle se jette dans la chaine sous-claviculaire .
 ##### b) Chaîne Profonde Centrale
 C’est une voie descendante principale: la **chaîne récurrentielle** le long du nerf **récurent**.
-![[Capture d'écran 2026-12-07 121533.png|610]]
+![[Ressources/Attachements/Capture d'écran 2026-12-07 121533.png|610]]
 Elle reçoit la lymphe provenant des groupes ganglionnaires profonds isolés : pré-laryngés et pré-trachéaux.
 $\implies$Draine le **larynx**, la **trachée**, l’**œsophage** et la **thyroïde**.

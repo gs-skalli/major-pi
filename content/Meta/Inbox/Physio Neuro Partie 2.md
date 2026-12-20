@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-23T08:48:16.744Z
+modified: 2026-11-25T17:20:45.768Z
+---
 # Système Nerveux Autonome
 Autonomie relative
 On peut momentanément augmenter/diminuer volontairement la fréquence respiratoire, modif Pa, CO2, etc… chémorécepteur

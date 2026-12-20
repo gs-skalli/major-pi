@@ -1,11 +1,15 @@
 ---
+publish: true
 aliases:
   - RVS
+created: 2026-09-12T17:39:46.027Z
+modified: 2026-11-15T15:21:11.107Z
 tags:
   - cardio
   - pression
   - physio
 ---
+
 La $RVS$ est force de friction exercée par les parois des vaisseaux sanguins qui s'oppose à l'écoulement du sang.
 
 > [!info] Rappel: Pression artérielle

@@ -1,10 +1,14 @@
 ---
+publish: true
 aliases:
   - Ach
+created: 2026-10-17T08:26:28.603Z
+modified: 2026-11-25T17:21:28.470Z
 tags:
   - neuro
   - NT
 ---
+
 [[Neurotransmetteurs|Neurotransmetteur]] à récepteurs **cholinergiques**:
 - **Nicotiniques**: N1, N2
 - **Muscariniques**: M1, M2, M3, M4, M5

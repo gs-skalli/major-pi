@@ -1,9 +1,13 @@
 ---
+publish: true
+created: 2026-10-21T19:33:50.845Z
+modified: 2026-11-25T17:20:43.370Z
 tags:
   - neuro
   - physio
   - S3
 ---
+
 Pour anatomie de la fibre nerveuse (axone) voir fiche [[Neurone]].
 Pour fonctionner, la fibre nerveuse doit être **polaire** et **excitable**.
 # Polarité

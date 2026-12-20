@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-23T10:07:03.666Z
+modified: 2026-11-25T17:21:28.469Z
+---
 réactions allergique sévères
 Allergie = réaction d’hypersensibilité de mécanisme immunologique
 Anaphylaxie … voir diapo

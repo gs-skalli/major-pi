@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-25T18:10:01.786Z
+modified: 2026-11-15T15:21:16.543Z
+---
 # I. Intrinsèque
 ## A) Mécanisme Myogénique
 ### 1. Augmentation PA et DFG

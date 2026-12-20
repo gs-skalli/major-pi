@@ -1,19 +1,21 @@
 ---
+publish: true
 aliases:
   - HTIC
+created: 2026-09-28T17:18:06.908Z
+modified: 2026-11-25T17:21:12.242Z
 tags:
   - urgence
   - S3
-type: cours
-retention: 🔴 Non acquis
 ---
+
 L’**HTIC** est un désordre physiopathologique secondaire à l’**augmentation de la pression intracrânienne**. Elle est défini par une $P_{IC} \gt 15 mmHg$.
 # I. Physiologie
 
 > [!info]- Rappel: Boite crânienne et LCR
 > La **boite crânienne** abrite: le cerveau (encéphale), LCR, Sang
 > Elle exerce un pression sur le contenu tel que: $P_{IC} \approx 10 mmHg$ (normale)
-> ![[meninges.png]]
+> ![[Ressources/Attachements/meninges.png]]
 > Le LCR réside dans l’espace sous arachnoïdien: 
 > - Il est produit en continu par les plexus choroïdes: $20mL/H$
 > - Il est résorbé le long du sinus longitudinal supérieur
@@ -29,7 +31,7 @@ $\implies$ En conditions normales, le volume intracrânien est **constant**.
 - On aura donc (conditions normales) V Cerveau + V LCR + V Sang = **constante**
 - L’augmentation d’un des volumes (ex: hydrocéphalie) ou l’ajout d’un volume supplémentaire (ex: tumeur) entraîne la **baisse** d’un autre volume = **compensation**.
 - Le mécanisme compensateur principal est la **baisse du volume du LCR**: par une **production** $\searrow$  et une **résorption** $\nearrow$ 
-![[compensation_pic.png|530]]
+![[Ressources/Attachements/compensation_pic.png|530]]
 $\implies$ HTIC survient quand la compensation **n’est plus suffisante** pour maintenir une $P_{IC}$ normale.
 ### 2. Temps
 - Système en équilibre sans $P_{IC}\nearrow$  tant que, dans un intervalle de temps donné, les variations de volume s’annulent ($\nearrow$ d’un volume et la compensation du LCR)
@@ -42,7 +44,7 @@ Cliniquement on peut comparer deux cas:
 La **compliance intracrânienne** est la possibilité de compensation spatiale dans la boite crânienne:
 - Sujet **jeune**: la compliance est **faible** (donc défavorable)
 - Sujet **âgés**: la compliance est plus **élevée** (favorable), puisque le cerveau s’atrophie avec l’âge
-![[compliance_htic.png|560]]
+![[Ressources/Attachements/compliance_htic.png|560]]
 $\implies$Traumatisme crânien, pour un hématome de même volume, l’HTIC sera plus **importante** (et **grave**) chez un sujet **jeune** (que chez le sujet âgé)
 
 Donc l’augmentation de la $P_{IC}$ est d’autant plus importante que:
@@ -77,10 +79,10 @@ $\implies DSC\searrow$: C’est l’**ischémie cérébrale**.
 Le $DSC$ peut s’autoréguler par **vasomotricité** sur des $\Delta PPC$ entre $50-150mmHg$:
 - **Vasodilatation** artérielle cérébrale et $RVC\searrow$
 - **Vasoconstriction** artérielle cérébrale et $RVC\nearrow$
-![[autoreg_dsc.png|534]]
+![[Ressources/Attachements/autoreg_dsc.png|534]]
 ## 2. Engagements
 > [!Info]- Rappel: Expansions de la Dure-Mère
-> ![[tentorium-cerebelli.png]]
+> ![[Ressources/Attachements/tentorium-cerebelli.png]]
 > La dure-mère se dédouble pour former 2 cloisons: la **faux du cerveau** (sépare les hémisphères) et la **tente du cervelet** (sépare l’étage supratentoriel et sous-tentoriel).
 >
 La duremère divise donc l’encéphale en 4 compartiments:
@@ -89,7 +91,7 @@ La duremère divise donc l’encéphale en 4 compartiments:
 > - **Canal rachidien**
 
 L’engagement est un déplacement d’une structure intracrânienne (vers un compartiment voisin) à travers un orifice de communication. Il est secondaire à l’$\nearrow$ d’un des volumes intracrâniens ou un V supplémentaire.
-![[engagements_cerebraux.png|500]]
+![[Ressources/Attachements/engagements_cerebraux.png|500]]
 Il en existe deux types d’intérêt clinique (mise en jeu immédiat du pronostic vital):
 - **Temporal**
 - **Cérébelleux**
@@ -125,7 +127,7 @@ L’**hydrocéphalie** est l’augmentation de la **quantité du LCR**, provoqua
 > Le LCS est produit en continu par les plexus choroïdes ($20mL/H$) des ventricules latéraux, et les 3ème-4ème ventricules. Il suit un circuit unidirectionnel:
 > $$\text{V. Latéraux} \xrightarrow{\text{Trous de Monro}} \text{3}^{\text{e}}\text{ Ventricule} \xrightarrow{\text{Aqueduc de Sylvius}} \text{4}^{\text{e}}\text{ Ventricule}$$
 > Il s’échappe vers les espaces sous arachnoïdien pour se diffuser dans les **citernes**.
->  ![[meninges.png]]
+>  ![[Ressources/Attachements/meninges.png]]
 > Il est resorbé par les **granulation de Pacchioni** qui se projettent dans le **SSS**.
 
 Elles peuvent être secondaires à:
@@ -139,7 +141,7 @@ En Clinique, on cherchera à drainer le LCS:
 Le volume sanguin cérébral peut augmenter à cause de:
 - **Vasodilatation importante** secondaire à un **traumatisme crânien**
 - **[[Hématome]]** intracrânien secondaire à un **traumatisme** ou une **rupture d’[[Anévrisme]]**
-	![[hematome_ic.png]]
+	![[Ressources/Attachements/hematome_ic.png]]
 	Scanner cérébrale coupe coronale montrant un **hématome épidural**
 ## 4. Masse Expansives
 Ce sont des HTIC secondaire à l’ajout d’un volume supplémentaire dans le crâne:
@@ -151,7 +153,7 @@ Ce sont des HTIC secondaire à l’ajout d’un volume supplémentaire dans le c
 - **Troubles visuels**
 - **Vomissements**
 - Coma dans les formes grave
-![[htic_signecliniques.png]]
+![[Ressources/Attachements/htic_signecliniques.png]]
 # V. Thérapie
 On traitera d’abord les symptômes, puis la cause de l’HTIC. On cherchera à **maintenir** une $P_AM$ adéquate.
 ## 1. Tt Symptomatique

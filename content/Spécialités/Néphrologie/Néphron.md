@@ -1,14 +1,18 @@
 ---
+publish: true
+created: 2026-09-19T12:16:42.802Z
+modified: 2026-11-15T15:21:17.880Z
 tags:
   - nephro
   - anatomie
   - S2
 ---
+
 Le **néphron** est l'unité structurale et fonctionnelle du rein. 
 >On en compte environ 1 à 1,2 million par rein. 
 
 Il se compose de deux parties principales : le **corpuscule rénal** (filtration) et le **système tubulaire** (réabsorption et sécrétion).
-![[nephron.png|632]]
+![[Ressources/Attachements/nephron.png|632]]
 # I. Le Corpuscule Rénal (de Malpighi)
 Situé dans la corticale rénale, c'est le site de la **filtration glomérulaire** (formation de l'urine primitive).
 
@@ -51,4 +55,4 @@ L’AJG est composé de 3 types de cellules:
 - Localisation : Espace triangulaire délimité par l'artériole afférente, l'artériole efférente et la _macula densa_.
 - Rôle : Transmettent les signaux par jonctions communicantes (_gap junctions_) entre la _macula densa_ et les cellules granulaires.
 
-![[corpuscule_renal.png]]
+![[Ressources/Attachements/corpuscule_renal.png]]

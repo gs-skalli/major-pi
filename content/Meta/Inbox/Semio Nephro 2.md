@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-30T10:09:54.957Z
+modified: 2026-12-01T09:10:01.822Z
+---
 La grossesse peut décompenser beaucoup de pathologie sous-jacente
 encéphalopathie hypertensive troubles de conscience
 OAP en cas de décompensation cardiaque

@@ -1,19 +1,21 @@
 ---
+publish: true
 aliases:
   - TA
+created: 2026-10-14T21:27:11.930Z
+modified: 2026-12-13T08:32:56.117Z
 tags:
   - neuro
   - anatomie
   - S3
-semestre: S3
-matiere: Anatomie
 ---
+
 Le **tronc cérébral** est l’élément inférieur de l’[[Spécialités/Neurologie/Encéphale]], qui relie la [[moelle épinière]] au [[Spécialités/Neurologie/Cerveau]] et communique en arrière avec le [[Spécialités/Neurologie/Cervelet]].
 C’est l’origine des 12 paires de [[nerfs crâniens]].
 # Embryologie
 > [!info]- Rappel: Embryologie du Cerveau
 > Pendant le neurulation (3s), l’**ectoderme** s’épaissit pour former la **plaque neurale**, qui se replie pour former le **tube neural**. La partie en avant du tube donnera le cerveau et la partie arrière la moelle épinière.
-> ![[cerveau_embryo.png]]
+> ![[Ressources/Attachements/cerveau_embryo.png]]
 > L’extrémité antérieure se dilate et forme 3 vésicules primaires (4s):
 > - **Prosencéphale**, dévient **télencéphale** et **diencéphale** (5s)
 > - **Mésencéphale**, forme le cerveau moyen (tronc supérieur)
@@ -21,18 +23,18 @@ C’est l’origine des 12 paires de [[nerfs crâniens]].
 > Le canal central du tube forme les **ventricules cérébraux**.
 # Anatomie Morphologique
 Le tronc cérébral se situe au niveau de la [[Spécialités/Neurologie/Neurocrâne|fosse cérébrale postérieure]] (étage sous-tentoriel).
-![[clipboard_2026-11-10_13-06.png]]
+![[Ressources/Attachements/clipboard_2026-11-10_13-06.png]]
 *Coupe Sagittale, NB: on peut observer le cerveau droit et le thalamus gauche*
 
 Il prolonge la moelle épinière vers le haut, en prenant à peu près la même forme: c’est la partie du **bulbe rachidien** (ou moelle allongée), au niveau du foramen **magnum**.
 Le bulbe se continue par la **protubérance** (ou **pont** de Varole) en avant du cervelet.
 Il se finit dans le diencéphale par le **mésencéphale**, au niveau du foramen **ovale** (de la tente).
 ## A) Configuration Externe
-![[T.C_CE-4.png]]
+![[Ressources/Attachements/T.C_CE-4.png]]
 ### Bulbe rachidien
 Le bulbe prolonge la ME à partir du **bord supérieur** de la vertèbre **C1**, ou l’émergence de la **1ère racine spinale**.
 Il est limité en haut par le sillon **bulbo-protubérantiel** antérieur, qui le lie avec le Pons.
-![[Capture d'écran 2026-11-10 220415.png]]
+![[Ressources/Attachements/Capture d'écran 2026-11-10 220415.png]]
 #### a) Antérieure
 Le bulbe a à peu près la même forme que la moelle, et prolonge ses sillons: Il présente en antérieur les sillons **collatéraux** et la **fissure médiane**:
 - Le fond de la fissure médiane antérieure est croisé (en inf) par les fibres des faisceaux pyramidaux qui s’entrecroisent: c’est la **décussation pyramidale**.
@@ -66,13 +68,13 @@ La face postérieure permet la communication avec le cervelet par les **pédoncu
 - P. C. **supérieurs**: passage de fibres entre mésencéphale et cervelet
 - P. C. **moyens**: passage de fibres entre le pons et cervelet
 - P. C. **inférieurs**: passage de fibres entre bulbe et cervelet
-![[Capture d'écran 2026-11-11 182412.png]]
+![[Ressources/Attachements/Capture d'écran 2026-11-11 182412.png]]
 Ils forment le **triangle protubérantiel**: la moitié **supérieure** du **plancher du 4ème ventricule**.
 ### Mésencéphale
 Le mésencéphale constitue la partie supérieure du tronc cérébral. Il fait suite à la protubérance, à partir du sillon **ponto-mésencéphalique**.
 Il est formé de fibres obliques en haut et en avant, allant vers le [[Spécialités/Neurologie/Diencéphale]]: les **pédoncules cérébraux**.
 Il se termine au niveau des **bandelettes optiques** ([[Nerfs crâniens|II]]).
-![[Capture d'écran 2026-11-12 081540.png|700]]
+![[Ressources/Attachements/Capture d'écran 2026-11-12 081540.png|700]]
 #### a) Antérieure
 Le mésencéphale naît à partir du sillon ponto-mésencéphalique, qui présente l'émergence du nerf **oculomoteur** ([[Nerfs crâniens|III]]).
 Les deux **pédoncules** et le **chiasma** optique délimitent un espace diencéphalique: le **losange opto-pédonculaire**:
@@ -97,7 +99,7 @@ Il contient le [[Liquide cérébro-spinal]] et communique:
 - en bas: avec les [[Méninges|espaces sous arachnoïdiens]] par le **trou de Magendie** et les foramens latéraux de Luschka
 La cavité présente 2 parois: une antérieure ou **plancher**, et une postérieure ou **toit**.
 ##### Fosse Rhomboïde (ou plancher)
-![[fosse rhomboide.png]]
+![[Ressources/Attachements/fosse rhomboide.png]]
 Le plancher du IVème ventricule ou **fosse rhomboïde** est un **losange**, formé par les pédicules cérébelleux en haut et le bulbe en bas.
 Il est constitué de 2 triangles: le **triangle bulbaire** (inférieur) et **protubérantiel** (supérieur).
 Ils sont séparés par des fibres horizontales: les **stries acoustiques**.
@@ -120,7 +122,7 @@ Au niveau du **triangle protubérantiel**, on a, de part et d’autre du sillon 
 - L’aile blanche externe ou **aire vestibulaire pontique**, noyaux vestibulaires du nerf **vestibulo-cochléaire** ([[Nerfs crâniens|VIII]])
 ##### Toit
 Le toit du IVème ventricule est intimement accolé à la face antérieure du cervelet. 
-![[Pasted image 20261114121142.png|700]]
+![[Ressources/Attachements/Pasted image 20261114121142.png|700]]
 Il est constitué de 3 parties:
 - supérieure (pontique): le **voile médullaire supérieur** (valvule de Vieussens), c’est une lame nerveuse tendue entre les P.C.S
 - inférieure (bulbaire): le **voile médullaire inférieur** (valvule de Tarin) constitué par le **Membrana Tectoria** (épithélium épendymaire)
@@ -135,10 +137,10 @@ Les noyaux des nerfs **crâniens** (du III au XII):
 > [!info]- Nerfs Crâniens
 > Tout les [[nerfs crâniens]] (sauf le [[Nerfs crâniens|I]] et le [[Nerfs crâniens|II]]) prennent origine et émergent du nerfs crânien. Leur origine **apparente** (visible) et **distincte** de leur origine **réelle** (leur noyau, interne).
 > Ex: le nerf hypoglosse prend origine du trigone du XII dans la fosse rhomboïde, et “sort” par les sillons collatéraux ant, c’est son origine àpparente
-> ![[noyaux-organisation.gif]]
+> ![[Ressources/Attachements/noyaux-organisation.gif]]
 > Le sulcus limitans sépare la colonne motrice médiale (plaque **basale**) de la colonne sensitive/sensorielle latérale (plaque **alaire**).
 
-![[Pasted image 20261114164052.png|700]]
+![[Ressources/Attachements/Pasted image 20261114164052.png|700]]
 Les noyaux **propres** du tronc cérébral :
 - Dans le bulbe : Les noyaux **gracile et cunéiforme**, les **olives bulbaires**
 - Dans le pont : Les noyaux du pont
@@ -153,7 +155,7 @@ Les noyaux **propres** du tronc cérébral :
 La **substance réticulée**:
 - Située au centre de la calotte sur les **3 étages** du tronc cérébral. C'est un réseau complexe de neurones régulant la conscience.
 #### Substance Blanche
-![[Pasted image 20261114164304.png|700]]
+![[Ressources/Attachements/Pasted image 20261114164304.png|700]]
 *1. Lemnisque médial 2. Tractus tecto-spinal 3. Fx longitudinal Médial (voir systématisation)*
 
 Elle est constituée par le passage de toutes les [[voies ascendantes]] (sensitives) et [[Voies Descendantes|descendantes]] (motrices), ainsi que par des fibres d'association propres:
@@ -169,4 +171,4 @@ Elle est constituée par le passage de toutes les [[voies ascendantes]] (sensiti
 Le tronc cérebral est irrigué par les artères du **système vertébro-basilaire** (cf. [[Spécialités/Neurologie/Encéphale|vascularisation de l’encéphale]]):
 - **Branche perforantes** (médianes et latérale) de la spinale antérieure
 - Artères **mésencéphalique**
-![[Pasted image 20261122202242.png]]
+![[Ressources/Attachements/Pasted image 20261122202242.png]]

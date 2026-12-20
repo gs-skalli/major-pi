@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-23T18:39:22.238Z
+modified: 2026-11-15T15:21:11.112Z
+---
 Les **varices** sont des dilatations permanentes et anormales des veines, le plus souvent situées au niveau des membres inférieurs (jambes, mollets, cuisses). Elles surviennent lorsque le sang stagne dans les jambes au lieu de remonter efficacement vers le cœur.
 # I. Physiopathologie
 En situation normale, les veines des jambes possèdent de petites **valvules** (clapets anti-retour) qui empêchent le sang de redescendre sous l'effet de la gravité.

@@ -1,12 +1,16 @@
 ---
+publish: true
 aliases:
   - SEP
+created: 2026-10-14T18:15:40.552Z
+modified: 2026-11-25T17:20:43.326Z
 tags:
   - patho
   - neurologie
   - chronique
   - autoimmun
 ---
+
 La **sclérose en plaques (SEP)** est une maladie auto-immune chronique du système nerveux central (SNC) caractérisée par une démyélinisation inflammatoire, une [[Gliose]] réactionnelle et une perte axonale progressive.
 
 # I. Physiopathologie
@@ -30,7 +34,7 @@ La SEP est une maladie **multipolaire du SNC** caractérisée par une grande var
 
 | **Examen / Marqueur**                  | **Valeur diagnostique / Intérêt**                                                                                                                       |
 | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **IRM Cérébrale et Médullaire**        | ![[Pasted image 20261014211530.png\|382]]                                                                                                               |
+| **IRM Cérébrale et Médullaire**        | ![[Ressources/Attachements/Pasted image 20261014211530.png\|382]]                                                                                                               |
 | **Analyse du LCR (Ponction lombaire)** | Mise en évidence d'une synthèse d'IgG.                                                                                                                  |
 | **Potentiels Évoqués Visuels (PEV)**   | Recherche un ralentissement de la conduction nerveuse sur les voies visuelles: mesure (par électrode) de la réponse cérébrale à la stimulation visuelle |
 | **Bilan biologique d'exclusion**       | NFS, CRP, bilan auto-immun pour éliminer les diagnostics différentiels (ex: [[Lupus érythémateux systémique\|Lupus]], etc…).                            |

@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-27T11:27:37.582Z
+modified: 2026-11-15T15:21:19.242Z
+---
 Les **antalgiques** (ou analgésiques) sont des médicaments conçus pour **atténuer ou supprimer la douleur**. Ils agissent principalement en bloquant la transmission des signaux de la douleur vers le cerveau ou en modifiant la façon dont le cerveau les perçoit.
 
 Ils sont classés en 3 paliers (OMS):

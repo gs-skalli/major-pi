@@ -1,8 +1,5 @@
 ---
-tags:
-  - neuro
-  - anatomie
-  - S3
+publish: true
 aliases:
   - paires craniennes
   - I
@@ -17,7 +14,14 @@ aliases:
   - X
   - XI
   - XII
+created: 2026-09-14T15:42:23.643Z
+modified: 2026-11-16T09:50:00.715Z
+tags:
+  - neuro
+  - anatomie
+  - S3
 ---
+
 Les **nerfs crâniens** sont les nerfs qui émergent directement de l'**encéphale** (par opposition aux nerfs spinaux qui émergent de la moelle spinale.
 
 Il existent 12 paires crâniennes:

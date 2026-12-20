@@ -1,17 +1,21 @@
 ---
+publish: true
 aliases:
   - Fibres afférentes
   - voie sensitive
   - Fibres centripète
   - voies afférentes
+created: 2026-10-14T20:52:25.954Z
+modified: 2026-12-16T17:15:04.921Z
 tags:
   - neuro
   - anatomie
   - S3
 ---
+
 Les voies **ascendantes** comprennent les fibres nerveuses **sensitives**, **afférente**/**centripète**. Elles acheminent les informations des **récepteurs périphériques** vers le [[Spécialités/Neurologie/Système Nerveux Central|SNC]].
 # Classification des Voies Sensitives
-![[Pasted image 20261017090048.png]]
+![[Ressources/Attachements/Pasted image 20261017090048.png]]
 
 On les classe selon leur **destinée fonctionnelle** ou leur **territoire d'origine** : 
 Selon la prise de **conscience** : 
@@ -46,7 +50,7 @@ Selon le récepteur, on détermine 4 types de proprioception:
 Elle peut être **consciente** (se projette vers le cortex) ou **inconsciente** (vers les centre sous corticaux).
 #### 1. Proprioception Consciente
 La proprioception **consciente** suit la voie **lemniscale** à **3 neurones**.
-![[Pasted image 20261211194137.png]]
+![[Ressources/Attachements/Pasted image 20261211194137.png]]
 1. **Neurone Primaire (N1)**: le corps cellulaire de N1 se situe au niveau du **ganglion spinal**. Il pénètre par la racine dorsale et s’engage dans le **cordon postérieur**, par:
 	- Fx **Gracile** (de Goll, médial): information venant du **membre inf** et **moitié inf** du tronc (sous T6)
 	- Fx **Cunéiforme** (de Burdach, latéral): **membre sup** et **moitié sup du tronc** (à partir de T6)
@@ -66,7 +70,7 @@ La proprioception **inconsciente** suit les voies **spino-cérébelleuses** à *
 	= Influx provenant du membre supérieur
 $\implies$ Ils se projettent vers le cortex du **paléo-cerebellum** (voir [[Cervelet]]) pour réguler le **tonus musculaire**, coordonner le mouvement, la statique etc….
 
-![[Pasted image 20261212221605.png|700]]
+![[Ressources/Attachements/Pasted image 20261212221605.png|700]]
 
 |        | Voie Directe (de Flechsig)                                                                                                                                                                                                                      | Voie Croisée (de Gowers)                                                                                                                                                                                                                                                                                                                                                                                                            |
 | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -94,7 +98,7 @@ C’est la sensibilité au **toucher fin/précis**: localisation exacte, texture
 Elle suit une voie rapide à 3 neurones: c’est la **voie lemniscale**.
 >**Remarque**: elle suit la même voie que la proprioception consciente, mais les récepteurs ici sont cutanés (≠ articulaire/para-articulaire)
 
-![[Pasted image 20261211194137.png]]
+![[Ressources/Attachements/Pasted image 20261211194137.png]]
 1. **Neurone Primaire (N1)**: le corps cellulaire de N1 se situe au niveau du **ganglion spinal**. Il pénètre par la racine dorsale et s’engage dans le **cordon postérieur**, par:
 	- Fx **Gracile** (de Goll, médial): information venant du **membre inf** et **moitié inf** du tronc (sous T6)
 	- Fx **Cunéiforme** (de Burdach, latéral): **membre sup** et **moitié sup du tronc** (à partir de T6)
@@ -110,7 +114,7 @@ Elle suit une voie rapide à 3 neurones: c’est la **voie lemniscale**.
 C’est la sensibilité au toucher **grossier**: permet de percevoir qu'un contact a lieu sans en préciser finement la localisation ou la texture, grâce à des **mécanorécepteurs cutanés**.
 
 Elle suit une voie à 3 neurones: la voie **spino-thalamique dorsale**.
-![[Pasted image 20261213101651.png|700]]
+![[Ressources/Attachements/Pasted image 20261213101651.png|700]]
 1. Neurone **Primaire (N1):** Son corps cellulaire se trouve dans le **ganglion spinal** de la racine postérieure, il fait rapidement synapse avec N2 dans la corne postérieure.
 2. Neurone **Secondaire (N2):** Son corps cellulaire se situe dans la **noyaux de la tête** de la **corne postérieure**. Il **décusse** en passant devant le canal épendymaire vers la cordon antéro-latéral, pour former le faisceau **spino-thalamique ventral** ou **spino-réticulo-thalamique**.
 	- **80%** des fibres feront synapses avec la **substance réticulée** (voir [[Tronc cérébral]])
@@ -127,7 +131,7 @@ Elle suit une voie à 3 neurones: la voie **spino-thalamique dorsale**.
 C’est la sensibilité à la température et à la douleur, grâce à des **thermorécepteurs et nocicepteurs cutanés/tissulaires**.
 
 Elle suit une voie à 3 neurones: la voie **spino-thalamique ventrale**.
-![[Pasted image 20261213101912.png|700]]
+![[Ressources/Attachements/Pasted image 20261213101912.png|700]]
 1. Neurone **Primaire (N1):** Son corps cellulaire se trouve dans le **ganglion spinal** de la racine postérieure, il fait rapidement synapse avec N2 dans la corne postérieure.
 2. Neurone **Secondaire (N2):** Son corps cellulaire se situe dans la **substance gélatineuse de Rolando** de la **corne postérieure**. 
 	- Il peut être inhibé par contrôle segmentaire/supra-segmentaire (cf. [[Nocicepteur]])
@@ -137,7 +141,7 @@ Elle suit une voie à 3 neurones: la voie **spino-thalamique ventrale**.
 	$\implies$ Se projette sur le **cortex somesthésique primaire** (Aires 3-1-2, au niveau de PA).
 
 > [!info]- Contrôle de le Douleur
-> ![[Pasted image 20261022104629.png|593]]
+> ![[Ressources/Attachements/Pasted image 20261022104629.png|593]]
 > La voie nociceptive reçoit des afférences **inhibitrices** au niveau médullaire provenant des fibres de la voie lemniscale (**proprioception/tact épicritique**): c’est le **gate-control** ou **contrôle segmentaire** de la douleur.
 > Elle reçoit aussi des efférences inhibitrices des **centres corticaux et sous corticaux**: c’est le **contrôle supra-segmentaire** de la douleur.
 > *Pour plus de détail, voir fiche [[Nocicepteur]].*

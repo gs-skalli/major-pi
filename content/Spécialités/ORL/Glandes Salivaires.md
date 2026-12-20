@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-12-07T18:06:56.187Z
+modified: 2026-12-07T23:00:46.417Z
+---
 Les glandes salivaires sont des glandes **exocrines** de la tête et du cou.
 On distingue:
 - Les glandes salivaires **principales**: paires et symétriques, ce sont les glandes **parotide**, **submandibulaire**, et **sublinguale**
@@ -10,12 +15,12 @@ C’est une glande salivaire principale de la **face**.
 La glande **parotide** est **paire**, située sur la partie latérale de la face, dans la **loge parotidienne**
 ### A) Configuration Externe
 C’est la glande la plus **volumineuse**, elle a une forme d’un prisme triangulaire.
-![[Pasted image 20261207192344.png|467]]
+![[Ressources/Attachements/Pasted image 20261207192344.png|467]]
 Elle est située en dessous du conduit auditif externe et au dessus de la région du SCM, entre le processus mastoïde en arrière et le ramus en avant.
 Elle se prolonge en avant par le **conduit parotidien** (canal de Sténon), qui perfore la joue au sommet d’une **papille muqueuse** (située en regard de la 2ème molaire supérieure) = canal **excréteur** principal.
 ### B) Loge Parotidienne
 La parotide **rempli toute la loge** parotidienne.
-![[Pasted image 20261207194536.png|573]]
+![[Ressources/Attachements/Pasted image 20261207194536.png|573]]
 Elle est **limitée**:
 - En **avant**: par le ramus, les muscles masséters et ptérygoïdiens médial
 - En **arrière** par des muscles reliés par une aponévrose, formant le **rideau stylien** (de dehors en dedans): **SCM**, le ventre post du **digastrique**, **stylo-hyoïdien**, **stylo-glosse** et le **stylo-pharyngien**; puis par le pharynx et la peau
@@ -36,13 +41,13 @@ La parotide entre en rapport **dans la loge** parotidienne, avec 4 éléments, (
 > - Supérieure ou **Temporo faciale**: donne un groupe de rameaux supérieurs
 > - Inférieure ou **Cervico faciale**: donne un groupe de rameaux inférieurs.
 > 
->![[Pasted image 20261207114542.png]]
+>![[Ressources/Attachements/Pasted image 20261207114542.png]]
 > Tous ces rameaux **divergent en éventail**, en divisant la glande parotide en 2 lobes: **superficiel** et **profond**, comme un marque-page.
 > Il quitte enfin la glande vers la **région génienne**, pour se distribuer aux **muscles peauciers** de l’hémiface et du cou.
 > Il n’existe pas un modèle unique de division du VII, mais une très grande variabilité.
 # Glande Submandibulaire et Sublinguale
 C’est des glande salivaires principales du **cou** et de la **face**.
-![[Pasted image 20261207202704.png|682]]
+![[Ressources/Attachements/Pasted image 20261207202704.png|682]]
 ## Glande Submandibulaire
 Située au niveau du cou, dans la **fossette** contre la **face médiale de la mandibule**, en **dessous** de la ligne mylo-hyoïdienne.
 Elle a une forme ovoïde, se prolonge en avant par le **conduit submandibulaire**: il s’abouche dans le plancher oral, au sommet d’une papille muqueuse de part et d’autre du frein de la langue, c’est le **caroncule sublingual**.

@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-24T10:06:48.252Z
+modified: 2026-12-02T12:22:41.602Z
+---
 # Foie
 une foie gauche palpable = anormal (normalement non palpable)
 et foie droit normalement palpable

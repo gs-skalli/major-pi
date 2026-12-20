@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-14T14:07:13.804Z
+modified: 2026-11-15T15:21:08.392Z
+---
 Critères de diagnostic:
 - réponse aux ordres
 - ouverture des yeux

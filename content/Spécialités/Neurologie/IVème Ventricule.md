@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-18T09:14:45.250Z
+modified: 2026-11-25T17:21:12.059Z
+---
 Le 4ème ventricule est la cavité épendymaire situées entre le [[Tronc cérébral]] en avant et le cervelet en arrière, au niveau du bulbe et du pont. 
 Il contient le [[Liquide cérébro-spinal]] et communique:
 - en haut: avec le **IIIème** ventricule par l’**aqueduc de Sylvius** (cf. vue 3d plus haut)
@@ -5,7 +10,7 @@ Il contient le [[Liquide cérébro-spinal]] et communique:
 # Anatomie Morphologique
 La cavité présente 2 parois: une antérieure ou **plancher**, et une postérieure ou **toit**.
 ## Fosse Rhomboïde (ou plancher)
-![[fosse rhomboide.png]]
+![[Ressources/Attachements/fosse rhomboide.png]]
 Le plancher du IVème ventricule ou **fosse rhomboïde** est un **losange**, formé par les pédicules cérébelleux en haut et le bulbe en bas.
 Il est constitué de 2 triangles: le **triangle bulbaire** (inférieur) et **protubérantiel** (supérieur).
 Ils sont séparés par des fibres horizontales: les **stries acoustiques**.
@@ -28,7 +33,7 @@ Au niveau du **triangle protubérantiel**, on a, de part et d’autre du sillon 
 - L’aile blanche externe ou **aire vestibulaire pontique**, noyaux vestibulaires du nerf **vestibulo-cochléaire** ([[Nerfs crâniens|VIII]])
 ## Toit
 Le toit du IVème ventricule est intimement accolé à la face antérieure du cervelet. 
-![[Pasted image 20261114121142.png|700]]
+![[Ressources/Attachements/Pasted image 20261114121142.png|700]]
 Il est constitué de 3 parties:
 - supérieure (pontique): le **voile médullaire supérieur** (valvule de Vieussens), c’est une lame nerveuse tendue entre les P.C.S
 - inférieure (bulbaire): le **voile médullaire inférieur** (valvule de Tarin) constitué par le **Membrana Tectoria** (épithélium épendymaire)

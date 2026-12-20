@@ -1,10 +1,14 @@
 ---
+publish: true
+created: 2026-10-23T18:48:24.509Z
+modified: 2026-11-25T17:20:43.331Z
 tags:
   - neuro
   - physio
   - S3
   - reflexe
 ---
+
 Un **réflexe** est une activité ou variation d’activité **involontaire** et très rapide d’un **effecteur**, à la stimulation d’un [[Récepteurs Sensoriels|récepteur]].
 C’est un comportement toujours adapté à un **but**.
 
@@ -20,7 +24,7 @@ Une activité réflexe est produite par un **arc réflexe** à 5 constituants:
 - Centre d’intégration
 - Neurone moteur efférent
 - Effecteur
-![[Pasted image 20261023195709.png]]
+![[Ressources/Attachements/Pasted image 20261023195709.png]]
 Ici le centre d’intégration est la moelle épinière et l’effecteur est le muscle squelettique.
 
 On distingue deux types de réflexes selon l’**effecteur**:

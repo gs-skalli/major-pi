@@ -1,9 +1,13 @@
 ---
+publish: true
 aliases:
   - SAPL
+created: 2026-09-23T18:06:18.304Z
+modified: 2026-11-15T15:21:11.167Z
 tags:
   - lupus
 ---
+
 Le **Syndrome des Antiphospholipides (SAPL)** est une maladie auto-immune systémique et une thrombophilie acquise. Il se caractérise par des **thromboses** (vasculaires artérielles, veineuses ou microvasculaires) et/ou de complications obstétricales, associées à la présence persistante d'**anticorps antiphospholipides (aPL)**.
 
 # I. Physiopathologie

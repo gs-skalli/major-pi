@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-08-11T22:49:16.568Z
+modified: 2026-12-06T13:39:07.942Z
+---
 ## 🎥 Chaînes Youtube:
 - Ninja Nerd
 - [Neurology Analogy]([Neurology Analogy - YouTube](https://www.youtube.com/c/neurologyanalogy))

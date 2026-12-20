@@ -1,15 +1,20 @@
+---
+publish: true
+created: 2026-12-03T19:20:38.670Z
+modified: 2026-12-07T23:00:17.319Z
+---
 La thyroïde est une glande **endocrine** (= produit des hormones dites **thyroïdiennes** libérées dans le sang) du cou. 
 $\implies$Elle joue un rôle dans le **métabolisme basal** , la **thermorégulation**, et les phénomènes de **croissance**.
 # Anatomie Morphologique
 La thyroïde est une glande impaire et médiane, située au niveau de la région **sous hyoïdienne** (cou inférieur) dans sa loge propre: la **loge thyroïdienne**.
 Il est inférieur au larynx.
-![[Capture d'écran 2026-12-05 124107.png|572]]
+![[Ressources/Attachements/Capture d'écran 2026-12-05 124107.png|572]]
 ## A) Configuration Externe
 En forme de “H” majuscule, il est formé de 2 **lobes latéraux** unis au centre par l’**isthme**.
 >Variations physiologique: absence d’isthme, thyroïde ectopique (TSH normale mais pas de thyroïde en échographie = elle peut être au niveau de la langue ou intrathoracique), etc…
 
 Les lobes latéraux sont responsables de la **majorité** de la sécrétion thyroïdienne:
-	![[Capture d'écran 2026-12-05 124516.png]]
+	![[Ressources/Attachements/Capture d'écran 2026-12-05 124516.png]]
 	On voit ici que l’activité thyroïdienne se concentre dans les lobes latéraux.
 
 La glande est de consistance molle, coloration rouge brune (vascularisation++).
@@ -22,7 +27,7 @@ $\implies$Ils permettent la **motricité** de la glande en **déglutition** (sui
 >Les principales **QE++** porterons sur les rapports de la thyroïde
 
 Dans le cou (en **C7**), deux axe: un axe **viscéral** et un **vasculaire**.
-![[Pasted image 20261205141445.png]]
+![[Ressources/Attachements/Pasted image 20261205141445.png]]
 Les rapports de l’axe **viscéral** du cou avec la thyroïde comprennent 2 parties:
 - Au sein de la loge thyroïdienne: les **parathyroïdes** et **vaisseaux** thyroïdien
 - Hors de la loges: larynx/**trachée**, pharynx/**œsophage**, et les Nf **récurrents**
@@ -33,9 +38,9 @@ Les rapports de l’axe **vasculaire** du cou (hors de la loge) comprennent:
 - **Postérieurs**: l’A.C. profonde, le rachis vasculaire
 - **Latéraux**: le **paquet vasculonerveux** du cou (contenu dans la gaine vasculaire); le **SCM** (entouré de l’A.C. superficiel), et l’**omohyoïdien** (entouré par l’A.C moyenne)
 # Vascularisation
-![[Capture d'écran 2026-12-05 150145.png|657]]
+![[Ressources/Attachements/Capture d'écran 2026-12-05 150145.png|657]]
 ## Irrigation
-![[Pasted image 20261205160542.png|517]]
+![[Ressources/Attachements/Pasted image 20261205160542.png|517]]
 La thyroïde est irriguée par les deux artères **thyroïdiennes**:
 - **Thyroïdienne supérieure**: c’est la 1ère collatérale de l’ACE
 	$\implies$Elle vascularise le pôle supérieur de la glande

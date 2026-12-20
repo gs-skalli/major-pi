@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-31T17:38:06.157Z
+modified: 2026-11-25T17:21:20.164Z
+---
 La **cataracte** est l’opacification totale ou partielle du cristallin.
 
 Elle peut avoir plusieurs étiologies:

@@ -1,13 +1,17 @@
 ---
+publish: true
+created: 2026-10-20T18:33:39.258Z
+modified: 2026-11-25T17:20:40.831Z
 tags:
   - neuro
   - physio
   - S3
 ---
+
 La synase chimique est la communication **synaptique** par médiateur **chimique** = transmission d’un [[Influx Nerveux]] (= plusieurs [[Potentiel d’Action|PA]]) d’une cellule présynaptique à une cellule cible postsynaptique.
 La transmission est **unidirectionnelle**.
 # Synapse Chimique
-![[Pasted image 20261019171156.png]]
+![[Ressources/Attachements/Pasted image 20261019171156.png]]
 La synapse chimique est constituée de:
 1. L’**Elément présynaptique**: c’est **toujours** un neurone: le **bouton synaptique** (ronflement de la terminaison axonale). Ils présentent des **Vésicules synaptiques** qui libèrent des médiateurs/NT. Ce mécanisme consomme de l’ATP, et le bouton présente donc des mitochondrie
 2. **Fente synaptiques**: c’est l’**espace** entre l’élément pré et post-synaptique. Contient les enzymes qui dégradent les NT après la transmission.

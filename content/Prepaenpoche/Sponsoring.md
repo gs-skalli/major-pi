@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-08-11T22:49:16.536Z
+modified: 2026-11-15T15:19:55.662Z
+---
 ## ✅ Envoyé
 - EMSI (Casablanca, Rabat, Fès, Agadir, Marrakech, Tanger)
 - EAC (école architecture casa)

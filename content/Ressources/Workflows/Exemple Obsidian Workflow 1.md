@@ -1,12 +1,14 @@
 ---
+publish: true
 title: '"A Use Case for Medical School"'
-source: https://www.reddit.com/r/ObsidianMD/comments/u7kxdp/a_use_case_for_medical_school/
+created: 2026-08-11T22:49:21.272Z
+modified: 2026-11-15T15:19:58.678Z
 tags:
   - clippings
   - workflow
   - ideas
-watched: true
 ---
+
 # "A Use Case for Medical School"
 
 Multiple people commented under my last post asking about my workflow with Obsidian as a medical student, so I wanted to make a somewhat detailed post explaining it. Note that I only started using Obsidian 2 months ago, so this is a work in progress. Also, a caveat: your mileage may vary. The brilliance of Obsidian is in its customizability, allowing you to mold the software to your style of thinking - NOT the other way around!!! Only use this for inspiration, not as a definitive guide on how to use Obsidian for medical students.

@@ -1,14 +1,17 @@
 ---
+publish: true
+aliases:
+  - Viscérocrâne
+created: 2026-09-07T17:10:38.076Z
+modified: 2026-12-13T17:31:50.907Z
 tags:
   - anatomie
   - ostheo
   - tp
   - orl
   - S3
-retention: 🔴 Non acquis
-aliases:
-  - Viscérocrâne
 ---
+
 Le **Viscérocrâne** ou **Splanchnocrâne** est un ensemble de **14** os (= 6 pairs + 2 impairs) qui s’imbrique/soude entre eux pour former des **grottes** → réceptacles pour les organes des sens (ex: orbites, cavité nasale, orale etc…).
 Les os de la face forment:
 - Le **Massif Facial**, non mobile
@@ -30,24 +33,24 @@ L’os **propre du nez** est **pair**, et constitue la partie **osseuse** du nez
 Il s’**articule**, en formant des **sutures**, avec l’os frontal, le maxillaire et l’os nasal adjacent.
 
 C’est le **pare choc antérieur** du crâne: l’os nasal est le premier os fracturé en cas de coup sur la partie antérieur de la face.
-![[nasal.png|384]]
+![[Ressources/Attachements/nasal.png|384]]
 ## II) Le Zygomatique
 Os **pair**, il constitue les “pommettes”.
 Il s’**articule** avec: le frontal, maxillaire, et le temporal en formant l’**arcade zygomatique**.
 >”Le **pare choc latéral** de la face”, pareil que pour le nasal, un traumatisme latéral entraîne une fracture du zygomatique, et l’effondrement de la pommette.
 
-![[zygomatique.png|444]]
+![[Ressources/Attachements/zygomatique.png|444]]
 ## III) Le Vomer
 Os **impair** et triangulaire, il sépare les FN au niveau des **choanes** (= orifices post int des FN, ils s'ouvrent dans le rhinopharynx):
-![[choanes.png|664]]
+![[Ressources/Attachements/choanes.png|664]]
 C’est la partie médiane de la **cavité nasale** (= couloir à 4 parois: sup ou toit, inf ou plancher, lat, et méd) → Il participe à la **cloison nasale** qui sépare les 2 fosses nasales.
-![[vomer.png|436]]
+![[Ressources/Attachements/vomer.png|436]]
 ## IV) Le Cornet inférieur
 >Le “videur de boite de nuit”, il protège les cavités nasales des agressions extérieures.
 
 Os **plat** et **pair**, il constitue la partie inférieure de la paroi latérale de la cavité nasale.
 Il est entouré d’une **muqueuse érectile**: prend du volume et bouche le nez à l’irritation (ex: rhume, allergies), donc elle protège les FN et permet l’humidification et le réchauffement de l’air
-![[cornet_inf.png|351]]
+![[Ressources/Attachements/cornet_inf.png|351]]
 ## V) Le Palatin
 Os **pair** en forme de “L majuscule”, il est au fond de la fosse nasale (en arrière du maxillaire) et rentre dans la constitution de sa face latérale et inférieure. 
 
@@ -57,17 +60,17 @@ La jonction des deux **lames horizontales** des palatins participe:
 Cela est possible puisque la cavité buccale est le **voisin** inférieur de la fosse nasale.
 
 Les deux **lames verticales** participent à la **cloison latérale** des fosses nasales.
-![[palatin.png|452]]
+![[Ressources/Attachements/palatin.png|452]]
 ## VI) Le Lacrymal
 
 > [!info]+ Appareil Lacrymal
 > Les larmes nettoie constamment la cornée de l’intérieur vers l’extérieur, en passant du [[Œil|sac lacrymal]], à la fosse nasale, jusqu’à l’estomac, par des “canalisation” → l’os lacrymal (l’os “9adouss”).
 > Quand on pleure c’est comme une inondation des égouts et ca “sort de partout".
-![[app_lacrymal.png|329]]
+![[Ressources/Attachements/app_lacrymal.png|329]]
 
 Le plus petit os de la face, il est pair, et rentre dans la constitution de l’**orbite** et de la fosse nasale.
 Il forme un orifice orbitaire avec le maxillaire: c’est la **fosse du sac lacrymal**.
-![[lacrymal.png|530]]
+![[Ressources/Attachements/lacrymal.png|530]]
 ## VII) Le Maxillaire
 > L’os **maxillaire** et la **mandibule** sont comme Messi et Ronaldo, ils sont exceptionnels parmi les os du crane: Ils portent des **dents**!
 
@@ -90,7 +93,7 @@ Il présente 3 processus:
 - **Frontal**
 - **Palatin**
 - **Zygomatique**
-![[maxillaire_ant.png|437]]
+![[Ressources/Attachements/maxillaire_ant.png|437]]
 >**Mnémotechnique**: Penser à la formation **4-3-3**
 
 Le foramen infra-orbitaire laisse passage au **N sous orbitaire** branche sensitive du N maxillaire donc une branche du **Trijumeau** (V, voir [[Spécialités/Neurologie/Nerfs crâniens]]).
@@ -100,7 +103,7 @@ Le foramen infra-orbitaire laisse passage au **N sous orbitaire** branche sensit
 Os **impair**, **mobile**, il forme la partie inférieure de la face. C’est un os **plein**! ($\neq$ maxillaire).
 La mandibule est constitué d’un **corps** et d’un **Ramus** (2 processus).
 ### Corps
-![[mandibule_post.png|573]]
+![[Ressources/Attachements/mandibule_post.png|573]]
 Il présente deux **bords**:
 - **Supérieur** ou **alvéolo-dentaire**: porte les dents
 - **Inférieur**: lisse et **sous cutané**
@@ -109,7 +112,7 @@ Il présente deux **faces**:
 - **Latérale**: percée du **foramen mentonnier**, qui laisse passage au A,V et N **mentonnier** (branche terminale du [[Spécialités/Neurologie/Nerfs crâniens|V.3]]). 
 - **Médiale**: présente les fosses **submandibulaire** et **sublinguale**, avec la **ligne mylo-hyoïdienne** entre les deux → **sépare** la cavité orale du cou (par le muscle mylo-hyoïdien)
 ### Ramus
-![[ramus_post.png|588]]
+![[Ressources/Attachements/ramus_post.png|588]]
 Il prolonge le corps en deux **branches montantes** (ou processus).
 Chaque branche présente 4 **bords**:
 - **Supérieur**: formé (d’arrière en avant) par le **condyle**, l’**échancrure** mandibulaire et le processus **coronoïde** 
@@ -143,11 +146,11 @@ Il forme avec l’os temporal (cf. [[Neurocrâne]]) le **trou déchiré antérie
 
 Les grandes et petites ailes forment la **fissure orbitaire supérieure** qui laisse passage au nerfs **oculomoteur** ([[Spécialités/Neurologie/Nerfs crâniens|III]]), **trochléaire** ([[Spécialités/Neurologie/Nerfs crâniens|IV]]), et une partie de l’**ophtalmique** ([[Spécialités/Neurologie/Nerfs crâniens|V.1]]).
 
-![[sphenoide.png|Capture d'écran 2026-09-14 221749.png]]
+![[Ressources/Attachements/sphenoide.png|Capture d'écran 2026-09-14 221749.png]]
 ## X) L’Ethmoïde
 Os **impair** et **médian**, il participe à la cloison nasale.
 Il est **situé** à la base du crâne et s’**articule** avec: le sphénoïde, l’incisure éthmoïdale du frontal, le vomer et les parois des orbites et des fosses nasale.
-![[ethmoide_lat.png|635]]
+![[Ressources/Attachements/ethmoide_lat.png|635]]
 
 Il est constitué de:
 - **Lame criblée**, fragile, percée de petits trous laissant passage aux **filets du nerf olfactif** ([[Spécialités/Neurologie/Nerfs crâniens|I]])
@@ -161,7 +164,7 @@ Il est constitué de:
 > - La **lame criblée** est très fine, et un traumatisme au nez entraîne souvent une fracture de la lame criblée et une section du filet olfactif, donc une perte d’odorat.
 > - La **lame papyracée**, elle aussi très fine, latérale aux labyrinthes, permet le passage de l’infection vers les orbites en cas de **[[sinusite]]**, et donc causer un **abcès orbitaire** et/ou une **tumeur endocrânienne**.
 
-![[ethmoide_post.png|287]]
+![[Ressources/Attachements/ethmoide_post.png|287]]
 ## XI) Le Frontal
 Os **Plat**, **Impair** et **Médian**
 → Participe à la formation du neurocrâne et du massif facial.
@@ -176,7 +179,7 @@ Il est formé de 2 **faces**:
 - **Antérieure**/Exocrânienne
 - **Postérieur**/Endocrânienne
 ### A) Face Antérieure (exocrânienne)
-![[frontal_exocrane.png|593]]
+![[Ressources/Attachements/frontal_exocrane.png|593]]
 Elle est formée de 3 parties anatomique: 
 - Partie Frontale ou l’**Ecaille**, convexe et supérieure, qui forme le relief du front
 - Partie **Orbitaire**, qui forme le plancher des orbites
@@ -196,7 +199,7 @@ La partie orbito-nasale présente:
 
 L’os frontal est creusé de deux **[[Sinus Faciaux|sinus frontaux]]**. Ils communiquent (et sont drainés) avec les fosses nasales par le canal **fronto-nasal**. 
 ### B) Face Postérieur (endocrânienne)
-![[frontal_endocrane.png|606]]
+![[Ressources/Attachements/frontal_endocrane.png|606]]
 
 La **soudure sagittale** se prolonge par une gouttière à deux lèvres latérales qui livre passage au **sinus sagittal supérieur** (voir vascularisation [[Spécialités/Neurologie/Cerveau]]).
 
@@ -204,7 +207,7 @@ La **crête frontale** permet l’insertion de la **faux du cerveau** (cf. [[Mé
 
 Le **foramen caecum** est à l’embouchure de la crête frontale. Il est fermé chez la plupart des gens, mais chez environ 1 % des individus, il reste ouvert et laisse passer une **veine émissaire** → relie les veines de la cavité nasale au sinus sagittal supérieur.
 ### C) Vue Inférieure
-![[frontal_inf.png|517]]
+![[Ressources/Attachements/frontal_inf.png|517]]
 
 En vue inférieure, on peut observer au niveau de l’orbite:
 - Face **orbitaire**
@@ -215,20 +218,20 @@ L’os éthmoïde s’insère sur l’incisure éthmoïdale du frontal.
 
 La face endocrânienne présente des fossettes granulaires (cf. [[Méninges|vascularisation des méninges]]) de part et d’autre du SSS.
 # Cavités externes de la face
-![[cavite_crane.png|622]]
+![[Ressources/Attachements/cavite_crane.png|622]]
 La face présente 3 cavités **externes**:
 - **Orbites**
 - Fosses **Nasales**
 - Cavité **Buccale** (ou orale)
 ## 1. Fosses Orbitaires
-![[orbite.png]]
+![[Ressources/Attachements/orbite.png]]
 Elles présentes 4 parois:
 - **Supérieure**: **partie orbitaire** du Frontal + la **petite aile** du Sphénoïde
 - **Inférieure**: face supérieure du Maxillaire + Zygomatique + processus **orbitaire** du Palatin
 - **Médiale**: branche montante du Maxillaire + Lacrymal + lame papyracée (ou orbitaire) de l’Ethmoïde 
 - **Latérale**: Zygomatique + la **grande aile** du Sphénoïde
 ## 2. Fosses Nasales
-![[fosse_nasale.jpeg|437]]
+![[Ressources/Attachements/fosse_nasale.jpeg|437]]
 Elles présentent 4 parois:
 - **Supérieur ou Toit** (d’avant en arrière): fronto-nasal + lame criblée de l’éthmoïde + sphénoïde
 - **Inférieur** ou **Plancher**: p. palatins des maxillaires ($\frac{2}{3}$ ant) + l. horizontales des os palatins ($\frac{1}{3}$ post)
@@ -260,7 +263,7 @@ Ils ont la spécificité de ne **pas** avoir de **paroi propre**.
 >Une **Sinusite** peut causer un **abcès orbitaire** et une **tumeur endocrânienne**, puisque la **lame papyracée** de l’éthmoïde, très fine permet le passage de la bactéries vers les orbites. 
 
 > [!info]- Hernie Orbitaire
-> ![[Pasted image 20261026185952.png]]
+> ![[Ressources/Attachements/Pasted image 20261026185952.png]]
 > Il y a un contact **direct** entre l’os maxillaire et la fosse lacrymale. Un traumatisme du plancher de l’orbite peut cause l’œil de chuter dans le **sinus maxillaire**: c’est l’**hernie orbitaire**.
 # Orifices de la face
 

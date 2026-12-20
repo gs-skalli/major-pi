@@ -1,16 +1,20 @@
 ---
+publish: true
 aliases:
   - système adrénergique
   - système orthosympathique
   - système sympathique
+created: 2026-10-17T13:43:08.252Z
+modified: 2026-12-16T17:18:43.196Z
 tags:
   - neuro
   - anatomie
 ---
+
 Le SN **sympathique** ou orthosympathique ou **adrénergique**, est fait partie du SNA: c’est le système de l’**alerte**.
 Son principal [[Neurotransmetteurs|NT]] est la [[noradrénaline]].
 # Anatomie
-![[Pasted image 20261017145228.png|696]]
+![[Ressources/Attachements/Pasted image 20261017145228.png|696]]
 
 1. **Hypothalamus**: Centre neuro-végétatif
 	Décide et coordonne la réponse globale (stress, thermorégulation, pression artérielle) en envoyant ses ordres vers le bas via le cordon latéral de la moelle: c’est le premier neurone du système sympathique, le neurone **central (N1)**

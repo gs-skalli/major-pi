@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-12-03T15:03:14.984Z
+modified: 2026-12-05T06:34:02.602Z
+---
 objectif du cours: retenir ce qui est commun (habituel, avec l’age souvent) de ce qui est symptomatique (cancer, infection, grave etc…)
 
 lombalgie basse: juste au dessus des fesses

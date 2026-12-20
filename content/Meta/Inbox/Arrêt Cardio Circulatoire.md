@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-12T10:08:47.117Z
+modified: 2026-11-15T15:21:03.855Z
+---
 Pronostic ACC dpd durée anoxie cérébrale
 Après 4 minutes la moitié des cellules cérébrales sont mortes
 $$\text{Time is brain}$$

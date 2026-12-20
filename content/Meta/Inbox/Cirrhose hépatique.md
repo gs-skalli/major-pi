@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-24T10:12:52.256Z
+modified: 2026-11-15T15:21:05.615Z
+---
 back pressure on portal vein, ejection de fluides + retention cellulaire d’eau = ascite
 infection → cloudy fluid, traumatic → bloody; fluid must be sent for culture
 

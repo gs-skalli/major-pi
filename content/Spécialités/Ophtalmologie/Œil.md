@@ -1,17 +1,21 @@
 ---
+publish: true
+aliases:
+  - oeil
+created: 2026-10-26T16:50:32.648Z
+modified: 2026-12-16T18:02:42.862Z
 tags:
   - orl
   - anatomie
   - S3
-aliases:
-  - oeil
 ---
-![[Capture d'écran 2026-10-24 120714.png|579]]
+
+![[Ressources/Attachements/Capture d'écran 2026-10-24 120714.png|579]]
 L'**œil** est l’organe des sens qui permet la perception visuelle. Comme tout les organes “précieux” du corps, il est protégé par une cavité osseuse: l’[[Splanchnocrâne|orbite]].
 # Embryologie
 > [!info]- Rappel: Embryologie de l’Encéphale
 > Pendant le neurulation (3s), l’**ectoderme** s’épaissit pour former la **plaque neurale**, qui se replie pour former le **tube neural**.
-> -![[cerveau_embryo.png|506]]
+> -![[Ressources/Attachements/cerveau_embryo.png|506]]
 > L’extrémité antérieure se dilate et forme 3 vésicules primaires (4s):
 > - **Mésencéphale**, forme le cerveau moyen (tronc supérieur)
 > - **Rhombencéphale**, devient (en 5s) **métencéphale** (pont et cervelet) et **myélencéphale** (bulbe rachidien)
@@ -19,7 +23,7 @@ L'**œil** est l’organe des sens qui permet la perception visuelle. Comme tout
 > 	- Vésicules **télencéphalique**: s’enroulent en C (en avant et en haut, puis en arrière et en bas) pour former les [[Spécialités/Neurologie/Cerveau|hémisphères]]
 > 	- **Diencéphale**.
 
-![[Pasted image 20261026183130.png|499]]
+![[Ressources/Attachements/Pasted image 20261026183130.png|499]]
 Le **Diencéphale** s’**évagine** en 2 parties:
 - une centrale (**5s**), qui formera l’**hypophyse**
 - deux parties latérales (**3s**, à ce stade on parle de prosencéphale pas de diencéphale), pour former les **vésicules optiques primitives**: C’est l’ébauche des parois **postérieures** de l’œil.
@@ -32,7 +36,7 @@ L’**ectoderme** formera les parois et éléments antérieurs de l’œil.
 
 L’œil ou **globe oculaire**, loge dans la fosse ou [[Splanchnocrâne|cavité orbitaire]].
 ## Rappel: Cavité Orbitaire
- ![[orbite.png]] Elles présentes 4 **parois**:
+ ![[Ressources/Attachements/orbite.png]] Elles présentes 4 **parois**:
 - **Supérieure ou toit**: **partie orbitaire** du Frontal + la **petite aile** du Sphénoïde
 - **Inférieure ou plancher**: face supérieure du Maxillaire + Zygomatique + processus **orbitaire** du Palatin
 - **Médiale**: branche montante du Maxillaire + Lacrymal + lame papyracée (ou orbitaire) de l’Ethmoïde 
@@ -51,7 +55,7 @@ Elle présente plusieurs **orifices**:
 | **Foramen rond**                 | Sphénoïde               | Nf **maxillaire** ([[Spécialités/Neurologie/Nerfs crâniens\|V.2]])                                                                                                                                                   |
 
 > [!info]- Point Clinique: Hernie Orbitaire
-> ![[Pasted image 20261026185952.png]]
+> ![[Ressources/Attachements/Pasted image 20261026185952.png]]
 > Il y a un contact **direct** entre l’os maxillaire et la fosse lacrymale. Un traumatisme du plancher de l’orbite peut cause l’œil de chuter dans le **sinus maxillaire**: c’est l’**hernie orbitaire**.
 
 Le globe oculaire est fixé dans la cavité orbitaire par (seulement) des **muscles** et de la **graisse** (elle permet l’absorption des chocs).
@@ -63,13 +67,13 @@ L’œil est un **globe**, et chez l’œil **emmétrope** (= normal) on a:
 - D. **Vertical** $= 23mm$
 
 > [!info]- Myopie et Hypermétropie
->![[myo-hyperm.jpeg]] 
+>![[Ressources/Attachements/myo-hyperm.jpeg]] 
 >- Diamètre sagittal $\gt 25mm$, L’image se forme en avant de la rétine .
 >   $\implies$ L'œil est **Myope**: troubles de la vision de loin
 > - Diamètre sagittal $\lt 22mm$, L’image se forme en arrière de la rétine. 
 >   $\implies$ L'œil est **Hypermétrope**: troubles de la vision de près + **hypertonie** oculaire (petit yeux) donc risque accru de [[Glaucome]]
 
-![[Pasted image 20261026194746.png|611]]
+![[Ressources/Attachements/Pasted image 20261026194746.png|611]]
 Si on considère l’œil comme une cavité, elle serait constitué du:
 - **Contenant**: c’est la **Sclère**
 - **Contenu**: l’**uvée**, les **milieux transparents** (cornée, cristallin etc…) et la **rétine**
@@ -120,14 +124,14 @@ Elle est tapissée en avant du **film lacrymal**, fixé sur la cornée par du mu
 > Cela cause une **photophobie** (sensibilité à la lumière++) et une vision floue. On traite par **collyres** hydratants.
 
 La cornée est constituée de 5 couches:
-![[Pasted image 20261027181254.png|532]]
+![[Ressources/Attachements/Pasted image 20261027181254.png|532]]
 1. **Epithélium**: en contact direct avec le film lacrymal. Il se renouvelle constamment et donc a besoin d’être bien hydraté.
 2. **Membrane de Bowman**
 3. **Stroma**: composée de lamelles de collagène ordonnées et parallèles (cette disposition permet sa transparence), kératocytes (fibrocytes cornéens) et de substance fondamentale
 > [!info]- Leucome
 > Les fibres de collagènes du **stroma** de la cornée sont disposées **parallèlement** et forment un tissu **transparent** et fragile.
 > Une **Kératite**, un traumatisme oculaire, ou une infection bactérienne (*Chlamydia trachomatis*) peut entraîner une lésion du stroma de la cornée, qui est réparée par les fibroblastes. Ils synthétisent des nouvelles fibres de manière anarchiques (tissu cicatriciel), et cela rend le tissu opaque: c’est l’**opacité cornéenne centrale** ou **Leucome**.
-> ![[Pasted image 20261026201056.png]]
+> ![[Ressources/Attachements/Pasted image 20261026201056.png]]
 > Le seul traitement efficace est la **kératoplastie** (greffe de cornée) qu’on prélève chez des donneurs décédés. C’est la greffe la plus simple puisque la cornée est **avasculaire** donc aucun risque de rejet.
 4. **Membrane de Descemet**: lame basale
 5. **Endothélium**: elle permet les **échanges** entre le stroma et l’**humeur aqueuse** (hydrate le stroma alors que le film hydrate l’épithélium), elle présente des jonctions serrées et des pompes $Na^+$/$K^+$ qui empêche l’inondation de la cornée.
@@ -136,7 +140,7 @@ La cornée est constituée de 5 couches:
 #### Limbe
 C’est la zone d’union de la cornée et de la sclère.
 ### Tunique Vasculaire ou Uvée
-![[Pasted image 20261028121903.png]]
+![[Ressources/Attachements/Pasted image 20261028121903.png]]
 C’est la tunique ou **tractus uvéal**, constituée de 3 parties (d’arrière en avant): la **choroïde**, le **corps ciliaire** et l’**iris**.
 #### Choroïde
 La choroïde est une couche **vasculaire** qui tapisse l’intérieur de la **sclère** (situé entre elle et la rétine). 
@@ -144,7 +148,7 @@ C’est le tissu nourricier de l’œil: il apporte l’oxygène et les nutrimen
 Elle est **pigmentée** (donc haute concentration de **mélanine**) et protège le passage du faisceau lumineux à travers la sclère (principe de la chambre noire, cf. éblouissement).
 Il se continue par les corps ciliaire au niveau de l’**ora serrata**.
 #### Corps Ciliaire
-![[oeil_CI.png]]
+![[Ressources/Attachements/oeil_CI.png]]
 Le corps ciliaire est un **anneau** sphérique entre l’ora serrata et l’iris. Il est relié au cristallin par les **fibres zonulaires**.
 Il est constitué des:
 - **Muscles Ciliaires**: ils règlent le **bombement** du cristallin grâces aux **fibres zonulaires** (ou zonula): c’est le muscle de l’**accommodation** de la vision de près
@@ -154,10 +158,10 @@ Il est constitué des:
 - **Procès Ciliaires**: ils sécrètent l’**humeur aqueuse** (nutrition du cristallin et de la cornée)
 > [!info]- Glaucome
 > **L'humeur aqueuse** est sécrétée en permanence par les **processus ciliaires** dans la chambre postérieure, passe à travers la pupille, puis est éliminée dans la chambre antérieure (sinus veineux) via le **trabéculum** ou **angle irido-cornéen**.
->![[Pasted image 20261018133139.png|700]]
+>![[Ressources/Attachements/Pasted image 20261018133139.png|700]]
 >Si le trabéculum s'altère ou se bloque = $\searrow$ de la résorption d'humeur aqueuse = $\nearrow P_{IO}$ soit une **hypertonie oculaire** = compréssion mécaniques des vx (**ischémie**) et des fibres nerveuses de la **rétine** (papille): c’est le [[glaucome]].
 #### Iris
-![[iris.png]]
+![[Ressources/Attachements/iris.png]]
 L’iris est la partie la plus antérieure de l’uvée. Il est percé à son centre par un orifice: c’est la **pupille**.
 
 L’iris est le **diaphragme** circulaire du globe oculaire: il **règle l’entrée** de la lumière (selon l’intensité lumineuse: rétrécie le jour, dilatée en obscurité) par la **variation du diamètre** de la pupille (permet le fond d’œil: dilatation de la pupille pour l’observation des structure internes).
@@ -192,7 +196,7 @@ Elle est concentrée en **bâtonnets**: les [[Photorécepteurs]] de la vision **
 #### Partie Optique
 La partie située en arrière de l’ora serrata, appliquée sur la choroïde.
 Elle est épaisse, formée de 10 couches (de l’extérieur vers l’intérieur):
-![[Pasted image 20261030104652.png|388]]
+![[Ressources/Attachements/Pasted image 20261030104652.png|388]]
 1. **Epithélium pigmentaire**: pigmentée pour réfléchir la lumière. En contact avec les [[Photorécepteurs]] qui s’insèrent dedans. Elle se renouvellent constamment et aussi en cas de lésion, sinon perte visuelle (ex: dégénérescence maculaire liée à l’âge DMLA)
 2. **Neuroépithélium**: c’est la couche des **photorécepteurs**. Ils contiennent les protéines d’opsines pigmentées (rouge/vert/bleu), permettent la vision des couleurs.
 3. Membrane limitante ext
@@ -205,14 +209,14 @@ Fonctionnellement, les cellules **bipolaires** sont les **1er neurone** de la vo
 >L’examen du **fond d’œil** permet l’exploration de la rétine et de la macula.
 >Plusieurs pathologies peuvent avoir des conséquences observable sur la rétine (ex: Rétinopathie diabétique, Vascularite systémique, Amylose, Adénome hypophysaire, HTIC etc…), qui permet donc de renseigner sur l’état interne du corps → toute les **anomalies du crâne** se montrent sur le nerf optique.
 
-![[Pasted image 20261031153913.png|700]]
+![[Ressources/Attachements/Pasted image 20261031153913.png|700]]
 On distingue 2 zones:
 - **Macula** ou **tache jaune**: petite zone très concentrée en **cônes**, les [[Photorécepteurs]] de la vision précise/détails (en éclairage diurne = jour), les **couleurs** (ils sont pigmentés: rouge/vert/bleu), et le champ de vision central. La rotation de l’œil permet de poser l’objet sur la macula. 
   La macula présente en son centre un “écartement" ou dépression: la **fovéola** → elle permet le passage **direct** (sans passer par les cellules ganglionnaires etc…) de la lumière vers les photorécepteurs.
-	![[Capture d'écran 2026-10-30 100805.png|645]]
+	![[Ressources/Attachements/Capture d'écran 2026-10-30 100805.png|645]]
 - **Papille** ou **tache aveugle**: c’est la zone de sortie/fusion des axones des cellules ganglionnaires (2ème neurone) pour former le **nerf optique** ([[Spécialités/Neurologie/Nerfs crâniens|II]])
 > [!info]- Excavation papillaire
-> ![[Pasted image 20261031151054.png]]
+> ![[Ressources/Attachements/Pasted image 20261031151054.png]]
 Normalement, la papille présente une petite dépression centrale peu profonde: c’est **l’excavation papillaire**. Lorsque les fibres nerveuses du nerf optique se détruisent (ex: [[Glaucome]]), l'excavation devient plus large et plus profonde, cela est visible avec un fond d’oeil.
 
 La rétine est doublement vascularisée: système choriocapillaire et artérielle propre (intra-rétiniennes).
@@ -238,7 +242,7 @@ Les **fibres zonulaires** des muscles ciliaires s’insèrent au niveau des face
 > Il n’y a pas de traitement définitif: lunettes correctrices.
 
 Le cristallin est un tissu **épithélial**, formé d’une capsule, d’un épithélium cubique antérieur et de couches de fibres concentriques (en oignon): les **fibres cristalliniennes** (formé de protéines de cristallines).
-![[Pasted image 20261031181708.png|700]]
+![[Ressources/Attachements/Pasted image 20261031181708.png|700]]
 Les nouvelles fibres se **renouvellent** en permanence à la périphérie. Elles viennent comprimer les anciennes fibres vers le centre.
 - Le noyau (au centre): Les fibres les plus vieilles, compactées depuis la naissance.
 - Le cortex (autour): Les fibres les plus récentes, encore souples
@@ -274,7 +278,7 @@ Ils prennent tous origine de l’**orbite**.
 - 4 muscles **droits**: médial, supérieur, latéral et inférieur. 
 - 2 muscles **obliques**: supérieur et inférieur
 
-![[Pasted image 20261101103507.png]]
+![[Ressources/Attachements/Pasted image 20261101103507.png]]
 
 Le globe peut adopter **9** positions: 1 position **primaire** de repos, et 8 **mouvements**: (élévation/abaissement, abduction/adduction, ou leur combinaison).
 
@@ -295,13 +299,13 @@ Le muscle **releveur de la paupière supérieure** prend origine au dessus de l�
 Les **paupières** sont des structure **cutanéo-musculomembraneuse** qui recouvre la face antérieure de l’œil: ils maintiennent la forme du globe, le protègent des traumatismes extérieurs, permettent le drainage lacrymal et l’expression mimique.
 Il existe deux paupières (supérieur et inférieur) qui forment la fente ou **commissure palpébrale**.
 
-![[Capture d'écran 2026-11-01 175601.png]]
+![[Ressources/Attachements/Capture d'écran 2026-11-01 175601.png]]
 
 La paupière présente 2 **faces**:
 - **Antérieure** ou cutanée, présente un bord libre pour l’insertion des cils
 - **Postérieure**: **conjonctive**, moule la face antérieur de l’œil
 
-![[Capture d'écran 2026-11-01 175318.png|606]]
+![[Ressources/Attachements/Capture d'écran 2026-11-01 175318.png|606]]
 
 Elle est constituée (d’arrière en avant) de:
 1. **Conjonctive**: membrane muqueuse mince, lisse et translucide. Elle présente 3 portions.
@@ -313,7 +317,7 @@ Elle est constituée (d’arrière en avant) de:
 ## D) Appareil Lacrymal
 L'**appareil lacrymal** est l'ensemble des structures anatomiques responsables de la production, de la répartition et du drainage des larmes (ou **film lacrymal**).
 Il comprend l’appareil sécréteur ou glandes lacrymales, et l’appareil excréteur ou voies de drainage (canalicules, sac etc…)
-![[Capture d'écran 2026-11-01 180650.png]]
+![[Ressources/Attachements/Capture d'écran 2026-11-01 180650.png]]
 ### Glandes Lacrymales
 Deux types:
 - Glande lacrymale **principale**: elle permet la **sécrétion** des larmes, elle est située à l’angle supéro-latéral ($\nwarrow$) de la cavité orbitaire.
@@ -326,7 +330,7 @@ Deux types:
 ### Voies Lacrymales
 Par le battements des paupières, les larmes se collectent par les **points lacrymaux**, les orifices situés dans le **caroncule**, qui les relies vers les **canalicules lacrymaux**. Les canalicules se terminent en un **canal d’union**, qui se jette dans le **sac lacrymal**.
 Le sac lacrymal est un **réservoir** contenu dans l’os lacrymal, qui se vide par le **conduit lacrymo-nasal** qui s’ouvre dans la **fosse nasale**.
-![[app_lacrymal.png|436]]
+![[Ressources/Attachements/app_lacrymal.png|436]]
 $$\text{G.L.P} \rightarrow \text{Points L} \rightarrow \text{Canalicules} \rightarrow \text{C. d'union} \rightarrow \text{Sac Lacrymal} \rightarrow \text{C. Lacrymonasal} \rightarrow \text{F. Nasale}$$
 Au niveau du caroncules, l’œil sécrète la **chassie** (ou “caca d’œil”) pour protéger le canal lacrymal pendant la nuit. 
 # Anatomie Fonctionnelle

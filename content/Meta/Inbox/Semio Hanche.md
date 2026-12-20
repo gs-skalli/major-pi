@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-12-03T14:02:59.350Z
+modified: 2026-12-05T06:34:02.595Z
+---
 Hanche anatomiquement = articulation coxo-fémorale
 dans un premier temps, si douleur à la racine du membre est ce que c’est l’articulation ou bien le reste (diagnostic differentiel, musculaire, osseux, veineux, douleur projetée etc…)
 

@@ -1,10 +1,14 @@
 ---
+publish: true
 aliases:
   - DA
+created: 2026-10-17T12:50:33.272Z
+modified: 2026-11-25T17:21:16.730Z
 tags:
   - neuro
   - NT
 ---
+
 [[Neurotransmetteurs|Neurotransmetteur]] **Monoamine** à récepteurs **dopaminergiques**:
 - **Famille $D_1$-like ($D_1, D_5$) :** Effet globalement **excitateur**.
 - **Famille $D_2$-like ($D_2, D_3, D_4$) :** Effet globalement **inhibiteur**

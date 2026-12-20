@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-26T18:09:47.614Z
+modified: 2026-12-07T23:03:54.095Z
+---
 L'**oreille** est l'organe pair de l'**audition** et de l'**équilibre**.
 # Anatomie Fonctionnelle
 L’oreille est contenu en grande partie dans le **rocher** (pyramide pétreuse) **de l’os temporal** (voir [[Splanchnocrâne]]).
@@ -25,7 +30,7 @@ Il est fixé au crâne en arrière de l’articulation temporo-mandibulaire par:
 Le pavillon est orienté par les muscles auriculaires, et forme avec la paroi du crâne un angle de **30°**.
 
 Le pavillon présente deux faces: latérale et médiale
-![[Illustration_sans_titre-3.png|637]]
+![[Ressources/Attachements/Illustration_sans_titre-3.png|637]]
 La face **latérale** présente une dépression: la **conque**, où s’ouvre le méat acoustique externe.
 Autour de la conque, la face latérale présente 4 **saillies** (de l’antérieur au postérieur):
 - **Tragus**
@@ -46,7 +51,7 @@ Dans sa partie latérale il présente des **glandes sébacées cérumineuses** e
 Il s’étend du fond de la conque jusqu’à la membrane tympanique, en forme de *S* «italique», pour protéger l’accès au tympan.
 >Lors de l’examen du tympan, on tracte le pavillon en haut et en arrière pour déplisser l’oreille et révéler le tympan.
 
-![[conduit_aud_ext.png|642]]
+![[Ressources/Attachements/conduit_aud_ext.png|642]]
 Il est constitué d’une charpente (tapissée de peau):
 - **Fibro-cartilagineuse** (à l’extérieur du rocher) : ⅓ latéral (externe) en continuité avec la conque
 - **Osseuse** (à l’intérieur du rocher) : ⅔ médial, depuis le méat acoustique externe osseux jusqu’au tympan 
@@ -57,14 +62,14 @@ Elle est tapissée de **muqueuse** (≠ o. externe tapissée de peau) et remplie
 Elle est formée par 3 parties: la **caisse du tympan**, la **trompe d’Eustache** et les **cavités mastoïdiennes**.
 ### A) Caisse du Tympan
 La **caisse du tympan** est une **cavité** remplie d’air, creusée dans l’os temporal située entre l’oreille externe et interne.
-![[Capture d'écran 2026-11-28 111238.png|597]]
+![[Ressources/Attachements/Capture d'écran 2026-11-28 111238.png|597]]
 Le **contenant** de cette cavité est formée de **3 étages**:
 - **Epitympan**, ou **attique**: étage supérieur, présente le marteau et l’enclume
 - **Mésotympan**, ou **atrium**: étage moyen
 - **Hypotympan**: étage inférieur
 La paroi latérale de la caisse est la frontière avec le conduit auditif externe: le **tympan**.
 #### Parois de la Caisse
-![[Pasted image 20261128181725.png|662]]
+![[Ressources/Attachements/Pasted image 20261128181725.png|662]]
 La caisse présente 6 parois:
 - **Latérale** ou **tympanique**, externe: c’est la paroi tympanique ou **tympan**, frontière avec le conduit auditif externe
 - **Médiale** ou **labyrinthique**, interne
@@ -80,7 +85,7 @@ La caisse présente 6 parois:
 $\implies$Le tympan est donc tapissé à l’extérieur de peau, et à l’intérieur de **muqueuse**
 
 Le tympan (ou paroi latérale) est une **membrane translucide** (diffuse la lumière sans qu’on puisse distinguer les formes) et **tendue**/**enchâssée** dans l’os par l’**anilus** (comme une roue dans sa jante).
-![[Pasted image 20261128121028.png|700]]
+![[Ressources/Attachements/Pasted image 20261128121028.png|700]]
 Il présente 2 faces:
 - **Latérale** (tapissée de peau): présente en dessous de son centre l’**ombilic**, une dépression où se termine une strie blanchâtre dirigée en haut et en avant: c’est le **manche du marteau** (il dirige l’orientation du tympan)
 - **Médiale** (tapissée de muqueuse).
@@ -97,7 +102,7 @@ Les deux fenêtres s’ouvrent sur l’oreille interne.
 
 > [!info]+ Nerf Facial (VII)
 > Le nerf **facial** prend origine au niveau du sillon **bulbo-protubérentiel** du [[Tronc cérébral|TC]], avec deux racines: une motrice ([[Nerfs crâniens|VII]]) et une sensitive, le nerf intermédiaire de Wrisberg ([[Nerfs crâniens|VII-bis]]).
->![[Pasted image 20261129174837.png]]
+>![[Ressources/Attachements/Pasted image 20261129174837.png]]
 > Il suit un trajet à 3 portions:
 > 1. **Intracrânienne**: Il se dirige en avant, en dehors et en haut, accompagné du **VII-bis** et du nerf **vestibulo-cochléaire** (**VIII**). Ils pénètrent dans le **méat acoustique interne**, pour s’engager dans la pyramide pétreuse.
 > 2. **Intrapétreuse**, la plus longue, elle même en 3 portions:
@@ -112,7 +117,7 @@ Les deux fenêtres s’ouvrent sur l’oreille interne.
 L’oreille moyenne est une **cavité remplie d’air**.
 $\implies$cela permet la diffusion rapide des ondes sonores vers l’oreille interne via une une chaine articulée: c’est les **osselets**.
 
-![[Pasted image 20261128193742.png]]
+![[Ressources/Attachements/Pasted image 20261128193742.png]]
 Ils sont au nombre de 3:
 - **Marteau** (ou Malléus): c’est le plus long, il présente une tête, un col et un manche. Il est dirigé en bas est en arrière, et son manche est enchâssé dans le tympan.
 	→ Il s’articule avec l’enclume par l’articulation **Incudo-malléaire**
@@ -122,7 +127,7 @@ Ils sont au nombre de 3:
 
 La vibration du tympan est **transmise** et **amplifiée** le long de la **chaîne ossiculaire** articulée par un mécanisme de “piston”: Malléus → Incus → Stapès → fenêtre ovale.
 
-![[Pasted image 20261128185028.png|671]]
+![[Ressources/Attachements/Pasted image 20261128185028.png|671]]
 *Vue postérieure de l’oreille moyenne*
 La chaîne est **suspendue** par des **ligaments** fixée au tympan et à la fenêtre ovale.
 L’oreille est **protégée** par 2 **muscles** antagonistes (mécaniquement ≠ fonctionnellement):
@@ -134,7 +139,7 @@ L’oreille est **protégée** par 2 **muscles** antagonistes (mécaniquement �
 >”C’est la cheminée d’aération de l’oreille moyenne”
 
 La trompe auditive dite **trompe d’Eustache** est un conduit ostéo-cartilagineux qui relie la paroi antérieur de la caisse du tympan au **rhino-pharynx**.
-![[Pasted image 20261129083516.png|527]]
+![[Ressources/Attachements/Pasted image 20261129083516.png|527]]
 Le conduit est au départ **osseux** (⅓) ensuite il va devenir **cartilagineux** (⅔).
 >**NB**: Les ⅔ cartilagineux de la trompe **ne sont pas dans le rocher**. Ainsi, toute l’oreille est contenue dans l’os temporal **sauf**: le pavillon, le ⅓ externe du conduit auditif externe, et les ⅔ interne de la trompe.
 
@@ -142,7 +147,7 @@ Il prend origine de l’**orifice tympanique** (paroi antérieure de la caisse d
 Son trajet est **oblique** et dirigé vers l’avant, et traverse tout le fond du nez jusqu’à l’**ouverture pharyngienne** (paroi latérale du rhino-pharynx).
 
 > [!info]- Otite moyenne
-> ![[Pasted image 20261130183548.png]]
+> ![[Ressources/Attachements/Pasted image 20261130183548.png]]
 > Chez l’enfant, les otites moyennes d’origine pharyngée sont fréquentes, car la trompe d’Eustache est **plus courte, plus large et plus horizontale** que chez l'adulte.
 
 Il s’ouvre à chaque mouvement de **déglutition** à l’aide du **muscle Palatin**.
@@ -154,7 +159,7 @@ Ce sont des cavités creusées remplis d’**air** et tapissé de **muqueuses** 
 $\implies$Ils permettent l’**aération** de l’oreille moyenne et la **régulation de la pression**.
 >La muqueuse mastoïdienne est **continue** à celle du tympan: un infection du tympan peut remonter dans la mastoïde et provoquer une **méningite**.
 
-![[Capture d'écran 2026-11-29 074856.png|687]]
+![[Ressources/Attachements/Capture d'écran 2026-11-29 074856.png|687]]
 L’**antre mastoïdien** est la plus grande cellule mastoïdienne, et communique avec la **caisse** (paroi postérieure) par un canal étroit: l’**aditus ad antrum**.
 L’antre est entouré par des **cellules plus petites**.
 ## III. Oreille Interne

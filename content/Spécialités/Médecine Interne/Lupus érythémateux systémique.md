@@ -1,7 +1,10 @@
 ---
+publish: true
 aliases:
   - LES
   - Lupus
+created: 2026-09-23T17:44:15.063Z
+modified: 2026-11-15T15:21:16.539Z
 tags:
   - autoimmun
   - patho
@@ -9,6 +12,7 @@ tags:
   - chronique
   - IRA
 ---
+
 Le **lupus érythémateux systémique (LES)** est une maladie auto-immune chronique où le système immunitaire produit des auto-anticorps contre les propres constituants de l'organisme, en particulier contre des structures nucléaires (ADN, ribonucléoprotéines).
 
 # I. Physiopathologie
@@ -27,7 +31,7 @@ La maladie repose sur une réaction d'hypersensibilité de type III (à complexe
 Le lupus est une maladie **polyviscérale** caractérisée par une grande variabilité clinique et une évolution par poussées entremêlées de remissions.
 
 - **Atteintes cutanées :** **Érythème** (rougeures) facial en "aile de papillon" (ou vespertilio) épargnant les plis nasogéniens, photosensibilité marquée, et leçons discoïdes.
-![[erytheme.png|505]]
+![[Ressources/Attachements/erytheme.png|505]]
 - **Atteintes ostéo-articulaires :** Arthralgies et arthrites inflammatoires symétriques touchant préférentiellement les petites articulations (mains, poignets), de nature non érosive (rhumatisme de Jaccoud, déformations ex: doigts tordus vers ext).
 - **Atteinte rénale (Néphropathie lupique) :** Élément pronostique majeur. Elle va de la glomérulonéphrite mésangiale à la forme proliférative diffuse (stade IV), pouvant évoluer vers l'[[Transversal/Urgence - Secourisme/Insuffisance Rénale Aiguë|insuffisance rénale]] (organique) si elle n'est pas traitée.
 - **Atteintes séreuses :** Pleurésie et péricardite inflammatoires.

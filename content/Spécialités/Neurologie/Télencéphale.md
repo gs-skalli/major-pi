@@ -1,13 +1,17 @@
 ---
+publish: true
+created: 2026-10-07T17:58:54.807Z
+modified: 2026-12-15T16:39:58.498Z
 tags:
   - anatomie
   - neuro
 ---
+
 Le **Télencéphale** est l’élément latéral du cerveau.
 
 > [!info]- Rappel: Embryologie du Cerveau
 > Pendant le neurulation (3s), l’**ectoderme** s’épaissit pour former la **plaque neurale**, qui se replie pour former le **tube neural**. La partie en avant du tube donnera le cerveau et la partie arrière la moelle épinière.
-> ![[cerveau_embryo.png]]
+> ![[Ressources/Attachements/cerveau_embryo.png]]
 > L’extrémité antérieure se dilate et forme 3 vésicules primaires (4s):
 > - **Prosencéphale**, dévient **télencéphale** et **diencéphale** (5s)
 > - **Mésencéphale**, forme le cerveau moyen (tronc supérieur)
@@ -29,7 +33,7 @@ Il présente 3 **bords**, 3 **extrémités** et 3 **faces**:
 - Face **Médiale**
 ### 1. Face Latérale
 Elle est convexe, principalement formé par les hémisphères.
-![[hemisphere_lat.png|698]]
+![[Ressources/Attachements/hemisphere_lat.png|698]]
 On distingue les 4 grands **lobes**: **Frontal**, **Pariétal**, **Temporal** et **Occipital**.
 Les lobes sont séparés par les **sillons principaux profonds** ou **scissures**:
 - Sillon **Central**, ou scissure de **Rolando**, il sépare le lobe **frontal** (FA) du **pariétal** (PA).
@@ -41,7 +45,7 @@ Les lobes sont séparés par les **sillons principaux profonds** ou **scissures*
 Les **gyrus** sont séparés par des sillons **secondaires** moins profond (cf. lobes): **précentral**, **frontal sup** et **inf**, **post central**, **intra pariétal**, **temporal sup** et **inf**.
 ### 2. Face Médiale
 Elle est plane et verticale, constitué de deux parties: **libre** (hémisphère et corps calleux) et **adhérente** (diencéphale).
-![[cerveau_med.jpeg]]
+![[Ressources/Attachements/cerveau_med.jpeg]]
 On distingue les 4 grands lobes, mais aussi le lobe **limbique** (ou **gyrus cingulaire** cf. lobes).
 Les lobes sont séparés par les **sillons principaux profonds** ou **scissures**:
 - Sillon **Central**, ou scissure de **Rolando**, il sépare le frontal du pariétal
@@ -50,7 +54,7 @@ Les lobes sont séparés par les **sillons principaux profonds** ou **scissures*
 - Scissure **Calcarine** du lobe occipital
 - Sillon **Pariéto-Occipital**, qui sépare le lobe pariétal de l’occipital
 ### 3. Face Inférieure
-![[cerveau_inf.jpeg]]
+![[Ressources/Attachements/cerveau_inf.jpeg]]
 Limitée en dehors par le bord inférieur de la face latérale, en dedans par le bord inféro- médial.
 Elle est divisée par la **scissure de Sylvius** (ou sillon latéral) en **deux** parties:
 - **Antérieure**: **orbitaire**, présente: le sillon **orbitaire** en “**H**” (qui sépare le lobe frontal en 4 **gyri** (ant, lat etc… voir schéma); et le **bulbe** et tractus **olfactif** du Nf **olfactif** ([[Spécialités/Neurologie/Nerfs crâniens|I]])
@@ -58,7 +62,7 @@ Elle est divisée par la **scissure de Sylvius** (ou sillon latéral) en **deux*
 ## B) Lobes
 Le télencéphale est divisé en 6 lobes: Frontal, Pariétal, Temporal, Occipital, Insulaire, et Limbique.
 ### 1. Lobe Frontal
-![[lobe_frontal.png]]
+![[Ressources/Attachements/lobe_frontal.png]]
 *(Schéma du [cours]([Cerveau.pdf](https://anatomie-fmpm.uca.ma/wp-content/uploads/2020/06/Cerveau.pdf)) d’anatomie cérébrale de la FMPM)*
 Délimité en arrière par le sillon **central**, et en bas par la scissure de **Sylvius**.
 Le frontal est formé de 4 **circonvolutions** ou **gyrus**:
@@ -70,24 +74,24 @@ Le frontal est formé de 4 **circonvolutions** ou **gyrus**:
 	- **Triangulaire**
 	- **Orbitaire**
 
-![[aire_frontales.png]]
+![[Ressources/Attachements/aire_frontales.png]]
 Fonctionnellement, on subdivise le lobe frontal en trois grandes structures:
 - Cortex **Préfrontal**, antérieur: raisonnement, prise de décisions, émotions etc…
 - Cortex **Prémoteur**, intermédiaire: planification et coordinations des mouvements (cf. [[Spécialités/Neurologie/Cerveau|Anatomie Fonctionnelle]])
 - Cortex **Moteur**, postérieure: exécution des mouvements
 
 Le frontal joue un rôle dans la **motricité**, la conscience, le jugement et le contrôle des réaction émotionnelles.
-![[homonculus_moteur.png|491]]
+![[Ressources/Attachements/homonculus_moteur.png|491]]
 *(Homonculus moteur, coupe coronale)*
 La **motricité** est principalement assuré par la **FA**, on attribue aux différentes partie de ce gyrus une région plus au moins grande de “contrôle”, c’est l’**homonculus** cortical moteur.
-![[homonculus.png|534]]
+![[Ressources/Attachements/homonculus.png|534]]
 >**Remarque**: Les membres inférieurs on une zone beaucoup plus petite que les mains, et cela se traduit par un contrôle plus précis des muscles de la mains. De plus, chez les peintres, chirurgien etc… on trouvera que les neurones de cette zone sont beaucoup plus connectés. Idem pour les footballeurs et les zones des membres inférieurs.
 
 > [!info]- Point Clinique: Ischémie
 > **AVC** par obstruction de l’A **Cérebral antérieure**, qui vascularise la face médiale (cf. vascularisation de l’[[Spécialités/Neurologie/Encéphale]]) causera donc une **hémiparésie contre latérale non proportionnelle** (prédominance du membre inférieur, voir homonculus).
 > Une obstruction de la **carotide interne** qui vascularise le cerveau antérieur, causera une hémiparésie contre latérale **proportionelle**.
 ### 2. Lobe Pariétal
-![[lobe_parietal.png]]
+![[Ressources/Attachements/lobe_parietal.png]]
 Délimité par les sillons latéral, central et pariéto-occipital (voir schéma).
 Le pariétal est formé de 3 **gyrus**:
 - Pariétale **ascendante** (***PA***) ou **post centrale**: limitée en avant par le sillon central et en arrière par le post central
@@ -98,11 +102,11 @@ Le pariétal est formé de 3 **gyrus**:
 
 Le Pariétal joue un rôle dans la **somesthésie**, la proprioception, l’intégration des informations liées aux sens (vue, ouïe, toucher).
 La **somesthésie** est l'ensemble des sensations et de la sensibilité du corps (hors organes des sens, ex: yeux): tact (toucher, pression, vibration), température, proprioception, nociception (douleur).
-![[homonculus_sensoriel.png|553]]
+![[Ressources/Attachements/homonculus_sensoriel.png|553]]
 Elle est assuré par la **PA**, on attribue aux différentes parties de ce gyrus une région plus au moins grande de “sensibilité”, c’est l’**homonculus** cortical **sensitif**.
 Remarquez que la PA permet aussi la sensibilité du tube digestif.
 ### 3. Lobe Temporal
-![[lobe_temporal.png|700]]Délimité par le sillon latéral, il est formé de 5 **gyrus**:
+![[Ressources/Attachements/lobe_temporal.png|700]]Délimité par le sillon latéral, il est formé de 5 **gyrus**:
 - 1ère temporale (**T1**) ou **supérieure**: limitée en haut par le sillon latéral et en bas par le temporal supérieur
 - 2ème temporale (**T2**) ou **moyenne**: limitée en haut par le sillon temporal supérieur et en bas par le temporal inférieur
 - 3ème temporale (**T3**) ou **inferieure**: limitée en haut par le sillon temporal inférieur et en médial par le temporo-occipital latéral (face inf)
@@ -110,10 +114,10 @@ Remarquez que la PA permet aussi la sensibilité du tube digestif.
 - 5ème temporale (**T5**) ou circonvolution de l’**hippocampe**: la plus interne, limité en latéral par le sillon collatéral, son extrémité antérieure se recourbe en crochet, c’est l’**uncus** de l’hippocampe.
 
 Le Temporal joue un rôle dans l’audition, l’odorat, la mémoire et les émotions.
-![[HUb5UrzXcAAMxpA.png|651]]
+![[Ressources/Attachements/HUb5UrzXcAAMxpA.png|651]]
 *(Annotation et IRM de Lea Alhilali, [@teachplaygrub](https://x.com/teachplaygrub/status/2109647614614311082) sur X*)
 ### 4. Lobe Occipital
-![[lobe_occipital.png]]Délimité par le sillon pariéto-occipital, il est formé de 6 gyrus:
+![[Ressources/Attachements/lobe_occipital.png]]Délimité par le sillon pariéto-occipital, il est formé de 6 gyrus:
 - 1ère occipitale (**O1**) ou **supérieure**: limitée en bas par le sillon occipital sup et en devant par le pariéto-occipital
 - 2ème occipitale (**O2**) ou **moyenne**: limitée en haut par le sillon occipital sup, en bas par l’occipital inf, et en devant par l’occipital ant
 - 3ème occipitale (**O3**) ou **inferieure**: limitée en haut par le sillon occipital inf et en devant par l’occipital ant
@@ -123,7 +127,7 @@ Le Temporal joue un rôle dans l’audition, l’odorat, la mémoire et les émo
 
 L’occipital assure principalement la fonction **visuelle**: détection, identification et interprétation des objets.
 ### 5. Lobe Insulaire
-![[Pasted image 20261012183341.png|624]]
+![[Ressources/Attachements/Pasted image 20261012183341.png|624]]
 Le lobe de l’insula est situé **au fond de la scissure de Sylvius**.
 Il est triangulaire et divisé en deux lobules par le sillon central:
 - **Antérieur**, il présente 3 gyrus **courts**: I1, I2, et I3
@@ -132,7 +136,7 @@ Il est triangulaire et divisé en deux lobules par le sillon central:
 Le lobe insulaire joue un rôle dans la **viscéro-sensitivité** et **viscéro-motricité**.
 Des études de neuroimagerie fonctionnelle ont associé l’insula aux désirs, envies et à la dépendance.
 ### 6. Lobe Limbique
-![[Pasted image 20261121135007.png]]
+![[Ressources/Attachements/Pasted image 20261121135007.png]]
 C’est le lobe du corps calleux, ou lobe cingulaire, circonscrit le **corps calleux** et du diencéphale. Il est constitué de:
 - **Circonvolution du corps calleux**, ou gyrus cingulaire
 - **Hippocampe** (T5) et circonvolution de l’hippocampe
@@ -148,17 +152,17 @@ La substance grise est composée de:
 - **Cortex** cérébral ou Pallium: recouvre la surface extérieure des hémisphères
 - **Noyaux Gris Centraux** (NGC)
 #### Noyaux Gris Centraux
-![[ngc.png]]
+![[Ressources/Attachements/ngc.png]]
 La substance grise est centrale, formés de noyaux pairs et symétriques:
 - Le **[[Spécialités/Neurologie/Diencéphale|Thalamus]]** (voir fiche diencéphale).
 	→ c’est un relais sensoriel et moteur et joue un rôle dans la conscience.
 - Les **Corps striés** (ou **striatum**), ils comprennent: les noyaux **caudé**, **lenticulaires** (formé, de l’ext vers l’int, du putamen et pallidum), **accumbens** et du claustrum (ou avant mur).
 	→ Les corps striés jouent un rôle dans la motricité automatique, et accompagnent l’exécution du mouvement volontaire.
-![[image-1.png]]
+![[Ressources/Attachements/image-1.png]]
 - L’**Amygdale** (ou corps amygdaloïde)
 >**NB:** Le thalamus appartient au [[Spécialités/Neurologie/Diencéphale]], et les corps striés sont mixtes: le noyau caudé appartient au diencéphale.
 ### 2. Substance Blanche
-![[capsules sb cerveau.png]]
+![[Ressources/Attachements/capsules sb cerveau.png]]
 La substance blanche occupe la région centrale, et est composée de:
 - **Capsules**, fines lames de SB: 
 	1. **interne**: entre le thalamus + noyau caudé en dedans et le noyau lenticulaire en dehors. En forme de “V”, constitué de 2 bras (ant et post) et d’un genou.
@@ -166,13 +170,13 @@ La substance blanche occupe la région centrale, et est composée de:
 	3. **extrême**: entre l’avant mur et le cortex
 - **Centre ovale**, sous le cortex hémisphérique
 ### 3. Formations Interhémisphériques
-![[Capture d'écran 2026-10-12 183928.png]]
+![[Ressources/Attachements/Capture d'écran 2026-10-12 183928.png]]
 C’est l’ensemble des formations nerveuses de **substance blanche** unissant les deux hémisphères. Ils forment un anneau autour de la partie centrale des hémisphères, ouvert en avant et en bas.
 On distingue: le **corps calleux**, le septum pellucidum, le **fornix**, les **commissures** et fibres d’association, la corona radiata.
-![[comm.png]]
+![[Ressources/Attachements/comm.png]]
 La **corona radiata** est constituée de la capsule externe, capsule extrême, et de la commissure blanche antérieure.
 #### Corps Calleux
-![[Corps-Calleux.png]]
+![[Ressources/Attachements/Corps-Calleux.png]]
 Le corps calleux est une large bande de **SB**, impaire faisant partie du **télencéphale**.
 C’est un pont reliant les hémisphères et donc le passage d’information d’un côté à l’autre.
 Il est formé de 3 parties:
@@ -182,7 +186,7 @@ Il est formé de 3 parties:
 ### 4. Ventricules Latéraux
 Les ventricules latéraux sont les cavités épendymaires (Ier et 2e ventricule) du télencéphale, creusées dans chaque hémisphère cérébral.
 Ils contiennent et font circuler le [[Liquide cérébro-spinal]].
-![[Pasted image 20261121133254.png]]
+![[Ressources/Attachements/Pasted image 20261121133254.png]]
 En forme de fer à cheval, chaque ventricule latéral comprend : 
 - Une corne **frontale** (ou antérieure)
 - Une corne **temporale** (ou inférieure)
@@ -196,15 +200,15 @@ Il s’échappe vers les espaces sous arachnoïdien pour se diffuser dans les **
 > - médialement par le foramen de **Magendie**
 > - latéralement par les foramens de **Luschka**
 > 
-![[meninges.png]]
+![[Ressources/Attachements/meninges.png]]
 Il est resorbé par les **granulation de Pacchioni** qui se projettent dans le **SSS**.
 (voir [[Méninges]])
 ### Coupes du Télencéphale
-![[Pasted image 20261013160115.png|700]]
+![[Ressources/Attachements/Pasted image 20261013160115.png|700]]
 *Coupe Coronale de Charcot*
 
-![[Capture d'écran 2026-10-13 153844.png]]
+![[Ressources/Attachements/Capture d'écran 2026-10-13 153844.png]]
 *Coupe Axiale de Fleichsig*
 
-![[Pasted image 20261013164610.png|700]]
+![[Ressources/Attachements/Pasted image 20261013164610.png|700]]
 *IRM coupe axiale montrant la configuration interne du cerveau*

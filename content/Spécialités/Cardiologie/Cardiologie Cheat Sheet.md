@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-10T17:32:36.198Z
+modified: 2026-11-15T15:21:09.769Z
+---
 - **Débit d’un liquide** = Volume de liquide qui s’écoule par rapport au temps
 - **Débit cardiaque** $Q_T$ = Volume de sang éjecté par le cœur en 1min → 4-6L/min
 - **Débit coronaire** = Volume de sang qui circule dans les Vx coronaires par min → 250mL chez l’adulte

@@ -1,11 +1,15 @@
 ---
+publish: true
+aliases:
+  - JNM
+created: 2026-10-21T19:42:47.431Z
+modified: 2026-11-25T17:21:12.058Z
 tags:
   - neuro
   - S3
   - physio
-aliases:
-  - JNM
 ---
+
 La **jonction neuromusculaire** (ou **plaque motrice**) est une synapse chimique **spécifique** qui permet la communication chimique entre un motoneurone et une fibre [[Muscle Strié Squeletique|musculaire squelettique]], permettant la contraction musculaire.
 
 # Caractéristiques
@@ -21,7 +25,7 @@ C’est une [[Neurone|Synapse chimique]] simple avec
 
 La fibre nerveuse entre en contact avec la fibre musculaire par la **plaque motrice**: riche en noyaux, mitochondries et présentent de nombreux plis constituant l’**appareil sous neural**. 
 >NB: Il n’existe **qu’une seule** plaque motrice par fibre musculaire
-![[Pasted image 20261021211106.png|680]]
+![[Ressources/Attachements/Pasted image 20261021211106.png|680]]
 
 L’**unité motrice** est l’ensemble formé par le motoneurone $\alpha$ (tout son trajet, du corps aux terminaison) et toute les fibres musculaires qu’il innerve.
 >NB: un motoneurone peut innerver **plusieurs** fibres en même temps, qui sont dispatchés/**dispersée** dans le muscle

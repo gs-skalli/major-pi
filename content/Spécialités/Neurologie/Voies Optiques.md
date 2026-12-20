@@ -1,10 +1,14 @@
 ---
+publish: true
+created: 2026-12-13T16:53:19.918Z
+modified: 2026-12-16T18:02:42.888Z
 tags:
   - neuro
   - ophtalmo
   - anatomie
   - S3
 ---
+
 Les **voies optiques** permettent la transmission des **impressions lumineuses rétiniennes** aux **centres corticaux** de la vision.
 
 > [!info]- Point Psychologie
@@ -14,7 +18,7 @@ Les **voies optiques** permettent la transmission des **impressions lumineuses r
 
 >**PS**: les **QE++** sur les voies sensorielles (≠ sensitive) ne porterons **que sur les voies optiques**
 # Récapitulatif
-![[Pasted image 20261214174413.png|599]]
+![[Ressources/Attachements/Pasted image 20261214174413.png|599]]
 
 1. L’[[Œil]] permet de focaliser la lumière sur la **rétine**: c’est un tissu **neurosensoriel** qui capte les rayon lumineux et les traduit en [[potentiel d’action]] pour le [[Spécialités/Neurologie/Système Nerveux Central|SNC]].
 	
@@ -28,12 +32,12 @@ Les **voies optiques** permettent la transmission des **impressions lumineuses r
 	
 6. Ils se projettent enfin vers les **aires corticales** (occipitale puis temporale/pariétale) de la vision pour l’analyse.
 # I. Rétine
-![[oeil_CI.png|602]]
+![[Ressources/Attachements/oeil_CI.png|602]]
 La rétine est la membrane/tissu **neurosensoriel** qui tapisse l’intérieur de l’uvée: elle capte les rayon lumineux et les traduit en potentiel d’action.
 
 > [!info]- Rappel: Anatomie de la Rétine
 >Elle est composée de 2 parties séparées par l’**ora serrata** (du postérieur vers l’antérieur): la **partie aveugle** (bâtonnets++) et la **partie optique**.
->![[Pasted image 20261030104652.png|388]]
+>![[Ressources/Attachements/Pasted image 20261030104652.png|388]]
 >La partie optique est épaisse, formée de 10 couches, notamment (de l’extérieur/vers l’uvée vers l’intérieur/vers la vitrée):
 >1. **Epithélium pigmentaire**: pigmentée pour réfléchir la lumière
 >2. **Neuroépithélium**: c’est la couche des **photorécepteurs**. Ils contiennent les protéines d’opsines pigmentées (rouge/vert/bleu), permettent la vision des couleurs.
@@ -41,14 +45,14 @@ La rétine est la membrane/tissu **neurosensoriel** qui tapisse l’intérieur d
 >4. Couche des cellules **Ganglionnaires**
 >5. Couche des **Fibres optiques**
 >   
->![[Pasted image 20261031153913.png|700]]
+>![[Ressources/Attachements/Pasted image 20261031153913.png|700]]
 >On distingue 2 zones:
 >- **Macula** ou **tache jaune**: petite zone très concentrée en **cônes**. La rotation de l’œil permet de poser l’objet sur la macula (champ de vision central, vision précise, couleurs etc…). 
 >- **Papille** ou **tache aveugle**: c’est la zone de sortie/fusion des axones des cellules ganglionnaires (2ème neurone) pour former le **nerf optique** ([[Spécialités/Neurologie/Nerfs crâniens|II]])
 >
 >La macula présente en son centre un “écartement" ou dépression: la **fovéa**.
 >$\implies$ Permet le passage **direct** (sans passer par les cellules ganglionnaires etc…) de la lumière vers les photorécepteurs.
-![[Capture d'écran 2026-10-30 100805.png|645]]
+![[Ressources/Attachements/Capture d'écran 2026-10-30 100805.png|645]]
 ## 1. Photorécepteurs
 L’impression de la lumière sur la rétine est possible grâce aux [[Photorécepteurs]]: Ce sont des cellules **neuro-épithéliales** qui permettent la **transduction** de la lumière en signal électrique.
 Il en existe de deux types:
@@ -59,12 +63,12 @@ Il en existe de deux types:
 
 >**NB**: Ils assurent **uniquement la transduction** du signal lumineux en signal électrique, **sans produire** de potentiel d'action. Ils **ne sont pas les 1er neurones (N1)** des voies optiques!
 
-![[Pasted image 20261214174648.png|537]]
+![[Ressources/Attachements/Pasted image 20261214174648.png|537]]
 $\implies$Les photorécepteurs font synapses avec les cellules **bipolaires** ou **N1**
 Les cellules bipolaires vont eux même faire synapse avec les cellules **ganglionnaires** ou **N2**.
 ## 2. Organisation Nerveuse
 Au sein de la rétine, les neurones sont organisés (“branchés”) différemment selon l’emplacement: la rétine **centrale** suit une **loi de linéarité**, et la rétine **périphérique** suit une **loi de convergence**.
-![[Pasted image 20261214135216.png]]
+![[Ressources/Attachements/Pasted image 20261214135216.png]]
 
 Dans la rétine **centrale** (notamment au niveau de la fovéa), les cellules sont “branchées” suivant un rapport 1 pour 1: **un cône** se connecte à **une seule cellule bipolaire**, qui se connecte elle-même à **une cellule ganglionnaire**. C'est une “ligne directe” jusqu'au cerveau.
 $\implies$Grande **acuité/précision visuelle** mais **mauvaise sensibilité à faible lumière**:
@@ -84,21 +88,21 @@ $\implies$Sensibilité à faible lumière (= **vision scotopique**) mais **faibl
 Puisque la lumière du **champ périphérique** passe par un “trou”, la **pupille**, elle subit une inversion optique avant d’arriver sur la rétine:
 - **L'hémirétine nasale** (médiale) capte le **champ visuel temporal** (latéral)
 - **L'hémirétine temporale** (latérale) capte le **champ visuel nasal** (médial).
-![[Pasted image 20261214190016.png]]
+![[Ressources/Attachements/Pasted image 20261214190016.png]]
 Les fibres de la **macula** captent le **champ visuel central**.
 $\implies$Les hémirétines et la macula forment les 3 faisceaux du nerf optique: le fx **nasal périphérique**, le fx **temporal périphérique** et le fx **maculaire**.
 
 Le nerf optique naît des fibres des **cellules ganglionnaires** de la rétine (**N2**): elles convergent vers la **papille optique** (tache aveugle) pour former le **nerf optique** ([[Nerfs crâniens|II]]).
-![[Pasted image 20261214182716.png]]
+![[Ressources/Attachements/Pasted image 20261214182716.png]]
 
 Il traverse le **canal optique** pour rejoindre le [[Neurocrâne|crâne]] et se **réunir** avec son homologue au niveau de la selle turcique: c’est le **chiasma optique**.
 # III. Chiasma Optique
 Les 2 **nerfs optiques** se **réunissent** au niveau d’une **bandelette blanche** quadrilatère: le **chiasma optique**.
-![[Pasted image 20261214184508.png|700]]
+![[Ressources/Attachements/Pasted image 20261214184508.png|700]]
 En forme de “**X**”, il est situé sur la face inférieure du cerveau, en arrière du tubercule de la **selle turcique**.
 Il se prolonge, sur ses angles postérieurs, par les **bandelettes optiques**.
 
-![[Pasted image 20261214183950.png]]
+![[Ressources/Attachements/Pasted image 20261214183950.png]]
 Le chiasma représente le **carrefour** des fibres des nerfs optiques:
 - les faisceaux **nasaux** périphériques se **croisent**
 - les faisceaux **temporaux** périphériques restent **homolatéraux**
@@ -114,7 +118,7 @@ Ainsi chaque bandelette possède l’intégralité du **champ visuel périphéri
 
 Les bandelettes optiques se dirigent en arrière et en dehors (divergentes), en contournant le mésencéphale (pédoncules cérébraux).
 
-![[Pasted image 20261214195732.png|700]]
+![[Ressources/Attachements/Pasted image 20261214195732.png|700]]
 Leurs fibres aboutissent en différentes voies selon leur fonctions/destinée:
 - Fibres **Visuelles**: 80% des fibres font synapse avec le **corps genouillé latéral** (CGL) du **métathalamus** (cf. [[diencéphale]]), le noyau de **N3**
 	$\implies$N3 se projette vers les aires corticales visuelles
@@ -129,14 +133,14 @@ Les **radiations optiques** constituent le dernier segment de la voie visuelle c
 
 Elles naissent des corps cellulaires des neurones du **corps genouillé latéral (CGL)** (métathalamus), où les fibres de la bandelette optique viennent de faire synapse.
 
-![[Pasted image 20261215135508.png]]
+![[Ressources/Attachements/Pasted image 20261215135508.png]]
 
 Elle s’étalent en une large lame de substance blanche en forme d'éventail pour arriver à la **face médiale du lobe occipital**.
 $\implies$Elles se projettent sur le **cortex visuel** (aire 17, 18, 19 de Brodmann), de part et d’autre de la **scissure calcarine**.
 
 >**Remarque**: Chaque lobe occipital/hémisphère reçoit donc le champs visuel **controlatéral**
 # Pathologie
-![[Pasted image 20261215135855.png]]
+![[Ressources/Attachements/Pasted image 20261215135855.png]]
 
 De part l’organisation des fibres optiques, selon la localisation de l’atteinte, les conséquences sur la vision sont différentes:
 - Si la lésion/atteinte se situe au niveau du chiasma (**D**), on aurait un perte/altération du champ temporal des 2 yeux, soit une **Hémianopsie Bitemporale**.

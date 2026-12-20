@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-01T10:24:14.066Z
+modified: 2026-11-15T15:21:07.080Z
+---
 Le **mannitol** est un sucre-alcool (polyol) utilisé comme **diurétique osmotique** par voie intraveineuse. C’est une substance **active** (= besoin de transporteur actif), **non filtré** et **non réabsorbé**.
 
 Il permet d’augmenter l’osmolalité plasmatique et la tonicité du plasma, en créant un **gradient osmotique** qui attire l'eau des tissus vers le secteur vasculaire :

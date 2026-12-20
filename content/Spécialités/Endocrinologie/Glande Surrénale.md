@@ -1,5 +1,10 @@
+---
+publish: true
+created: 2026-09-24T21:27:36.342Z
+modified: 2026-11-15T15:21:09.746Z
+---
 Glande situé au dessus des reins.
-![[glande_surrenal_couches.png|507]]
+![[Ressources/Attachements/glande_surrenal_couches.png|507]]
 Constitué de (de l’intérieur vers l’extérieur):
 - Médulla ou **Médullo-surrénale**, sécrète les [[Catécholamines]] (ex: Adrénaline)
 - Zone **réticulée**, sécrète les androgènes

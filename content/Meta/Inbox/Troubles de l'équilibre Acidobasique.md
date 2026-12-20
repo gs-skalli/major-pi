@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-30T08:05:16.158Z
+modified: 2026-11-15T15:21:08.455Z
+---
 Anomalies secondaires à une modification de la charge acide.
 Les GR n’ont pas de mitochondrie → métabolisme physiologiquement anaérobiose = production faible d’A lactique
 - formule production H2CO3- à apprendre
@@ -58,7 +63,7 @@ $\implies$ acidose mixte
 - Dans l’acidose métabolique, la baisse du $PaCO_2$ est secondaire pour compenser la baisse du bicarbonate (hyperventilation)
 - les autres facteurs suivent le principal par les phénomène de compensation
 
-%% Partie 2%%
+
 #  Trou Anionique
 Trou anionique = 16 +/- 2 = anion qui manquent → permet de connaitre les mécanismes (pas la cause): excès d’H+ ou déficit bicar
 Calcul voir diapo

@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-12-02T09:46:16.853Z
+modified: 2026-12-08T09:39:23.644Z
+---
 Le larynx est un **conduit musculo-cartilagineux** situé dans le cou, en avant du [[Pharynx]] et se continue par la trachée.
 $\implies$ Il permet la **respiration**, la **déglutition** et la **phonation**.
 # Anatomie Morphologique
@@ -6,25 +11,25 @@ Il est composé d’un ensemble de **cartilages** réunis par des **articulation
 Il donne insertion aux **cordes vocales**, qui permettent la phonation.
 ## Cartilages du Larynx
 Le larynx est constitué de **5 cartilages principaux** et des petits accessoires (inconstants):
-![[Pasted image 20261202125711.png]]
+![[Ressources/Attachements/Pasted image 20261202125711.png]]
 1. C. **Epiglottique**
 2. C. **Thyroïde**
 3. C. **Aryténoïdiens** (deux)
 4. C. **Cricoïde**
 ### Cartilage Epiglottique
-![[Pasted image 20261202114504.png|436]]
+![[Ressources/Attachements/Pasted image 20261202114504.png|436]]
 Le cartilage épiglottique ou **épiglotte** est impair et médian.
 En forme de feuille, il s’insère par le **ligament thyroépiglottique** au niveau du **cartilage thyroïde**.
 $\implies$Il **ferme l’orifice supérieur** du larynx lors de la **déglutition** (empêche les fausses routes).
 ### Cartilage Thyroïdien
-![[Pasted image 20261202115145.png|700]]
+![[Ressources/Attachements/Pasted image 20261202115145.png|700]]
 Le cartilage thyroïde est impaire et médian.
 Il est formé de **2 lames quadrilatères** qui se réunissent sur une ligne médiane: chez l’homme ils forment le relief de la “**pomme d’Adam**”.
 Chaque lame quadrilatère présente:
 - Une crête oblique
 - Un bord postérieur qui se prolonge: en haut par la **grande corne** et en bas par la **petite corne** (qui s’articule avec l’anneau du cartilage cricoïde)
 ### Cartilage Aryténoïdiens
-![[Pasted image 20261202122851.png]]
+![[Ressources/Attachements/Pasted image 20261202122851.png]]
 Le cartilage aryténoïdien est **pair**, triangulaire, situé entre le thyroïdien et le cricoïdien.
 Il s’articule par sa **base** avec le cricoïdien au niveau du **bord supérieur du chaton**.
 Sa base présente 2 **processus**/apophyse:
@@ -33,7 +38,7 @@ Sa base présente 2 **processus**/apophyse:
 $\implies$Les aryténoïdiens sont support des cordes vocales, maintenues en place par le cartilage cricoïdien.
 >La **chute du cartilage cricoïdien** entraîne une lésion des cordes et donc une **dysphonie**.
 ### Cartilage Cricoïdien
-aryténo![[Pasted image 20261202121003.png]]
+aryténo![[Ressources/Attachements/Pasted image 20261202121003.png]]
 Le cartilage **cricoïde** est le plus bas situé du larynx, il est impair et médian.
 En forme d’une “**bague à chaton**“ avec un anneau antérieur et un chaton (renflement) postérieur.
 Il est situé sous le cartilage thyroïde et s’articule avec:
@@ -43,7 +48,7 @@ Il est situé sous le cartilage thyroïde et s’articule avec:
 Les **cordes vocales** sont deux replis **muqueux** situées dans le larynx qui vibrent au passage de l'air pour produire la voix: c’est la phonation.
 Ils s’insèrent au niveau des **apophyses vocales** des aryténoïdes, et au niveau du cartilage **thyroïde**. 
 Ils sont fixés par les **ligaments vocaux**.
-![[Pasted image 20261203085607.png]]
+![[Ressources/Attachements/Pasted image 20261203085607.png]]
 L’**espace** (≠ structure) entre les deux cordes est appelé la **glotte**, ou **plan glottique**.
 Le diamètre de la glotte est modulé par l’action des muscles constricteurs et dilatateurs (cf. muscles laryngés). Ils présentent deux mouvements:
 - En phase de **respiration**: les cordes vocales sont en **abduction** (ouvertes)
@@ -63,7 +68,7 @@ $\implies$Elles empêchent les cordes vocales de vibrer **à l’inspiration**.
 Les différents cartilages du larynx s’articulent et sont fixés entre eux par des **articulations**, **ligaments** et des **membranes**.
 ### Articulations
 Le larynx présente 2 articulations mobiles paires: la **crico-thyroïdienne** et la **crico-aryténoïdienne**:
-![[Pasted image 20261202181315.png]]
+![[Ressources/Attachements/Pasted image 20261202181315.png]]
 1. La crico-**thyroïdienne**: elle permet la bascule du cricoïdien sur le thyroïdien 
    $\implies$permet la **tension** ou le **relâchement** des **cordes vocales**
 2. La crico-**aryténoïdienne**: elle permet la rotation des aryténoïdes sur l’axe du bord sup du cricoïde:
@@ -71,24 +76,24 @@ Le larynx présente 2 articulations mobiles paires: la **crico-thyroïdienne** e
 	$\implies$**Adduction** des cordes vocales $\leftrightarrow$ **Constriction** de la glotte
 ### Membranes et Ligaments
 Le larynx présente des membranes **fibreuse externes** qui permettent de fixer les cartilages entre eux: membrane **thyro-hyoïdienne**, **crico-thyroïdienne** et **crico-trachéale**.
-![[Pasted image 20261202190111.png|587]]
+![[Ressources/Attachements/Pasted image 20261202190111.png|587]]
 
 Il présente une membrane **fibro-élastique interne**: c’est le squelette fibreux du larynx, il double la muqueuse.
 Elle est renforcé par les **ligaments** du larynx:
-![[Pasted image 20261202190456.png|492]]
+![[Ressources/Attachements/Pasted image 20261202190456.png|492]]
 - L. **vestibulaires** ou **fausses cordes vocales**: situés au dessus des CV, elle les empêchent de vibrer à l’inspiration
 - L. **vocaux**: ce sont les ligaments des cordes vocales.
 ## Muscles du Larynx
 Le larynx présente des muscles pairs de 2 types: **extrinsèque** et **intrinsèque**.
 ### Muscles Extrinsèques
 Ces muscles sont dits extrinsèque puisqu’ils ne s’insère pas que sur le larynx: c’est les muscles du **plan profond sous-hyoïdiens**.
-![[Pasted image 20261202192154.png|613]]
+![[Ressources/Attachements/Pasted image 20261202192154.png|613]]
 - Sterno-thyroïdien (ST)
 - Thyro-hyoïdien
 $\implies$Ils ont un rôle de **protection**.
 ### Muscles Intrinsèques
 Les muscles intrinsèques prennent origine et se termine dans le larynx. Ils sont de 3 types (selon leur action):
-![[Pasted image 20261202192545.png|700]]
+![[Ressources/Attachements/Pasted image 20261202192545.png|700]]
 - **Tenseur** des cordes vocales: c’est le muscle **crico-thyroïdien** → il assure l’articulation cricothyroïdienne.
 - **Dilatateurs** de la glotte: c’est les muscles **crico-aryténoïdiens post**
 - **Constricteurs** de la glotte: série de muscles qui permettent de **moduler le timbre**. Exemple: le **thyro-arythénoïdien** permet en se contractant de rapprocher les cartilage et donc relâcher les CV = voie grave
@@ -102,7 +107,7 @@ Les muscles du larynx sont innervés par 2 nerfs provenant du **Vague** ([[Nerfs
 L’endolarynx est tapissé **intimement de muqueuse**, qui double la membrane fibro-élastique.
 
 La **glotte** ou **plan glottique** (voir cordes vocales) divise l’endolarynx en **3 étages**:
-![[Pasted image 20261203092225.png|700]]
+![[Ressources/Attachements/Pasted image 20261203092225.png|700]]
 1. **Sus-glottique**, constitué de 2 parties:
 	- **Vestibule**: **cavité** située au dessus des bandes ventriculaires
 	- **Ventricules**: **diverticule** entre les bandes ventriculaires et les cordes vocales
@@ -120,7 +125,7 @@ La **glotte** ou **plan glottique** (voir cordes vocales) divise l’endolarynx 
 # Vascularisation
 ## Irrigation
 Le larynx est irrigué principalement par les artères **laryngés**:
-![[Pasted image 20261203145409.png]]
+![[Ressources/Attachements/Pasted image 20261203145409.png]]
 - **Laryngée supérieure**: elle prend origine de la **thyroïdienne supérieure** (1ère collatérale de l’ACE)
 	$\implies$Assure la vascularisation de la face **antérieure** (muscle crico-thyroïdien etc…)
 - **Laryngée inférieure**: elle prend origine de la **thyroïdienne supérieure**

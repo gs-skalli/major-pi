@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-14T14:06:25.776Z
+modified: 2026-11-15T15:21:08.418Z
+---
 Plusieurs lésions traumatiques d’ont au moins 1 met en jeu le pronostic vital.
 Mais aussi si la violence nous fais penser que le pronostic vital est en danger (ex: accompagnant est mort et l’autre n’as pas l’air d’avoir des grosses lésions)
 

@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-08-11T22:49:16.704Z
+modified: 2026-11-15T15:19:55.668Z
+---
 - [x] Objectifs du jour dashboard
 - [ ] Metrics/Statistics
 - [ ] Completion bar semestre/modules

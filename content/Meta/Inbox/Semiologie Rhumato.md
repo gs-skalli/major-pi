@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-26T10:01:09.172Z
+modified: 2026-11-30T08:26:32.173Z
+---
 # Genou
 liquide epanchement dans articulation: les cytokine inflammatoires dégradent l’articulation (entre 6 mois et 1 an)
 

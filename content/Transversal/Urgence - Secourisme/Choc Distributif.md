@@ -1,12 +1,16 @@
 ---
+publish: true
+aliases:
+  - choc anaphylactique
+  - choc septique
+created: 2026-09-28T11:02:56.198Z
+modified: 2026-11-15T15:21:19.256Z
 tags:
   - choc
   - urgence
   - inflam
-aliases:
-  - choc anaphylactique
-  - choc septique
 ---
+
 Le choc **distributif** est une type de [[choc]] secondaire à une libération excessive de médiateurs de l’inflammation. Ici c’est l’**incapacité des tissus à extraire** correctement l’oxygène.
 
 Elle peut être causé par:

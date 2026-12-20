@@ -1,16 +1,13 @@
 ---
+publish: true
 title: The UX Psychology Behind Apps People Can’t Stop Using
-source: https://www.youtube.com/watch?v=2TlIg3VokY8
-author:
-  - "[[uxpeak]]"
-published: 2026-07-02
 created: 2026-08-01
-description:
+modified: 2026-11-15T15:19:58.690Z
 tags:
   - clippings
   - UX
-watched: false
 ---
+
 ![](https://www.youtube.com/watch?v=2TlIg3VokY8)
 
   

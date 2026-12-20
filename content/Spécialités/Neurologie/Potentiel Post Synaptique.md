@@ -1,14 +1,18 @@
 ---
+publish: true
 aliases:
   - PPS
   - PPSI
   - PPSE
+created: 2026-10-19T18:22:26.790Z
+modified: 2026-11-25T17:20:45.762Z
 tags:
   - neuro
   - physio
   - S3
   - S2
 ---
+
 Le **potentiel post-synaptique** (PPS) est une modification du potentiel membranaire post-synaptique = dépolarisation ou hyperpolarisation locale. Elle est secondaire à une [[Synase Chimique|synase]] **chimique**.
 # Caractéristiques et Propriétés
 Penser à l’inverse du [[Potentiel d’Action]].
@@ -34,7 +38,7 @@ C’est la **somme algébrique** des différents PPS: elle est temporelle **et**
 ### Sommation Temporelle
 C’est la somme des stimulus/PA pour un même axone/synapse.
 *Exemple*: Pour un stimulus à 6 PA, le deuxième PA qui succède provoque une PPS plus ample, puisque l’effet du PA$_2$ s’**additionne** avec effet PA$_1$.
-![[Pasted image 20261020194800.png|519]]
+![[Ressources/Attachements/Pasted image 20261020194800.png|519]]
 Ainsi, un stimulus d’intensité infra-liminaire ($\lt$ seuil) appliqué à un même axone peut provoquer un PA (chez la **cible**!) s’il intervient **immédiatement** après un autre stimulus infraliminaire par effet de** sommation temporelle**.
 ### Sommation Spatiale
-C’est la somme de tout les stimulus/PPS qui s’appliquent à une même cellule post-synaptique.![[Pasted image 20261020195651.png|583]]
+C’est la somme de tout les stimulus/PPS qui s’appliquent à une même cellule post-synaptique.![[Ressources/Attachements/Pasted image 20261020195651.png|583]]

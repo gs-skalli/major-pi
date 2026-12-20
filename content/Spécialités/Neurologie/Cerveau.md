@@ -1,16 +1,18 @@
 ---
+publish: true
+created: 2026-09-29T09:14:39.028Z
+modified: 2026-12-16T17:04:41.593Z
 tags:
   - neuro
   - S3
   - anatomie
-semestre: S3
-specialite: Neurologie
 ---
+
 Le cerveau est l’élément le plus supérieur du [[Spécialités/Neurologie/Système Nerveux Central|SNC]].
 
 > [!info]- Rappel: Embryologie du Cerveau
 > Pendant le neurulation (3s), l’**ectoderme** s’épaissit pour former la **plaque neurale**, qui se replie pour former le **tube neural**. La partie en avant du tube donnera le cerveau et la partie arrière la moelle épinière.
-> ![[cerveau_embryo.png]]
+> ![[Ressources/Attachements/cerveau_embryo.png]]
 > L’extrémité antérieure se dilate et forme 3 vésicules primaires (4s):
 > - **Prosencéphale**, dévient **télencéphale** et **diencéphale** (5s)
 > - **Mésencéphale**, forme le cerveau moyen (tronc supérieur)
@@ -42,7 +44,7 @@ Le nombre de couches et les types cellulaires variables d’une région à une a
 On étudie l’agencement des corps cellulaires par **Cytoarchitectonie** et celui des fibres myélinisés (axones) par **Myéloarchitectonie**.
 #### Cytoarchitectonie
 On décrit six couches au niveau de l’isocortex homotypique (de la surface à la profondeur):
-![[Pasted image 20261212153735.png|680]]
+![[Ressources/Attachements/Pasted image 20261212153735.png|680]]
 1. **Moléculaire** ou **Plexiforme**: étage de connexion de voisinage (entre les étages sous-jacents)
 2. **Granulaire externe**: reçoit des informations d’autres régions du cortex
 3. **Pyramidale externe**: petites C pyramidales, émission de messages pour des aires corticales voisines
@@ -55,7 +57,7 @@ On distingue donc 2 étages selon leur fonctionnalité:
 - Etage d’**émission**, couche II et V, cellules **effectrices**
 
 Le développement des couches varient selon la fonction de l’aire corticale:
-![[Pasted image 20261212153755.png|691]]
+![[Ressources/Attachements/Pasted image 20261212153755.png|691]]
 - Cortex **sensoriel**: couche IV **granulaire interne**++
 - Cortex **moteur**: couche V **pyramidale interne**++
 - Cortex **associatif**: **équilibré**, puisque son rôle est le traitement de l’information, mémoire, planification etc…
@@ -64,7 +66,7 @@ On distingue plusieurs types de fibres (faisceaux d’axones) dans l’isocortex
 - Fibres **Tangentielles** quand elles sont parallèles à la surface de l’écorce (= horizontales): comprend les fibres d’**associations**, relient régions corticales d’un même hémisphère
 - Fibre **Radiaire** quand elles sont perpendiculaires aux tangentielles: comprends les fibres **ascendantes** et **descendantes**
 ### Aires Fonctionnelles de Brodmann
-![[Pasted image 20261212152159.png|700]]
+![[Ressources/Attachements/Pasted image 20261212152159.png|700]]
 On délimite par cytoarchitectonie (dispositions, formes etc…) plusieurs aires fonctionnelles corticales, responsables des différentes fonctions cérébrales.
 >Les Aires Fonctionnelles sont des QE très fréquentes, donc à apprendre!
 #### Cortex Moteur
@@ -137,15 +139,15 @@ Le cerveau est irrigué par les artères du système **carotidien** et **vertéb
 - **Communicante postérieure**
 - **Cérébrale moyenne**
 - **Choroïdienne antérieure**
-![[Pasted image 20261122204209.png]]
+![[Ressources/Attachements/Pasted image 20261122204209.png]]
 ### A) Territoire Cortical
 Le cortex est irrigué par les artères cérébrales antérieure, moyenne et postérieure.
-![[Pasted image 20261122215801.png]]
+![[Ressources/Attachements/Pasted image 20261122215801.png]]
 >Remarque: c’est une vascularisation anastomotique faible, et celle bord supérieur des hémisphère est terminale
 #### Cérébrale Antérieure
 L’artère **cérébrale antérieure** prend origine de la **carotide interne**.
 Elle chemine dans la **fissure interhémisphérique** en contournant le corps calleux (en donnant l’artère péricaleuse).
-![[Pasted image 20261122212415.png]]
+![[Ressources/Attachements/Pasted image 20261122212415.png]]
 $\implies$ Elle irrigue la face **médiale** et **inférieure** du **lobe frontal**, face **médiale** du **lobe pariétal** (PA): soit les commande motrices et sensitives du membre inférieur.
 
 > [!info]- Point Clinique: Ischémie
@@ -154,16 +156,16 @@ $\implies$ Elle irrigue la face **médiale** et **inférieure** du **lobe fronta
 #### Cérébrale Moyenne
 L’artère **cérébrale moyenne** (ACM) ou sylvienne prend origine de la **carotide interne**: c’est la plus volumineuse de ses branches terminales.
 Il parcourt le **sillon latéral** de Sylvius (cf. [[Spécialités/Neurologie/Télencéphale]]).
-![[Pasted image 20261122214438.png]]
+![[Ressources/Attachements/Pasted image 20261122214438.png]]
 $\implies$ Elle irrigue la convexité de la face **latérale** des lobes **frontal, pariétal, temporal et région insulaire**: aires motrices du visage/main, aires du langage de Broca et Wernicke (voir anatomie fonctionnelle)
 #### Cérébrale Postérieure
 L’artère cérébrale postérieure (ACP) prend origine du **tronc basilaire**.
 Il contourne le pédoncule cérébral vers la face médiale du lobe temporal.
-![[Pasted image 20261122212415.png]]
+![[Ressources/Attachements/Pasted image 20261122212415.png]]
 $\implies$ Elle irrigue la face **médiale et inférieure** du lobe **occipital** (cortex visuel primaire entourant la scissure calcarine) et du lobe **temporal**.
 ### B) Territoires Profonds
 La vascularisation des noyaux gris centraux et de la substance blanche interne est de type **terminale strict**: il n’y a pas d’anastomose profonde du cerveau.
-![[Pasted image 20261122220649.png]]
+![[Ressources/Attachements/Pasted image 20261122220649.png]]
 Elle est assurée par:
 - **Communicante antérieure**
 	→ Moitié **antérieure** du noyau **caudé** et région frontale paramédiale. 

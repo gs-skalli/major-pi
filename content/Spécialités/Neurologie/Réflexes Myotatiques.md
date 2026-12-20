@@ -1,16 +1,20 @@
 ---
+publish: true
+created: 2026-10-23T19:45:42.877Z
+modified: 2026-11-25T17:20:43.336Z
 tags:
   - neuro
   - physio
   - S3
   - reflexe
 ---
+
 Le **réflexe myotatique** est un [[Réflexes Spinaux|réflexe médullaire]] de **contraction** en réponse à un **allongement** du muscles. 
 Il existe au niveau de tout les muscles de l’organisme, mais il prédomine chez les:
 - **Extenseurs** du membre inférieur: muscles antigravitaires, qui maintiennent la position debout
 - **Fléchisseurs** du membre supérieur
 # Mécanisme
-![[Pasted image 20261023193949.png|575]]
+![[Ressources/Attachements/Pasted image 20261023193949.png|575]]
 1. Tout étirement musculaire augmente la longueur du muscle et étire la région centrale (non contractile) des fibres intrafusales du [[Fuseau Neuro-Musculaire]]
 2. Cet étirement mécanique active les [[Fuseau Neuro-Musculaire|mécanorécepteurs]] des terminaisons nerveuses sensitives afférentes : **Ia et II**
 3. Les fibres Ia et II présentent une **activité tonique de base** (fréquence de décharge **permanente**) informant le système nerveux central du tonus musculaire au repos. L'étirement provoque une élévation de cette fréquence de décharge.
@@ -21,7 +25,7 @@ Il existe au niveau de tout les muscles de l’organisme, mais il prédomine che
 > $\implies$ Extension réflexe de la jambe sur la cuisse: c’est le réflexe rotulien
 # Réflexe Associés
 Le réflexe myotatique est associés à plusieurs réflexes complémentaires qui assurent l’équilibre et la fluidité du mouvement. 
-![[Pasted image 20261024164358.png]]
+![[Ressources/Attachements/Pasted image 20261024164358.png]]
 >NB: **Seul** le muscle agoniste (effecteur) se **contracte**
 ## A) Réflexe de Facilitation des Synergistes
 Les muscles synergistes sont des muscles qui ont la **même action** que celle des muscles agonistes.

@@ -1,9 +1,12 @@
 ---
+publish: true
+created: 2026-09-13T09:54:18.365Z
+modified: 2026-11-15T15:21:11.129Z
 tags:
   - hemato
   - patho
-type: pathologie
 ---
+
 Une **anémie chronique sévère** correspond à une baisse importante et durable du **taux d'hémoglobine** dans le sang. Elle altère le transport de l'oxygène vers les organes.
 
 Causes fréquentes:

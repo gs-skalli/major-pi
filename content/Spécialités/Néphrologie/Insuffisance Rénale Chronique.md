@@ -1,10 +1,14 @@
 ---
+publish: true
 aliases:
   - IRC
+created: 2026-09-27T11:46:48.733Z
+modified: 2026-11-15T15:21:16.555Z
 tags:
   - nephro
   - patho
 ---
+
 L'insuffisance rénale chronique (IRC) est une diminution lente, prolongée et irréversible de la capacité des reins à filtrer le sang. Elle peut être secondaire à une [[Transversal/Urgence - Secourisme/Insuffisance Rénale Aiguë]] prolongée.
 
 Elle comportes 5 stades principaux selon le DFG:

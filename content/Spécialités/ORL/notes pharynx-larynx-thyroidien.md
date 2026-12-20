@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-02T10:31:56.925Z
+modified: 2026-12-02T09:44:51.656Z
+---
 # Larynx
 limite sup = hyoïde et limite inf = anneau trachéale
 

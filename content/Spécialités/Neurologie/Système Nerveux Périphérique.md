@@ -1,9 +1,12 @@
 ---
+publish: true
 aliases:
   - SNP
   - snp
-specialite: Neurologie
+created: 2026-08-11T22:49:15.225Z
+modified: 2026-12-19T11:28:07.970Z
 ---
+
 Le **système nerveux périphérique (SNP)** est le réseau de nerfs et de ganglions situé en dehors de l’[[encéphale]] et de la [[moelle épinière]].
 $\implies$Il relie le [[système nerveux central]] (SNC) aux organes, aux muscles et à la peau.
 

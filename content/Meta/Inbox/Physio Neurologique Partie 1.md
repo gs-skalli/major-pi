@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-12T08:01:23.735Z
+modified: 2026-12-11T18:26:05.369Z
+---
 ~~Polarité meme au repos sans excitabilité~~
 ~~Proprieté~~
 - ~~reactivité~~

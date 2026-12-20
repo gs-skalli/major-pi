@@ -1,8 +1,12 @@
 ---
+publish: true
 aliases:
   - LCS
   - LCR
+created: 2026-11-21T13:43:56.942Z
+modified: 2026-11-25T17:21:12.040Z
 ---
+
 Le **liquide cérébrospinal** (LCS, ou liquide céphalo-rachidien, LCR) est un liquide clair qui entoure et protège le cerveau et la moelle épinière. Il circule dans les [[Ventricules Cérébraux]] et l'[[Méninges|espace sous-arachnoïdien]].
 # Rôles principaux
 - **Protection mécanique** : amortit les chocs et allège le poids apparent du cerveau.
@@ -15,7 +19,7 @@ Il s’échappe vers les espaces sous arachnoïdien pour se diffuser dans les **
  - médialement par le foramen de **Magendie**
  - latéralement par les foramens de **Luschka**
  
-![[meninges.png]]
+![[Ressources/Attachements/meninges.png]]
 Il est resorbé par les **granulation de Pacchioni** qui se projettent dans le **SSS**.
 (voir [[Méninges]])
 # Pathologie

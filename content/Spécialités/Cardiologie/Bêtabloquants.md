@@ -1,9 +1,13 @@
 ---
+publish: true
+created: 2026-10-17T14:24:42.952Z
+modified: 2026-11-25T17:21:28.467Z
 tags:
   - pharmaco
   - drugs
   - cardio
 ---
+
 Les **bêtabloquants** sont des antagonistes compétitifs des récepteurs **$\beta$-adrenérgiques**. Ils inhibent l'action des catécholamines endogènes ([[adrénaline]] et [[noradrénaline]]) issues du système nerveux [[Sympathique]] et de la médullosurrénale.
 # Mécanisme d'Action Physiologique
 ## A. Effets Cardiaques Directs

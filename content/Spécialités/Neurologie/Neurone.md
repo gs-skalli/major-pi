@@ -1,14 +1,17 @@
 ---
+publish: true
+created: 2026-08-11T22:49:16.640Z
+modified: 2026-12-19T11:21:41.338Z
 tags:
   - neuro
   - S3
-specialite: Neurologie
 ---
+
 Le **neurone** est l'unité fonctionnelle du [[système nerveux]]: c’est une cellule excitable qui assurent la transmission de l’influx nerveux (signal biochimique). 
 
 **todo**: conductivité, REL/RER, Traduction/Transcription,
 # 🦴 Anatomie
-![[Pasted image 20261015203912.png]]
+![[Ressources/Attachements/Pasted image 20261015203912.png]]
 ## I. Dendrites:
 - Rôle: Réception et conduction de l’influx nerveux → vers soma.
 - Ils augmentent la surface des neurones
@@ -28,7 +31,7 @@ Le **neurone** est l'unité fonctionnelle du [[système nerveux]]: c’est une 
 - Permet la transmission de l’[[Influx Nerveux]] avec l’élément effecteur par les **synapses**
 ## V. Synapses:
 **Point de connexion** entre 2 neurones, ou entre le neurone et la cellule effectrice cible (ex: musculaire).
-![[Pasted image 20261019171156.png]]
+![[Ressources/Attachements/Pasted image 20261019171156.png]]
 Selon le **mode** de communication, les synapses sont **électriques** ou **chimiques**.
 → Les synapses électriques sont **beaucoup moins abondantes** et importante les synapses chimiques.
 ### A) Synapses Electriques
@@ -62,14 +65,14 @@ Selon le type de **récepteurs**\* post-synaptiques et de **NT**\** la synapse p
 - **Nombre de prolongements**: Unipolaire, Bipolaire, Pseudo-unipolaires en T, Multipolaires 
 - **Forme du soma**: fusiforme, étoilé, arrondi, pyramidal
 - Longueur de l’axone (court/long), Aspect en microscopie optique et électronique, etc…
-![[neurone_morph.jpeg|599]]
+![[Ressources/Attachements/neurone_morph.jpeg|599]]
 
 >Les neurone de forme pyramidale ou **cellules pyramidales** sont ceux de la [[Voies Descendantes|voie motrice]]: c’est les **motoneurones**.
 ## b) Fonctionnelle:
 - Moteurs, Sensitifs
 ## c) Fibres Nerveuses
 Classification des fibres (axones) nerveuses, selon la myélinisation et la nomenclature d’Erlanger et Gasser pour les fibres du système périphériques, et de Lloyd pour les fibres sensitives. 
-![[Pasted image 20261015211037.png]]
+![[Ressources/Attachements/Pasted image 20261015211037.png]]
 - **A**$\alpha$: fibres de la motricité volontaire et de la sensibilité proprioceptive
 - **A**$\beta$-$\gamma$: sensibilité extéroceptive/tact/pression, motricité (tonus musculaire)
 - **A**$\delta$: Thermoception (froid), nociception: rapide localisées (ex: piqure), tactile fine

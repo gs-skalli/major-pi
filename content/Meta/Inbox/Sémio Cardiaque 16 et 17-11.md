@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-16T09:41:59.322Z
+modified: 2026-11-25T17:20:40.830Z
+---
 # Sémio fonctionnelle
 cardiopathie héreditaire: avc age jeune dans la famille, …
 

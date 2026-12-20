@@ -1,13 +1,17 @@
 ---
+publish: true
+created: 2026-10-30T09:42:27.033Z
+modified: 2026-12-16T18:02:38.805Z
 tags:
   - neuro
   - anatomie
   - S3
 ---
+
 Cellules **neuro-épithéliales** de la [[Œil|rétine]] qui captent la lumière et la transmet au [[Système Nerveux Central|SNC]] sous forme de signal électrique.
 >**NB**: Elle assurent **uniquement la transduction** du signal lumineux en signal électrique, **sans produire** de potentiel d'action.
 
-![[Pasted image 20261030104652.png|432]]
+![[Ressources/Attachements/Pasted image 20261030104652.png|432]]
 # Bâtonnets
 - Cylindrique
 - Nb élevé

@@ -1,15 +1,19 @@
 ---
+publish: true
 aliases:
   - réflexe médullaire
   - réflexe somatique
+created: 2026-10-23T18:42:34.674Z
+modified: 2026-11-25T17:20:43.334Z
 tags:
   - neuro
   - physio
   - S3
   - reflexe
 ---
+
 Le réflexe spinal ou médullaire ou somatique, est un [[Réflexes|réflexe]] où le centre d’intégration est la [[Moelle épinière]] et l’effecteur le [[Muscle Strié Squeletique]].
-![[Pasted image 20261023195709.png|557]]
+![[Ressources/Attachements/Pasted image 20261023195709.png|557]]
 
 Selon l’emplacement du **récepteur**, on distingue:
 - [[Réflexes Myotatiques]]: récepteur au niveau du **tendon** musculaire

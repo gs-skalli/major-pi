@@ -1,10 +1,14 @@
 ---
+publish: true
 aliases:
   - hypertonie spastique
+created: 2026-10-14T20:23:55.831Z
+modified: 2026-11-25T17:20:40.833Z
 tags:
   - neuro
   - patho
 ---
+
 La **spasticité** est un trouble moteur caractérisé par une raideur musculaire involontaire et une exagération des réflexes, due à une atteinte du système nerveux central: **syndrome pyramidal**.
 
 Causes principales:

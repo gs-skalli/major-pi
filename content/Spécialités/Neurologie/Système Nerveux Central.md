@@ -1,12 +1,15 @@
 ---
+publish: true
 aliases:
   - SNC
   - snc
+created: 2026-08-11T22:49:14.802Z
+modified: 2026-11-25T05:29:01.745Z
 tags:
   - neuro
   - S3
-specialite: Neurologie
 ---
+
 Le **système nerveux central**, logé dans la [[Neurocrâne]] et le [[Rachis|canal rachidien]], est composé de:
 - [[Spécialités/Neurologie/Encéphale|L'encéphale]] (= [[Cerveau]] + [[Cervelet]]+ [[méninges]])
 - [[Moelle épinière]].

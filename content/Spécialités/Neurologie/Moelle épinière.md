@@ -1,19 +1,16 @@
 ---
-type: cours
-semestre: S3
-specialite: Neurologie
-matiere: Anatomie
-comprehension: 🔴 À découvrir
-retention: 🔴 Non acquis
-clinique: 🔴 Aucun lien
+publish: true
+aliases:
+  - spinal cord
+  - ME
+created: 2026-08-11T22:49:16.685Z
+modified: 2026-12-17T14:54:39.365Z
 tags:
   - neuro
   - S3
   - anatomie
-aliases:
-  - spinal cord
-  - ME
 ---
+
 La moelle épinière est la partie du [[Spécialités/Neurologie/Système Nerveux Central|SNC]] occupant le [[Rachis|canal rachidien]]. De la moelle émergent **31** paires nerfs rachidien.
 $\implies$ Elle achemine les influx afférents et efférents entre le SNC et le reste du corps, elle produit les [[Réflexes Spinaux|réflexes médullaires]], et contrôle la douleur (voir [[Nocicepteur]])
 
@@ -26,7 +23,7 @@ Elle est formée (à l’inverse du [[Spécialités/Neurologie/Télencéphale]])
 
 > [!info]- Métamèrisation
 > La moelle est organisée **primitivement** en plusieurs **segments superposés** appelés **métamères**: C’est la **métamérisation** (dérivée du développement embryonnaire: somites…). 
-> ![[dermatome.png]]
+> ![[Ressources/Attachements/dermatome.png]]
 > Chaque métamères correspondent chacun à une paire de nerfs spinaux et un **territoire** d’innervation:
 > - **Dermatome**: territoire cutané senstif
 > - **Myotome**: territoire musculaire moteur
@@ -41,7 +38,7 @@ Les paires de racines spinales des **nerfs rachidien** ([[Système Nerveux Péri
 - 5 **sacrés**
 - 1 **coccygienne**
 ## A) Configuration Externe
-![[Capture d'écran 2026-10-25 175309.png]]
+![[Ressources/Attachements/Capture d'écran 2026-10-25 175309.png]]
 La moelle épinière est un cordon blanchâtre situé dans le **canal rachidien** du rachis (elle n’occupe **que** les ⅔!) et entouré de [[Liquide cérébro-spinal]] (ou liquide céphalo-rachidien).
 
 La moelle prend origine de la **jonction bulbo-médullaire** (**C1**, ou limite inférieure de la décussation pyramidale) au niveau du foramen magnum.
@@ -55,7 +52,7 @@ Elle se termine en un **cône terminal** (ou médullaire) en **L1-L2**. La pie-m
 > [!info]- Ponction Lombaire
 > Pour explorer le [[Liquide cérébro-spinal]], on effectue une ponction dans le **cul de sac dural** (entre **L3-L4**) entre les racines de la queue de cheval, sans léser la moelle: c’est la **ponction lombaire**.
 
-![[Capture d'écran 2026-11-01 213029 2.png]]
+![[Ressources/Attachements/Capture d'écran 2026-11-01 213029 2.png]]
 
 La ME présente 2 faces:
 - **Antérieure**: présente une **fissure médiane** antérieure et 2 sillons **antéro-latéraux** (ou collatéraux)
@@ -85,11 +82,11 @@ A cause de la croissance différentielle, les racines sont orientées différemm
 - Sacré et coccygien: verticales pour former la queue de cheval
 ## B) Configuration Interne
 La moelle épinière est constituée d’une substance **grise centrale**, et d’une substance **blanche périphérique** ($\neq$ [[Spécialités/Neurologie/Télencéphale]]).
-![[Pasted image 20261102190206.png]]
+![[Ressources/Attachements/Pasted image 20261102190206.png]]
 La répartition de SG/SB est variable selon le niveau de la moelle (ex: le segment lombaire est surtout formé de SG).
 ### Substance Grise
 La substance grise de la ME est **centrale**, en forme de **papillon** (ou “H” ou “X).
-![[Capture d'écran 2026-11-02 175002.png|661]]
+![[Ressources/Attachements/Capture d'écran 2026-11-02 175002.png|661]]
 
 La SG est formé de masses collatérales ou cornes, unis au centre par les **commissures grises**.
 Elle présente 3 cornes:
@@ -108,14 +105,14 @@ Les **cordons** de SB sont délimités en surface par les sillons de la ME, et s
 - **Latéraux**: entre le sillon collatéral antérieur et postérieur, peut rejoindre les cordons antérieurs pour former les cordons **antéro-latéraux** qui présente le **fx pyramidal** (voir voie motrice volontaire).
 ## C) Rapports
 Les principaux rapports de la ME sont ostéo-disco ligamentaire, [[Méninges|méningés]], et nerveux = les **racines spinales** des nerfs rachidiens.
-![[rapp_me.jpeg]]
+![[Ressources/Attachements/rapp_me.jpeg]]
 ### Ostéo-disco ligamentaires
 C’est les parois osseuse du canal rachidien et ses ligaments.
-![[lig_cv.jpeg|582]]
+![[Ressources/Attachements/lig_cv.jpeg|582]]
 > [!info]- Rappel: Vertèbre
 > Une vertèbre est constituée du **corps vertébral** situé à l'avant et d'un **arc vertébral** situé à l'arrière.
 > Le corps et l'arc forme un orifice central : le **foramen vertébral**, il forme le **canal rachidien**.
-> ![[Pasted image 20261103105153.png]]
+> ![[Ressources/Attachements/Pasted image 20261103105153.png]]
 > Elle présente 7 processus: un **épineux** (postérieur), deux **transverses** (latéralement), et 2 **articulaires supérieurs et inférieurs**.
 
 - En avant (paroi antérieur): 
@@ -130,7 +127,7 @@ C’est les parois osseuse du canal rachidien et ses ligaments.
 	- Muscles paravertébraux
 ### Méningés
 Voir fiche [[Méninges]].
-![[Pasted image 20261102201345.png|599]]
+![[Ressources/Attachements/Pasted image 20261102201345.png|599]]
 La **pie-mère** donne des expansions transversales sur la **dure-mère** entre chaque racine nerveuse, c’est le **ligament dentelé**, qui fixe la moelle.
 ## D) Moyens de Fixité
 La moelle épinière est fixé dans le canal rachidien par:
@@ -151,7 +148,7 @@ La partie centrale est **neuro-végétative**.
 On peut systématiser (= délimiter des zones fonctionnelles) **histologiquement** la SG par deux classifications:
 - Classification **de Rexed**: on divise la SG en **lamelles**/couches verticales, de **I à X**
 - Classification **classique**: on parle ici de “**groupes**/amas” de noyaux.
-![[Pasted image 20261212164234.png|692]]
+![[Ressources/Attachements/Pasted image 20261212164234.png|692]]
 On aboutit à la segmentation suivante (pour les [[Voies Ascendantes|voie sensitive]]):
 - **I** $\leftrightarrow$ Zone de Lissauer 
 	= impasse :)
@@ -165,7 +162,7 @@ Les noyaux de la motricité sont situés dans les **cornes antérieures**.
 ## II. Substance Blanche
 ### a) Systématisation
 La SB de la moelle est externe, divisée en **cordons**:
-![[Pasted image 20261216124918.png]]
+![[Ressources/Attachements/Pasted image 20261216124918.png]]
 - Postérieurs ou **dorsaux**: Au niveau cervico-thoracique, il est divisé par les sillons intermédiaire en fx **gracile** (de Goll) médial et fx **cunéiforme** (de Burdach) latéral.
 	- Fx **gracile** (Goll) et **cunéiforme** (Burdach, > T6) = tact **épicritique** et **proprioception consciente** (cf. [[Voies Ascendantes]]).
 	>Remarque: Pas de voies motrices au niveau du cordon postérieur.
@@ -191,13 +188,13 @@ Dans la moelle, les ramifications (axones) nerveuses médullaires sont de 2 type
 - **Longe**: ne communique pas et remonte directement vers l'encéphale.
 # Vascularisation
 La vascularisation artérielle du cordon médullaire se fait par deux systèmes: **longitudinal** et **transversal**.
-![[Pasted image 20261103185524.png]]
+![[Ressources/Attachements/Pasted image 20261103185524.png]]
 
 > [!warning] NB: La vascularisation médullaire est de type terminale
 ## Système Longitudinal
 La vascularisation **longitudinale** repose sur 3 axes artériels principaux: un antérieur et 2 postérieurs.
 ### Axe spinal antérieur (ASA)
-![[Pasted image 20261103182927.png]]
+![[Ressources/Attachements/Pasted image 20261103182927.png]]
 Les **2** artères **spinales antérieures** prennent **origine** des **A vertébrales** au niveau du foramen magnum (avant leur union en tronc basilaire). Ils **fusionnent** en **une seule** ASA dès le début de la moelle spinale.
 Elle suit un **trajet** descendant suivant la **fissure médiane antérieure**. 
 Elle se **termine** en **anastomose** avec les A spinales **postérieures** au niveau du cône médullaire.
@@ -205,7 +202,7 @@ $\implies$ Vascularise les ⅔ antérieurs de la moelle (corne antérieure, cord
 
 L’ASP forme avec les ASP un réseau anastomotique distribuant des artérioles perforantes pour la substance blanche: c’est le **cercle péri médullaire** (ou **Vasocorona**)
 ### Axes spinaux postérieurs (ASP)
-![[Capture d'écran 2026-11-03 175740.png]]
+![[Ressources/Attachements/Capture d'écran 2026-11-03 175740.png]]
 Les 2 artères **spinales postérieures** (droite et gauche) prennent **origine** soit des A **vertébrales** (au niveau du bulbe), **soit** (variation physiologique) des A cérébelleuses postéro-inférieures (**PICA**).
 Elles suivent un **trajet** descendant en longeant les sillons **collatéraux postérieurs**.
 Elle se **terminent** en **anastomose** avec les A spinales **antérieures**.
@@ -214,7 +211,7 @@ $\implies$ Vascularisent les ⅓ postérieur de la moelle (tête corne postérie
 >Remarque: On parle de branche centrifuge pour l’ASA puisque ses branches perforantes rentrent par la fissure médiane profonde et irriguent du centre vers la périphérie = **centrifuge**, hors les branches de l’ASP passe par les sillon collatéraux superficiels et donc irriguent de la périphérie vers le centre = **centripète**, (voir schéma ASA).
 ## Système Transversal
 La vascularisation **transversale** repose sur un axes longitudinal: les artères **segmentaires**.
-![[Pasted image 20261103192731.png]]
+![[Ressources/Attachements/Pasted image 20261103192731.png]]
 ### Artères Segmentaires
 Les artères segmentaires ont **différentes origines** selon la région de la moelle:
 - région **cervicale**: A **vertébrales**
@@ -239,5 +236,5 @@ Elles sont reparties tels que:
 >**NB:** la vascularisation est **terminale**, et en cas d'occlusion/traumatisme/clampage chirurgical de l'aorte endommageant l'A d'Adamkiewicz, il n'existe **pas de suppléance anastomotique efficace,** entraînant un arc ischémique aigu et une paraplégie irréversible.
 # Drainage
 Le drainage veineux est assuré par les veines **intramédullaires radiales** qui se **jettent** vers deux axes longitudinaux principaux : une veine **spinale antérieure** et **une** veine **spinale postérieure**. 
-![[Pasted image 20261103200509.png]]
+![[Ressources/Attachements/Pasted image 20261103200509.png]]
 Ces veines se drainent ensuite dans les **plexus veineux épiduraux** (intrarachidiens) contenus dans la graisse de l'espace épidural, puis rejoignent les veines vertébrales, les veines intercostales, le système azygos et la veine cave supérieure.

@@ -1,14 +1,16 @@
 ---
+publish: true
 aliases:
   - IRA
+created: 2026-09-17T17:12:34.841Z
+modified: 2026-11-15T15:21:19.297Z
 tags:
   - urgence
   - nephro
   - IRA
   - lupus
-type: cours
-retention: 🟢 Bien retenu
 ---
+
 L’**IRA** est l’incapacité du rein à assurer ses fonctions normales d’épuration, caractérisée par une altération brutale de la **filtration glomérulaire** (FG).
 
 # I. Physiologie
@@ -18,7 +20,7 @@ L’**IRA** est l’incapacité du rein à assurer ses fonctions normales d’é
 >$Kf$: Coefficient de filtration
 >$PNF$: Pression nette de filtration $= P_{CG} -\pi_{CG} -P_{EB}$
 >
->![[PNF.png]]
+>![[Ressources/Attachements/PNF.png]]
 >$P_{CG}$: Pression Hydrostatique C. Glomérulaire: Eau sur Paroi
 >$\pi_{CG}$: Pression Oncotique C. Glomérulaire: Protéine retient Eau
 >$P_{EB}$: Pression Hydrostatique de la Capsule (E. Bowman): Eau dans E. Urinaire
@@ -31,7 +33,7 @@ Elle même dépend de:
 >[!info]- Rappel Régulation de la FG:
 >Par le contrôle des résistances des AA et AE:
 >Vasodilatation AA + Vasoconstriction AE = $P_{CG}\nearrow$
->![[autoreg_dfg.png]]
+>![[Ressources/Attachements/autoreg_dfg.png]]
 >Cette régulation peut être:
 >- intrinsèque (autorégulation) → myogènique ou tubuloglomérulaire (cf. [[Autorégulation Rénale]]), production de prostaglandines (VasoD AA) etc…
 >- ou extrinsèque (neurohormone) → [[Système Rénine Angiotensine Aldostérone|SRAA]], sympathique, substances vasoactives etc…
@@ -102,7 +104,7 @@ L’IRA organique est un disfonctionnement par lésion du rein, le plus souvent 
 6. **Rétrodiffusion du filtrat glomérulaire** vers capillaires péritubulaire $\implies$**[[Oligurie]]**
 	
 7. **Reprogrammation métabolique**, économie d’énergie (glycolyse) qui perdure dans le temps provoque fibroses = **[[Insuffisance Rénale Chronique]]**
-	![[IRA_metabolisme_cellulaire.png|592]]
+	![[Ressources/Attachements/IRA_metabolisme_cellulaire.png|592]]
 
 NTA se fait en 3 phases:
 1. **Normale** et Asymptomatique

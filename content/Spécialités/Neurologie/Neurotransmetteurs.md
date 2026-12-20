@@ -1,11 +1,15 @@
 ---
+publish: true
 aliases:
   - neuromédiateurs
   - NT
+created: 2026-10-17T08:27:34.009Z
+modified: 2026-11-25T17:21:09.969Z
 tags:
   - neuro
   - S3
 ---
+
 Les **neurotransmetteurs**, ou **neuromédiateurs**, sont des composés chimiques libérés par les [[Neurone|neurones]] agissant sur d'autres neurones, appelés neurones postsynaptiques, ou d’autres cellules effectrices (ex: cellules musculaires, [[cellules gliales]] etc…).
 
 On parle de **neuromédiateurs** pour les NT polypeptidiques/protéiniques.

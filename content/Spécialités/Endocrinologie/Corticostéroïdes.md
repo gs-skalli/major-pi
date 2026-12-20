@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-09-24T21:42:04.616Z
+modified: 2026-11-15T15:21:09.740Z
+---
 Les **corticostéroïdes** sont des hormones stéroïdiennes sécrétées par le cortex de la [[Glande Surrénale]] (corticosurrénale) à partir du cholestérol. Ils sont divisés en trois catégories principales :
 # I. Glucocorticoïdes (Endogènes & Synthétiques)
 Les glucocorticoïdes sont des [[Anti-Inflammatoire Stéroïdien|AIS]]:

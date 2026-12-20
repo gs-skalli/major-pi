@@ -1,11 +1,15 @@
 ---
+publish: true
 aliases:
   - réflexes extéroceptifs
+created: 2026-10-24T17:45:00.137Z
+modified: 2026-11-25T17:20:43.338Z
 tags:
   - physio
   - neuro
   - S3
 ---
+
 Les **réflexes cutanés** (ou **extéroceptifs**) sont des [[Réflexes Spinaux|réflexes médullaires]] où le récepteur est cutané et extéroceptifs: c’est les [[Nocicepteur|nocicepteurs]].
 Ce sont des réflexes de défense du corps contre un stimulus potentiellement dangereux (ex: réflexe de retrait)
 # Mécanisme

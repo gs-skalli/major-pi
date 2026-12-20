@@ -1,13 +1,18 @@
+---
+publish: true
+created: 2026-10-13T16:39:54.093Z
+modified: 2026-11-25T05:28:54.712Z
+---
 Le système ventriculaire du cerveau est un ensemble de quatre cavités épandimaire communicantes qui produisent et font circuler le [[Liquide cérébro-spinal|liquide cérébro-spinal]].
 # I. Anatomie Morphologique
 Les ventricules cérébraux est constitué (par ordre de circulation) de:
 1. Ventricules **latéraux** (**Ier** et **IIème** ventricule)
 2. **IIIème** ventricule
 3. **IVème** ventricule
-![[Pasted image 20261121151440.png]]
+![[Ressources/Attachements/Pasted image 20261121151440.png]]
 ## Ventricule Latéraux
 Les ventricules latéraux sont les cavités épendymaires (Ier et 2e ventricule) du [[Spécialités/Neurologie/Télencéphale]], creusées dans chaque hémisphère cérébral.
-![[Pasted image 20261121133254.png]]
+![[Ressources/Attachements/Pasted image 20261121133254.png]]
 En forme de fer à cheval, chaque ventricule latéral comprend : 
 - Une corne **frontale** (ou antérieure)
 - Une corne **temporale** (ou inférieure)
@@ -27,7 +32,7 @@ Il contient le LCS et communique:
 - en bas: avec les [[Méninges|espaces sous arachnoïdiens]] par le **trou de Magendie** et les foramens **latéraux de Luschka**
 La cavité présente 2 parois: une antérieure ou **plancher**, et une postérieure ou **toit**.
 ### Fosse Rhomboïde (ou plancher)
-![[fosse rhomboide.png]]
+![[Ressources/Attachements/fosse rhomboide.png]]
 Le plancher du IVème ventricule ou **fosse rhomboïde** est un **losange**, formé par les pédicules cérébelleux en haut et le bulbe en bas.
 Il est constitué de 2 triangles: le **triangle bulbaire** (inférieur) et **protubérantiel** (supérieur).
 Ils sont séparés par des fibres horizontales: les **stries acoustiques**.
@@ -50,7 +55,7 @@ Au niveau du **triangle protubérantiel**, on a, de part et d’autre du sillon 
 - L’aile blanche externe ou **aire vestibulaire pontique**, noyaux vestibulaires du nerf **vestibulo-cochléaire** ([[Nerfs crâniens|VIII]])
 ### Toit
 Le toit du IVème ventricule est intimement accolé à la face antérieure du cervelet. 
-![[Pasted image 20261114121142.png|700]]
+![[Ressources/Attachements/Pasted image 20261114121142.png|700]]
 Il est constitué de 3 parties:
 - supérieure (pontique): le **voile médullaire supérieur** (valvule de Vieussens), c’est une lame nerveuse tendue entre les P.C.S
 - inférieure (bulbaire): le **voile médullaire inférieur** (valvule de Tarin) constitué par le **Membrana Tectoria** (épithélium épendymaire)
@@ -63,6 +68,6 @@ Il s’échappe vers les espaces sous arachnoïdien pour se diffuser dans les **
  - médialement par le foramen de **Magendie**
  - latéralement par les foramens de **Luschka**
  
-![[meninges.png]]
+![[Ressources/Attachements/meninges.png]]
 Il est resorbé par les **granulation de Pacchioni** qui se projettent dans le **SSS**.
 (voir [[Méninges]])

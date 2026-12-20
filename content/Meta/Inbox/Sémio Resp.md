@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-23T14:05:48.983Z
+modified: 2026-12-01T09:10:03.975Z
+---
 Ne demandez jamais un bilan/examen complémentaire sans avoir une idée à quoi on s’attend (sans pertinence)!!
 ex: douleur thoracique on ne demande pas scan thoracique → ne resout pas forcément le problème
 L’examen complémentaire se demande en connaissance de cause.

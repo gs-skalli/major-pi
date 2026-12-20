@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-11-29T17:14:35.835Z
+modified: 2026-12-07T22:43:40.221Z
+---
 Le **pharynx** est un conduit **musculo-membraneux** qui relie les fosses nasales et la bouche au larynx et à l'œsophage: c’est un **carrefour aérodigestif**.
 $\implies$Il permet la **déglutition**, la **respiration** et la **phonation**.
 # Anatomie Morphologique
@@ -5,7 +10,7 @@ Le pharynx s'étend de la base du crâne jusqu'à **C6**: il se prolonge en bas 
 Il est situé en avant du rachis cervical et en arrière des fosses nasales, de la cavité orale et du larynx.
 ## A) Configuration Externe
 Le pharynx prend la forme d’une gouttière ouverte en avant.
-![[pharynx_div.png]]
+![[Ressources/Attachements/pharynx_div.png]]
 Il est constitué de 3 étages:
 - **Rhinopharynx**
 - **Oropharynx**
@@ -21,7 +26,7 @@ L’oropharynx s’étend de la voute du palais jusqu’au **bord supérieur de 
 Il est situé en arrière de la **cavité orale**, et communique avec elle par l’**isthme du gosier**.
 
 Le **voile du palais** (ou palais mou) est un repli musculaire mobile qui appartient à l’oropharynx.
-![[Pasted image 20261130183742.png]]
+![[Ressources/Attachements/Pasted image 20261130183742.png]]
 Les piliers du palais sont des replis musculo-muqueux situés de chaque côté de l’oropharynx:
 - Pilier antérieur ou **arc palatoglosse**: formé par le muscle palatoglosse (du palais jusqu’à la langue)
 - Pilier postérieur ou **arc palatopharyngien**: formé par le muscle palatopharyngien
@@ -60,7 +65,7 @@ Ils sont constitués de 3 muscles de chaque cotés:
 - Constricteur **supérieur**
 - Constricteur **moyen**
 - Constricteur **inférieur**
-![[Capture d'écran 2026-12-01 180819.png|700]]
+![[Ressources/Attachements/Capture d'écran 2026-12-01 180819.png|700]]
 
 |             | C. Sup                                                                                                                    | C. Moyen                                  | C. Inférieur                                                                                                                                           |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -70,7 +75,7 @@ Ils s’**unissent** en une même **terminaison** sur une ligne fibreuse médian
 $\implies$Ils permettent le rétrécissement du pharynx et donc la **propulsion du bol alimentaire**.
 ### Muscles Elévateurs
 Les muscles élévateurs sont constitués de 2 muscles pairs:
-![[Capture d'écran 2026-12-01 193306.png]]
+![[Ressources/Attachements/Capture d'écran 2026-12-01 193306.png]]
 1. **Stylopharyngien**
 	- Il prend origine du **processus styloïde** (temporal)
 	- Suit un trajet oblique en **bas** et en dedans pour s’**intercaler** entre les constricteurs moyen et supérieur

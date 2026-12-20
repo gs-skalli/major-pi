@@ -1,15 +1,19 @@
 ---
+publish: true
 aliases:
   - voie motrice
   - fibres efférentes
   - fibres centrifuge
+created: 2026-10-17T07:35:26.001Z
+modified: 2026-12-16T17:17:52.244Z
 tags:
   - neuro
   - anatomie
   - S3
 ---
+
 Les voies **descendantes** comprennent les fibres nerveuses **motrices**, **efférente**/**centrifuge**.
-![[SN.png|700]]
+![[Ressources/Attachements/SN.png|700]]
 Elle forment deux types de systèmes nerveux:
 - **Somatique**: il permet la **motricité volontaire** et **involontaire**, il contrôle les [[Muscle Strié Squeletique|MSS]]
 - **Autonome**: formé du [[Sympathique]] et du [[Parasympathique]], il contrôle les muscles lisses, cardiaques, et les glandes
@@ -26,7 +30,7 @@ Elle comprend deux faisceaux:
 	$\implies$Permet la motricité du **reste du corps** (cou, tronc, MI, MS)
 ### 1. Initiation du mouvement
 > [!info] Rappel: Systématisation du Cortex
-> ![[aire_frontales.png]]
+> ![[Ressources/Attachements/aire_frontales.png]]
 > Le cortex moteur, situé dans le lobe frontal, est composé de 3 aires:
 > 1. Aire **Motrice Primaire**, située dans le cortex **moteur**:
 > 	- Aire **4**: Point de départ de l’information vers les muscles, c’est l’**exécution** du mouvement
@@ -42,7 +46,7 @@ Le mécanisme du mouvement prend 3 étapes:
 ### 2. Voie Cortico-spinale
 C’est une voie motrice principale responsable de la motricité **volontaire**.
 
-![[cortico_spinal.png|679]]
+![[Ressources/Attachements/cortico_spinal.png|679]]
 
 1. Neurone **primaire** (motoneurone supérieur): son corps cellulaire (cellule pyramidale de Betz) est situé dans le cortex **moteur primaire** du cerveau (**aire 4** de Brodmann).
 	   - Son axone descend en formant le **fx pyramidal**, qui traverse le **bras postérieur** de la capsule interne et se dirige vers le TC et la ME.
@@ -56,7 +60,7 @@ C’est une voie motrice principale responsable de la motricité **volontaire**.
 ### 2. Voie Géniculée
 La voie **géniculée** (ou cortico-nucléaire) responsable de la motricité de l’**extrémité céphalique**.
 
-![[Pasted image 20261216122659.png|681]]
+![[Ressources/Attachements/Pasted image 20261216122659.png|681]]
 
 1. Neurone **primaire** (N1): son corps cellulaire (cellule pyramidale de Betz) est situé dans le cortex **moteur primaire** du cerveau (**aire 4** de Brodmann).
 	   - Son axone descend en formant le **fx géniculé** (cortico-nucléaire), qui traverse le **genou** de la capsule interne et se dirige vers le TC.

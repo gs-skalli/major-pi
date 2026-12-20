@@ -1,12 +1,16 @@
 ---
+publish: true
 aliases:
   - PA
+created: 2026-10-18T18:04:39.758Z
+modified: 2026-11-25T17:20:45.764Z
 tags:
   - neuro
   - physio
   - S3
   - S2
 ---
+
 L’[[Influx Nerveux]] est un signal/activité électrochimique transmise le long de l’[[Neurone|axone]] (fibre nerveuse). Il est formé par la succession de **plusieurs potentiels d’actions (PA)** à une fréquence.
 # Caractéristiques
 - Loi du **tout ou rien**: “Pas de bras pas de chocolat”
@@ -21,13 +25,13 @@ L’[[Influx Nerveux]] est un signal/activité électrochimique transmise le lon
 
 # Mécanisme
 ## I. Mise en place
-![[Pasted image 20261020195651.png|583]]
+![[Ressources/Attachements/Pasted image 20261020195651.png|583]]
 Réception d’un ou plusieurs [[Potentiel Post Synaptique]] des différentes [[Neurone|synapses]]. Par sommation des différents PPS on aura soit:
 - **Naissance** du PA (activation): si PPS**E** $\gt$ PPS**I** **et** le résultat **dépasse** le seuil critique = dépolarisation **efficace**
 - **Pas de PA**: si PPS**I** $\gt$ PPS**E** **ou** si PPS**E** $\gt$ PPS**I** mais que la dépolarisation est **inefficace**.
 *(voir fiche PPS)*
 ## II. Propagation
-![[potentiel_action.jpg|558]]
+![[Ressources/Attachements/potentiel_action.jpg|558]]
 Le neurone déclenche le **PA** en 4 étapes:
 1. **Dépolarisation**: ouverture des canaux $Na^+$ Voltage dépendants
 	→ Entrée massive, brutale de $Na^+$ en IC = **inversion** de la polarité.
@@ -43,7 +47,7 @@ Le neurone déclenche le **PA** en 4 étapes:
 	Assuré par la **fermeture complète** des canaux $K+$ Voltage dépendants et la conductance de fuite du potassium (leaky channels)
 	→ MIC (-) et MEC (+)
 ## III. Périodes réfractaires
-![[Pasted image 20261018231912.png|552]]
+![[Ressources/Attachements/Pasted image 20261018231912.png|552]]
 Les **périodes réfractaires** sont les périodes ou l’excitabilité de la membrane neuronale baisse ou est perdue. Ils dépendent de l’état des canaux ioniques:
 1. Période réfractaire **Absolue** ($\lt 1ms$): Le neurone est complétement **inexcitable**
 	En fin de dépolarisation, l’inactivation des canaux $Na^+$ est maximale, et les canaux $K^+$ s’ouvrent progressivement.

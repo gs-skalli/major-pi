@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-12-05T15:10:50.046Z
+modified: 2026-12-08T09:39:13.749Z
+---
 Les **parathyroïdes** sont des petites glandes endocrines du cou.
 $\implies$Elle jouent un rôle important dans le **métabolisme phosphocalcique** (par la parathormone).
 # Anatomie Morphologique
@@ -8,7 +13,7 @@ Les parathyroïdes sont situées contre la face **postérieure** des **lobes lat
 > On donnera des hormones journalières pour combler le déficit en hormone thyroïdiennes, mais les compléments des parathormones sont très chere.
 > $\implies$Souvent, on fixera la parathyroïde au muscle **deltoïde**: bien vascularisé et facilement accessible.
 ## A) Configuration Externe
-![[Pasted image 20261205162649.png]]
+![[Ressources/Attachements/Pasted image 20261205162649.png]]
 Ce sont deux **paires** (2 supérieurs et 2 inférieures) de glandes en forme de lentille de couleur jaune (comme un lobule graisseux).
 Elles possèdent leur capsule propre
 ## B) Rapports

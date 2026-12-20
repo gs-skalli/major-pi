@@ -1,9 +1,13 @@
 ---
+publish: true
+created: 2026-09-13T13:35:27.029Z
+modified: 2026-11-15T15:21:19.275Z
 tags:
   - choc
   - cardio
   - urgence
 ---
+
 Le choc **hypovolémique** est un type de [[choc]] caractérisé par une baisse brutale et importante du **volume sanguin circulant**.
 
 Elle peut être causé par:

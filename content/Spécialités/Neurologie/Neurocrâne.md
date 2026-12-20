@@ -1,6 +1,9 @@
 ---
+publish: true
 aliases:
   - Boite crânienne
+created: 2026-09-07T17:18:42.360Z
+modified: 2026-11-30T08:26:41.279Z
 tags:
   - S3
   - tp
@@ -8,6 +11,7 @@ tags:
   - anatomie
   - neuro
 ---
+
 Le **Neurocrâne** est une cavité osseuse située dans la tête qui abrite [[Spécialités/Neurologie/Encéphale|l’encéphale]] et une partie de la moelle spinale.
 
 C’est un ensemble de **8** os imbriqués entre eux: les os du crâne.
@@ -15,7 +19,7 @@ Il est composé de 2 parties:
 - La **Voute** du crâne, ou **calvaria**
 - La **Base** du crâne
 
-![[basevoute.png|571]]
+![[Ressources/Attachements/basevoute.png|571]]
 # La Voute
 - Elle est formé en avant par: Os frontal + Ethmoïde + Sphénoïde (les grandes ailes, cf. [[Splanchnocrâne]])
 - Latéralement par: Os pariétal + Os temporal 
@@ -24,7 +28,7 @@ Il est composé de 2 parties:
 Les os de la voute sont **plats** et sont formés de deux **tables** (interne et externe, = os compacts) et d’une couche **diploé** = os trabéculaire (spongieux, forme des canaux d’où passe les veines diploïques.
 $\implies$ Permet résistance aux chocs tout en limitant le poids global de la boîte crânienne.
 La dure-mère épouse le périoste interne (cf. [[Méninges]]).
-![[os_crane.png|530]]
+![[Ressources/Attachements/os_crane.png|530]]
 
 Les os de la voûte sont s’articulent entres eux par des **sutures** (ou fontanelle chez le nourrisson):
 - Coronale
@@ -48,7 +52,7 @@ Il est formé de 2 **faces**:
 - **Antérieure**/Exocrânienne
 - **Postérieur**/Endocrânienne
 ### A) Face Antérieure (exocrânienne)
-![[frontal_exocrane.png|593]]
+![[Ressources/Attachements/frontal_exocrane.png|593]]
 Elle est formée de 3 parties anatomique: 
 - Partie Frontale ou l’**Ecaille**, convexe et supérieure, qui forme le relief du front
 - Partie **Orbitaire**, qui forme le plancher des orbites
@@ -68,7 +72,7 @@ La partie orbito-nasale présente:
 
 L’os frontal est creusé de deux **[[Sinus Faciaux|sinus frontaux]]**. Ils communiquent (et sont drainés) avec les fosses nasales par le canal **fronto-nasal**. 
 ### B) Face Postérieure (endocrânienne)
-![[frontal_endocrane.png|606]]
+![[Ressources/Attachements/frontal_endocrane.png|606]]
 
 La **soudure sagittale** se prolonge par une gouttière à deux lèvres latérales qui livre passage au **sinus sagittal supérieur** (voir vascularisation [[Spécialités/Neurologie/Cerveau]]).
 
@@ -76,7 +80,7 @@ La **crête frontale** permet l’insertion de la **faux du cerveau** (cf. [[Mé
 
 Le **foramen caecum** est à l’embouchure de la crête frontale. Il est fermé chez la plupart des gens, mais chez environ 1 % des individus, il reste ouvert et laisse passer une **veine émissaire** → relie les veines de la cavité nasale au sinus sagittal supérieur.
 ### C) Vue Inférieure
-![[frontal_inf.png|517]]
+![[Ressources/Attachements/frontal_inf.png|517]]
 
 En vue inférieure, on peut observer au niveau de l’orbite:
 - Face **orbitaire**
@@ -103,11 +107,11 @@ Il forme avec l’os temporal (cf. [[Spécialités/Neurologie/Neurocrâne]]) le 
 Les grandes et petites ailes forment la **fissure orbitaire supérieure** qui laisse passage au nerfs **oculomoteur** ([[Spécialités/Neurologie/Nerfs crâniens|III]]), **trochléaire** ([[Spécialités/Neurologie/Nerfs crâniens|IV]]), et une partie de l’**ophtalmique** ([[Spécialités/Neurologie/Nerfs crâniens|V.1]]).
 
 L’os sphénoïde présente deux **sinus sphénoïdes** qui s’ouvrent sur l’**ostium**.
-![[sphenoide.png]]
+![[Ressources/Attachements/sphenoide.png]]
 ## III. Os Ethmoïde
 Os **impair** et **médian**, il participe à la cloison nasale.
 Il est **situé** à la base du crâne et s’**articule** avec: le sphénoïde, l’incisure éthmoïdale du frontal, le vomer et les parois des orbites et des fosses nasale.
-![[ethmoide_lat.png|635]]
+![[Ressources/Attachements/ethmoide_lat.png|635]]
 
 Il est constitué de:
 - **Lame criblée**, fragile, percée de petits trous laissant passage aux **filets du nerf olfactif** ([[Spécialités/Neurologie/Nerfs crâniens|I]])
@@ -121,7 +125,7 @@ Il est constitué de:
 > - La **lame criblée** est très fine, et un traumatisme au nez entraîne souvent une fracture de la lame criblée et une section du filet olfactif, donc une perte d’odorat.
 > - La **lame papyracée**, elle aussi très fine, latérale aux labyrinthes, permet le passage de l’infection vers les orbites en cas de **[[sinusite]]**, et donc causer un **abcès orbitaire** et/ou une **tumeur endocrânienne**.
 
-![[ethmoide_post.png|287]]
+![[Ressources/Attachements/ethmoide_post.png|287]]
 ## IV. Os Pariétal
 Os **plat** et **pair**, il forme la majeure partie de la calvaria et donne sa forme arrondie au crâne.
 Il s’**articule** avec:
@@ -129,13 +133,13 @@ Il s’**articule** avec:
 - En arrière : os occipital, en formant la **suture lambdoïde**
 - Médialement : l'autre os pariétal en formant la **suture sagittale**.
 - En bas : os temporal et grande aile du sphénoïde, sur le **bord squameux**
-![[sutures_crane.png|466]]
+![[Ressources/Attachements/sutures_crane.png|466]]
 
 Il présente 4 **angles**:  frontal, occipital, mastoïdien, sphénoïdal. 
 En vue endocrânienne on observe: 
 - Sillon du **sinus sagittal supérieur**
 - Empreintes des vaisseaux méningés (**sillon de l’AMM**)
-![[parietal_lat.png|494]]
+![[Ressources/Attachements/parietal_lat.png|494]]
 En vue exocrânienne on observe:
 - Une Bosse pariétale
 - Des lignes temporales supérieure et inférieur, continuité de celle de l’os frontal
@@ -156,7 +160,7 @@ Il est formé de:
 - Le partie **Pétreuse** ou **Rocher**, médial.
 ### A) Vue Latéro-Inférieure/Exocrânienne
 Essentiellement l’**écaille** et la partie **pétreuse**.
-![[temporal_lat.png|581]]
+![[Ressources/Attachements/temporal_lat.png|581]]
 #### 1. Ecaille
 - Incisure pariétale = bord avec os pariétal
 #### 2. Pyramide Pétreuse
@@ -170,7 +174,7 @@ Essentiellement l’**écaille** et la partie **pétreuse**.
 > L’artère carotide interne semble (en vue endocrânienne) sortir du foramen Lacerum, mais sa réelle sortie est par le canal carotidien du rocher.
 
 ### B) Vue Médio-Supérieure/Endocrânienne
-![[temporal_endoc.png|557]]
+![[Ressources/Attachements/temporal_endoc.png|557]]
 #### 1. Pyramide Pétreuse
 - **Fosse trigéminale**, laisse passage au N **Trijumeau** ([[Spécialités/Neurologie/Nerfs crâniens|V]])
 - Orifice interne du **Canal carotidien**
@@ -188,7 +192,7 @@ Il est constitué de 3 parties anatomiques:
 - Les parties **Latérales**, forment le foramen magnum et les condyles
 - La partie **Basilaire**, en avant du foramen magnum
 ### A) Vue Exocrânienne
-![[occipital_exocrane.png|510]]
+![[Ressources/Attachements/occipital_exocrane.png|510]]
 #### 1. Ecaille
  - Protubérance occipitale externe
  - Crête occipitale externe
@@ -202,7 +206,7 @@ Il est constitué de 3 parties anatomiques:
 - Opisthion, latérale
 - Basion, partie antérieure du foramen magnum
 ### B) Vue Endocrânienne
-![[occ_endoc.png|561]]
+![[Ressources/Attachements/occ_endoc.png|561]]
 #### 1. Ecaille
 - **Eminence cruciforme** = Sillon du sinus transverse + Sillon du SS + Protubérance occipitale interne. Ils délimitent 4 fosses:
 	- 2 **Fosses cérébelleuses**, en bas
@@ -217,7 +221,7 @@ Il est constitué de 3 parties anatomiques:
 #### 3. Partie Basilaire
 - **Clivus** = synchondrose sphéno-occipitale
 # La Base
-![[crane2 1.png|629]]
+![[Ressources/Attachements/crane2 1.png|629]]
 La base est la partie inférieure du crâne, et est divisé en 3 étages:
 - **Antérieur**, limité de l’os frontal au bord post du plancher de l’orbite.
 - **Moyen**, du bord post du plancher de l’orbite au bord sup de la pyramide pétreuse
@@ -259,7 +263,7 @@ La base et les os du crâne sont percées de nombreux orifices, laissant passer 
 
 # Les Méninges
 Les [[Méninges]] sont les membranes protectrices qui enveloppent le SNC et tapisse l’intérieur du crâne. 
-![[meninge.png|505]]
+![[Ressources/Attachements/meninge.png|505]]
 Ils sont 3 et forment des espaces entre eux (de l’extérieur vers l’intérieur):
 - La **dure-mère**, externe, épais et fibreuse
 	- Espace **sous dural**
@@ -268,11 +272,11 @@ Ils sont 3 et forment des espaces entre eux (de l’extérieur vers l’intérie
 - La **pie-mère**: interne, fin, il adhère au cerveau
 L’espace entre le crâne et la dure-mère est l’espace **péridural**.
 ## Expansions de la Dure-mère
-![[tentorium-cerebelli.png|422]]
+![[Ressources/Attachements/tentorium-cerebelli.png|422]]
 La dure-mère se dédouble pour former des cloisons pour séparer les éléments de l’encéphale:
 - **Faux du cerveau**, cloison médio sagittale, qui sépare les 2 hémisphères cérébraux. Elle s’insère du SSS et SSI jusqu’au sinus droit.
 - **Tente du cervelet**, cloison transversale, qui sépare l’étage supratentoriel (hémisphères) et sous-tentoriel (cervelet et tronc). Elle forme une grande circonférence, qui s’insère sur l’os occipital et le temporal petreux; et une petite circonfèrence
-![[sinus_cerveau.png|499]]
+![[Ressources/Attachements/sinus_cerveau.png|499]]
 ### 1. Faux du cerveau
 Elle s’insère sur:
 - Bord supérieur: Sinus sagittal supérieur
@@ -290,7 +294,7 @@ Le tout se jette dans la **V Jugulaire**.
 
 Les sinus dure-mériens n’ont **pas de paroi propre**, ils épousent les parois formés du dédoublement de la dure-mère.
 Ils sont mince, non musculaire et **avalvulaire**.
-![[sinus_cerveau2.png|623]]
+![[Ressources/Attachements/sinus_cerveau2.png|623]]
 Les sinus sont regroupés en 2 groupes:
 - De la **Voûte**, supérieurs: **Sinus sagittal sup**; **S. S. inf**; **droit** (jonction entre la faux et la tente et entre le SSS/SSI); **latéraux**; **sigmoïdes** (qui se jettent dans la jugulaire int)
 - De la **Base**, profond: S. **caverneux** (selle turcique); **pétreux sup/inf** (relie les caverneux aux transverses), **sphénoparietal**, **occipital**, **basilaire** (relie les jugulaire aux sinus post)

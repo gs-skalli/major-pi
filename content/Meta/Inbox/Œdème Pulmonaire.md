@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-10-06T21:48:56.849Z
+modified: 2026-11-15T15:21:09.727Z
+---
 L’oedème pulmonaire aigu est l’accumulation de fluide dans l’espace interstitiel pulmonaire.
 Equilibre hydrostatique dépend de:
 - Pression Hydrostatique

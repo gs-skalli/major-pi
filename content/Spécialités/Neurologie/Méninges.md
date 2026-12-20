@@ -1,5 +1,10 @@
+---
+publish: true
+created: 2026-08-13T12:55:06.886Z
+modified: 2026-11-15T15:21:12.454Z
+---
 Les [[Méninges]] sont les membranes protectrices qui enveloppent le SNC et tapisse l’intérieur du crâne. 
-![[meninge.png|505]]
+![[Ressources/Attachements/meninge.png|505]]
 Ils sont 3 et forment des espaces entre eux (de l’extérieur vers l’intérieur):
 - La **dure-mère**, externe, épais et fibreuse
 	- Espace **sous dural**
@@ -8,11 +13,11 @@ Ils sont 3 et forment des espaces entre eux (de l’extérieur vers l’intérie
 - La **pie-mère**: interne, fin, il adhère au cerveau
 L’espace entre le crâne et la dure-mère est l’espace **péridural**.
 # Expansions de la Dure-mère
-![[tentorium-cerebelli.png|422]]
+![[Ressources/Attachements/tentorium-cerebelli.png|422]]
 La dure-mère se dédouble pour former des cloisons pour séparer les éléments de l’encéphale:
 - **Faux du cerveau**, cloison médio sagittale, qui sépare les 2 hémisphères cérébraux. Elle s’insère du SSS et SSI jusqu’au sinus droit.
 - **Tente du cervelet**, cloison transversale, qui sépare l’étage supratentoriel (hémisphères) et sous-tentoriel (cervelet et tronc). Elle forme une grande circonférence, qui s’insère sur l’os occipital et le temporal petreux; et une petite circonfèrence
-![[sinus_cerveau.png|499]]
+![[Ressources/Attachements/sinus_cerveau.png|499]]
 ## 1. Faux du cerveau
 Elle s’insère sur:
 - Bord supérieur: Sinus sagittal supérieur

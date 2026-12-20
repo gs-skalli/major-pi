@@ -1,3 +1,8 @@
+---
+publish: true
+created: 2026-12-17T15:03:08.336Z
+modified: 2026-12-17T15:04:51.479Z
+---
 L'**actine** est une protéine abondante et très conservée du cytosquelette des cellules eucaryote, indispensable à la contraction musculaire, à la forme de la cellule et à ses déplacements.
 
 Deux formes complémentaires:

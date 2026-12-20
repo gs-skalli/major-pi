@@ -1,17 +1,15 @@
 ---
+publish: true
 title: Anatomie de la moelle spinale (Neuroanatomie 1)
-source: https://www.youtube.com/watch?v=EAl-xjthC70&list=PLAwHnD9Jnmi1_SkwqdSnz6I41GectxVMs&index=1
-author:
-  - "[[Jean-Marie LE MINOR - Anatomie]]"
-published: 2021-02-03
-created: 2026-08-02
 description: Cours magistral à la craie au tableau par le Professeur Jean-Marie Le Minor (Faculté de Médecine et Hôpitaux universitaires de Strasbourg - France).Neuroanatomie - Morphologie du système nerveux cent
+created: 2026-08-02
+modified: 2026-11-15T15:19:58.698Z
 tags:
   - clippings
   - neuro
   - S3
-watched: false
 ---
+
 ![](https://www.youtube.com/watch?v=EAl-xjthC70)
 
 Cours magistral à la craie au tableau par le Professeur Jean-Marie Le Minor (Faculté de Médecine et Hôpitaux universitaires de Strasbourg - France).  
