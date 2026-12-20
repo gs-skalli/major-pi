@@ -2,7 +2,7 @@
 publish: true
 title: Major PI
 created: 2026-12-19T13:44:00.835Z
-modified: 2026-12-20T13:17:45.072Z
+modified: 2026-12-20T16:25:25.323Z
 ---
 
 # بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
@@ -33,13 +33,22 @@ Les fiches en cours de “traitement” (sans tags, incomplète, etc…) sont qu
 # 🗃️ Liens Utiles
 - [[Medical Ressources]]: Ressources, liens, livres, drives etc…
 # ✅ Progression
-```tasks
-path includes /Cursus
-sort by description
-hide backlink
-hide toolbar
-hide task count
-hide edit button
-```
+Variété de statistiques de progression.
+## Cursus
+- [x] S1
+- [x] S2
+- [ ] S3
+- [ ] S4
+- [ ] S5
+- [ ] S6
+- [ ] S7
+- [ ] S8
 2 / 8 complétées — 25%
-
+## S3
+- [x] Anatomie
+- [ ] Fonctions Vitales/Secourisme
+- [ ] Biochimie Clinique
+- [ ] Sémiologie
+- [ ] Physiologie
+- [ ] Art et Histoire de la médecine
+1 / 6 complétées — 17%
