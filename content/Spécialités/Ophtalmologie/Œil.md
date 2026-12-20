@@ -3,14 +3,14 @@ publish: true
 aliases:
   - oeil
 created: 2026-10-26T16:50:32.648Z
-modified: 2026-12-16T18:02:42.862Z
+modified: 2026-12-20T11:29:08.404Z
 tags:
   - orl
   - anatomie
   - S3
 ---
 
-![[Ressources/Attachements/Capture d'écran 2026-10-24 120714.png|579]]
+![[Ressources/Attachements/tobey.png|579]]
 L'**œil** est l’organe des sens qui permet la perception visuelle. Comme tout les organes “précieux” du corps, il est protégé par une cavité osseuse: l’[[Splanchnocrâne|orbite]].
 # Embryologie
 > [!info]- Rappel: Embryologie de l’Encéphale
