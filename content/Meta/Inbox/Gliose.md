@@ -1,0 +1,3 @@
+La **gliose** est une réaction du [[Spécialités/Neurologie/Système Nerveux Central|SNC]] face à une lésion ou une maladie.
+→ La **Cicatrice gliale** correspond à la prolifération et à l'activation des cellules gliales (notamment les astrocytes et la microglie) qui viennent occuper une zone endommagée pour former une "cicatrice".
+Elle est schématiquement l'équivalent de la **fibrose** dans d'autres organes.

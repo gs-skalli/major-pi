@@ -1,0 +1,3 @@
+- [ ] Étudier / approfondir un cours
+- [ ] Faire une session de rappel actif
+- [x] Faire mes étirements

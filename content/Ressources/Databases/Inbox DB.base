@@ -1,0 +1,20 @@
+model:
+  version: 1
+  kind: Table
+  columns: []
+pluginVersion: 1.0.0
+summaries:
+  Range: (values.latest() - values.earliest())
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.folder == "Meta/Inbox"
+    order:
+      - file.name
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    summaries: {}

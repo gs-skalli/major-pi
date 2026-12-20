@@ -1,0 +1,1 @@
+Production anormalement **faible d'urine**, généralement inférieure à 400 ou 500 mL par 24 heures chez l'adulte.

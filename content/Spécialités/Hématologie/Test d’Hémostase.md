@@ -1,0 +1,2 @@
+On cherche à mimer la physiologie de la coagulation in vivo.
+On utilise le citrate trisodique (cf. [[Anticoagulants]]) dans le tube de prélevement et on rajoute du calcium pour reprendre la coagulation. 

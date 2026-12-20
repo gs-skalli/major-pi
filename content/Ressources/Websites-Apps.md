@@ -1,0 +1,7 @@
+- **Zotero**, Windows → Indexation (ressources management), recherche, articles scientifiques = outil PHD
+- **Margin Notes**, IOS → Text books/pdf content to mind map, alternative notion?
+- **Draw.io**, Web → Flowcharts, Diagrams etc…
+- **Handbrake**, Windows → File/Video Compressor
+- **Angleref.com**, Web → Références dessin visage
+- **bodiesinmotion.photo**, Web → Réf dessin corps en mouvement
+- 

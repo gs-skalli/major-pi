@@ -1,0 +1,3 @@
+- Le plus puissant des vasoconstricteur
+- Noradrénaline
+- Donné aux patients choqué pour des $PA\lt 40mmHg$
