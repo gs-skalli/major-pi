@@ -2,10 +2,11 @@
 publish: true
 title: Major PI
 created: 2026-12-19T13:44:00.835Z
-modified: 2026-12-20T12:47:00.452Z
+modified: 2026-12-20T13:17:45.072Z
 ---
 
-بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+# بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+
 Bienvenue sur la page d’accueil de mon site.
 Il regroupe l’intégralité des notes que j’ai prise durant mon long trajet sur la voie de la médecine.
 En espérant qu’elles peuvent aider un maximum de personnes.
@@ -33,7 +34,7 @@ Les fiches en cours de “traitement” (sans tags, incomplète, etc…) sont qu
 - [[Medical Ressources]]: Ressources, liens, livres, drives etc…
 # ✅ Progression
 ```tasks
-path includes Cursus
+path includes /Cursus
 sort by description
 hide backlink
 hide toolbar
