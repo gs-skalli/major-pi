@@ -1,8 +1,8 @@
 ---
 publish: true
-title: Major PI
+title: Accueil
 created: 2026-12-19T13:44:00.835Z
-modified: 2026-12-20T16:25:25.323Z
+modified: 2026-12-21T12:19:40.891Z
 ---
 
 # بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ

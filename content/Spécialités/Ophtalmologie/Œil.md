@@ -3,7 +3,7 @@ publish: true
 aliases:
   - oeil
 created: 2026-10-26T16:50:32.648Z
-modified: 2026-12-20T11:59:38.481Z
+modified: 2026-12-21T16:31:51.712Z
 tags:
   - orl
   - anatomie
@@ -331,7 +331,7 @@ Deux types:
 Par le battements des paupières, les larmes se collectent par les **points lacrymaux**, les orifices situés dans le **caroncule**, qui les relies vers les **canalicules lacrymaux**. Les canalicules se terminent en un **canal d’union**, qui se jette dans le **sac lacrymal**.
 Le sac lacrymal est un **réservoir** contenu dans l’os lacrymal, qui se vide par le **conduit lacrymo-nasal** qui s’ouvre dans la **fosse nasale**.
 ![[Ressources/Attachements/app_lacrymal.png|436]]
-$$\text{G.L.P} \rightarrow \text{Points L} \rightarrow \text{Canalicules} \rightarrow \text{C. d'union} \rightarrow \text{Sac Lacrymal} \rightarrow \text{C. Lacrymonasal} \rightarrow \text{F. Nasale}$$
+$$\text{G.L.P} \rightarrow \text{Points L} \xrightarrow{\text{Canalicules} \rightarrow \text{C. d'union}} \text{Sac Lacrymal} \xrightarrow{\text{C. Lacrymonasal}} \text{F. Nasale}$$
 Au niveau du caroncules, l’œil sécrète la **chassie** (ou “caca d’œil”) pour protéger le canal lacrymal pendant la nuit. 
 # Anatomie Fonctionnelle
 Voir fiches:

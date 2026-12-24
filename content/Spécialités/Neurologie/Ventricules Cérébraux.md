@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-13T16:39:54.093Z
-modified: 2026-11-25T05:28:54.712Z
+modified: 2026-12-21T16:27:45.902Z
 ---
 Le système ventriculaire du cerveau est un ensemble de quatre cavités épandimaire communicantes qui produisent et font circuler le [[Liquide cérébro-spinal|liquide cérébro-spinal]].
 # I. Anatomie Morphologique
@@ -68,6 +68,6 @@ Il s’échappe vers les espaces sous arachnoïdien pour se diffuser dans les **
  - médialement par le foramen de **Magendie**
  - latéralement par les foramens de **Luschka**
  
-![[Ressources/Attachements/meninges.png]]
+![[Ressources/Attachements/meninges.png|659]]
 Il est resorbé par les **granulation de Pacchioni** qui se projettent dans le **SSS**.
 (voir [[Méninges]])
