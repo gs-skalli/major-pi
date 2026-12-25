@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-29T17:14:35.835Z
-modified: 2026-12-07T22:43:40.221Z
+modified: 2026-12-24T11:50:40.424Z
 ---
 Le **pharynx** est un conduit **musculo-membraneux** qui relie les fosses nasales et la bouche au larynx et à l'œsophage: c’est un **carrefour aérodigestif**.
 $\implies$Il permet la **déglutition**, la **respiration** et la **phonation**.
@@ -18,6 +18,7 @@ Il est constitué de 3 étages:
 ### 1. Rhinopharynx
 Le rhinopharynx ou **nasopharynx** s’étend de la base du crâne à la **voute du palais**.
 Il est situé en arrière des **fosses nasales**, et communique avec eux par les **choanes**.
+
 Sa paroi latérale est ouverte sur l’[[Oreille|oreille moyenne]] par la **trompe d’Eustache** (s’ouvre en déglutition).
 
 Le rhinopharynx communique avec l’oropharynx par l’ostium intra pharyngée. Il est **fermé** par le **voile du palais** en **déglutition**.

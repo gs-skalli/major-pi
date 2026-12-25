@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-14T21:24:00.616Z
-modified: 2026-12-19T11:31:36.253Z
+modified: 2026-12-24T15:47:10.068Z
 tags:
   - neuro
   - S3
@@ -20,7 +20,7 @@ Le **cervelet** est un élément de l’[[Encéphale]] qui joue principalement u
 > Le canal central du tube forme les **ventricules cérébraux**.
 # Anatomie Morphologique
 Le cervelet est situé dans la [[Spécialités/Neurologie/Neurocrâne|fosse cérébrale postérieure]] (étage sous-tentoriel), en arrière du [[Tronc cérébral]], auquel il est relié par les **pédoncules cérébelleux**.
-![[Ressources/Attachements/clipboard_2026-11-10_13-06.png]]
+![[Ressources/Attachements/clipboard_2026-11-10_13-06.png|700]]
 Il présente une cavité épendymaire commune avec le TC: c’est le **IVème ventricule**.
 ## A) Configuration Externe
 La SG du cervelet est un manteau **cortical** plissé en lamelles: les **folia**, séparés par des sillons.

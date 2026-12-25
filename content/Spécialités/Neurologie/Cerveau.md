@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-29T09:14:39.028Z
-modified: 2026-12-16T17:04:41.593Z
+modified: 2026-12-25T11:02:25.212Z
 tags:
   - neuro
   - S3
@@ -155,7 +155,7 @@ $\implies$ Elle irrigue la face **médiale** et **inférieure** du **lobe fronta
 > Une obstruction de la **carotide interne**, causera une hémiparésie **contre latérale proportionelle** (sans prédominance, puisque même l’ACM sera obstruée).
 #### Cérébrale Moyenne
 L’artère **cérébrale moyenne** (ACM) ou sylvienne prend origine de la **carotide interne**: c’est la plus volumineuse de ses branches terminales.
-Il parcourt le **sillon latéral** de Sylvius (cf. [[Spécialités/Neurologie/Télencéphale]]).
+Il parcourt le **sillon latéral** de Sylvius (cf. [[Télencéphale]]).
 ![[Ressources/Attachements/Pasted image 20261122214438.png]]
 $\implies$ Elle irrigue la convexité de la face **latérale** des lobes **frontal, pariétal, temporal et région insulaire**: aires motrices du visage/main, aires du langage de Broca et Wernicke (voir anatomie fonctionnelle)
 #### Cérébrale Postérieure

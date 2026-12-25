@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-03T19:34:06.554Z
-modified: 2026-12-07T12:45:24.229Z
+modified: 2026-12-24T11:31:02.974Z
 ---
 Le **cou** est la région anatomique qui relie la tête au tronc, délimitée en bas par le thorax (clavicules, sternum, C7).
 # Régions du cou
@@ -114,7 +114,7 @@ Elle donne dans son trajet 6 **collatérales**.
 > - **F**: Faciale → face
 > - **A**: Auriculaire → face postérieur de l’auricule
 > - **P**: Pharyngienne → pharynx
-> - **O**: Occipitale → ¼ post du cuir chevelu, SCM et muscles de la nuqye
+> - **O**: Occipitale → ¼ post du cuir chevelu, SCM et muscles de la nuque
 > 
 > Les branches **terminales**:
 > - **T**: Temporale superficielle → cuir chevelu

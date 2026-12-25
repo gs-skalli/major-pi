@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-02T09:46:16.853Z
-modified: 2026-12-08T09:39:23.644Z
+modified: 2026-12-24T14:30:16.755Z
 ---
 Le larynx est un **conduit musculo-cartilagineux** situé dans le cou, en avant du [[Pharynx]] et se continue par la trachée.
 $\implies$ Il permet la **respiration**, la **déglutition** et la **phonation**.
@@ -25,6 +25,7 @@ $\implies$Il **ferme l’orifice supérieur** du larynx lors de la **déglutitio
 ![[Ressources/Attachements/Pasted image 20261202115145.png|700]]
 Le cartilage thyroïde est impaire et médian.
 Il est formé de **2 lames quadrilatères** qui se réunissent sur une ligne médiane: chez l’homme ils forment le relief de la “**pomme d’Adam**”.
+
 Chaque lame quadrilatère présente:
 - Une crête oblique
 - Un bord postérieur qui se prolonge: en haut par la **grande corne** et en bas par la **petite corne** (qui s’articule avec l’anneau du cartilage cricoïde)
@@ -38,7 +39,7 @@ Sa base présente 2 **processus**/apophyse:
 $\implies$Les aryténoïdiens sont support des cordes vocales, maintenues en place par le cartilage cricoïdien.
 >La **chute du cartilage cricoïdien** entraîne une lésion des cordes et donc une **dysphonie**.
 ### Cartilage Cricoïdien
-aryténo![[Ressources/Attachements/Pasted image 20261202121003.png]]
+aryténo![[Ressources/Attachements/Pasted image 20261202121003.png|700]]
 Le cartilage **cricoïde** est le plus bas situé du larynx, il est impair et médian.
 En forme d’une “**bague à chaton**“ avec un anneau antérieur et un chaton (renflement) postérieur.
 Il est situé sous le cartilage thyroïde et s’articule avec:
@@ -72,14 +73,15 @@ Le larynx présente 2 articulations mobiles paires: la **crico-thyroïdienne** e
 1. La crico-**thyroïdienne**: elle permet la bascule du cricoïdien sur le thyroïdien 
    $\implies$permet la **tension** ou le **relâchement** des **cordes vocales**
 2. La crico-**aryténoïdienne**: elle permet la rotation des aryténoïdes sur l’axe du bord sup du cricoïde:
-	$\implies$**Abduction** des cordes vocales $\leftrightarrow$ **Dilatation** de la glotte
-	$\implies$**Adduction** des cordes vocales $\leftrightarrow$ **Constriction** de la glotte
+	$\implies$**Abduction** des cordes vocales $\Leftrightarrow$ **Dilatation** de la glotte
+	$\implies$**Adduction** des cordes vocales $\Leftrightarrow$ **Constriction** de la glotte
 ### Membranes et Ligaments
 Le larynx présente des membranes **fibreuse externes** qui permettent de fixer les cartilages entre eux: membrane **thyro-hyoïdienne**, **crico-thyroïdienne** et **crico-trachéale**.
 ![[Ressources/Attachements/Pasted image 20261202190111.png|587]]
 
 Il présente une membrane **fibro-élastique interne**: c’est le squelette fibreux du larynx, il double la muqueuse.
 Elle est renforcé par les **ligaments** du larynx:
+
 ![[Ressources/Attachements/Pasted image 20261202190456.png|492]]
 - L. **vestibulaires** ou **fausses cordes vocales**: situés au dessus des CV, elle les empêchent de vibrer à l’inspiration
 - L. **vocaux**: ce sont les ligaments des cordes vocales.

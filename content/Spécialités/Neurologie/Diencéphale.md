@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-07T18:08:09.852Z
-modified: 2026-11-25T17:21:16.731Z
+modified: 2026-12-25T11:11:39.275Z
 ---
 Le **Diencéphale** est la partie interne du cerveau, unissant le [[Tronc cérébral]] (mésencéphale) aux deux [[Spécialités/Neurologie/Télencéphale|hémisphères]].
 > [!info]- Rappel: Embryologie du Cerveau
@@ -51,7 +51,7 @@ Le **Thalamus latéral** est le plus développé, et comprend notamment:
 
 Les noyaux du thalamus **antérieur** sont connectés à l'hypothalamus et au gyrus cingulaire (système limbique).
 ## C) Corps Striés
-Les corps striés ou **striatum** font parti des noyaux gris centraux (voir [[Spécialités/Neurologie/Télencéphale]]), ils comprennent:
+Les corps striés ou **striatum** font parti des noyaux gris centraux (voir [[Télencéphale]]), ils comprennent:
 - **Néo**-striatum, soit le noyau **Caudé**, le **Putamen** et le noyau **Accumbens**
 - **Paléo**-striatum: soit le **Pallidum**
 ![[Ressources/Attachements/ngc.png]]

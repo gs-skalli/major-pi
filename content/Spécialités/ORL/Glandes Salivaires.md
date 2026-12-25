@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-07T18:06:56.187Z
-modified: 2026-12-07T23:00:46.417Z
+modified: 2026-12-25T10:28:44.239Z
 ---
 Les glandes salivaires sont des glandes **exocrines** de la tête et du cou.
 On distingue:
@@ -20,7 +20,7 @@ Elle est située en dessous du conduit auditif externe et au dessus de la régio
 Elle se prolonge en avant par le **conduit parotidien** (canal de Sténon), qui perfore la joue au sommet d’une **papille muqueuse** (située en regard de la 2ème molaire supérieure) = canal **excréteur** principal.
 ### B) Loge Parotidienne
 La parotide **rempli toute la loge** parotidienne.
-![[Ressources/Attachements/Pasted image 20261207194536.png|573]]
+![[Ressources/Attachements/loge_parotide.png|573]]
 Elle est **limitée**:
 - En **avant**: par le ramus, les muscles masséters et ptérygoïdiens médial
 - En **arrière** par des muscles reliés par une aponévrose, formant le **rideau stylien** (de dehors en dedans): **SCM**, le ventre post du **digastrique**, **stylo-hyoïdien**, **stylo-glosse** et le **stylo-pharyngien**; puis par le pharynx et la peau

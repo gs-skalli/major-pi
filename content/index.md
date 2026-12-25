@@ -2,7 +2,7 @@
 publish: true
 title: Accueil
 created: 2026-12-19T13:44:00.835Z
-modified: 2026-12-21T12:19:40.891Z
+modified: 2026-12-25T16:50:41.522Z
 ---
 
 # بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
@@ -27,6 +27,7 @@ Chaque **fiche** est organisée par:
 - **Titre**, ex: “Cerveau”, “Hypertension Intra Crânienne” etc…
 - **Tags**: spécialité, semestre, module, idée, auteur etc…
 - **Dossier**: par **spécialité** ou thématique. Les ressources utilisées (schéma, image, etc…) sont trouvables dans le dossier **Ressource**.
+
 Les fiches en cours de “traitement” (sans tags, incomplète, etc…) sont quand même trouvable dans le dossier **Inbox**.
 # 🎲 Quelques notes pour commencer
 - [[Roadmap S3]]

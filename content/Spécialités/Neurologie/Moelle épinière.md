@@ -4,7 +4,7 @@ aliases:
   - spinal cord
   - ME
 created: 2026-08-11T22:49:16.685Z
-modified: 2026-12-17T14:54:39.365Z
+modified: 2026-12-24T15:34:03.245Z
 tags:
   - neuro
   - S3
@@ -134,7 +134,7 @@ La moelle épinière est fixé dans le canal rachidien par:
 - En **haut**: avec le tronc cérébral par la **jonction bulbo-médullaire**
 - En **bas**: le **filum terminal** s’attache à la face post du coccyx par le ligament coccygien
 - **Latéralement**: par les **nerfs rachidiens** engagés dans les foramens de conjugaison, et les **ligaments dentelés**
-# Anatomie Fonctionnelle | Systématisation
+# Anatomie Fonctionnelle
 La moelle épinière est constituée d’une substance grise interne, qui correspond aux corps cellulaire des nerfs qui la forme. 
 Ils donnent des axones/fibres qui remontent vers le l’extrémité céphalique: c’est la substance blanche, externe.
 ## I. Substance Grise
@@ -155,7 +155,7 @@ On aboutit à la segmentation suivante (pour les [[Voies Ascendantes|voie sensit
 - **II et III** $\leftrightarrow$ **Substance gélatineuse de Rolando**
 	$\implies$Sensibilité **thermo-algique**
 - **IV et V** $\leftrightarrow$ **Noyau propre de la tête**
-	$\implies$Sensibilité **protopathique** (tact fin)
+	$\implies$Sensibilité **protopathique** (tact grossier)
 - **VI** $\leftrightarrow$ **Noyaux de la base** (**colonne de Clarcke** et de **Betcherew**)
 	$\implies$Sensibilité **profonde inconsciente**
 Les noyaux de la motricité sont situés dans les **cornes antérieures**.
