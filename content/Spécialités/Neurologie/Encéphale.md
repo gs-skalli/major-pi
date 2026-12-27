@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-07T17:23:23.960Z
-modified: 2026-12-19T11:28:43.366Z
+modified: 2026-12-27T13:34:22.215Z
 ---
 L'encéphale désigne la partie du système nerveux central contenu à l'intérieur du [[Spécialités/Neurologie/Neurocrâne]].
 Il est constitué par: 
@@ -121,4 +121,4 @@ Les sinus sont regroupés en 2 groupes:
 > [!info] Fatigue et Effort Mental
 > Lors de l’effort cérébral, le DSC augmente, et donc le retour veineux augmente. Hors le drainage par les sinus est lent et **progressif**. C’est donc l’**augmentation du volume** des sinus qui augmente le poids du crâne et donne l’effet de “tête lourde” en fin de journée.
 # Clinique
-- [[Hyper Tension Intra Crânienne|HTIC]]
+- [[Hypertension Intra Crânienne|HTIC]]
