@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-19T11:45:50.341Z
-modified: 2026-11-15T15:21:16.558Z
+modified: 2026-12-27T14:41:02.266Z
 tags:
   - nephro
   - S2
@@ -60,9 +60,9 @@ Le rein est drainé par la **Veine Rénale**, qui prend se jette dans la veine c
 Les lymphatiques accompagnent l’artère rénale. Le rein est innervé par les nerfs du **plexus cœliaque**.
 ![[Ressources/Attachements/rein_vasc.png|481]]
 # II. Physiologie
-Faire liens dans [[Spécialités/Néphrologie/Néphron]].
+Faire liens dans [[Néphron]].
 # III. Point Clinique
 - Une fracture des cotes flottantes peut entraîner une fracture du rein.
 - Un bassinet extra-sinusal est une variante anatomique bénigne où le bassinet rénal se situe en dehors du sinus rénal, le faisant apparaître dilaté ou "globuleux" à l'imagerie
-- [[Spécialités/Néphrologie/Syndrome de la Jonction Pyélo-Urétérale]]
+- [[Syndrome de la Jonction Pyélo-Urétérale]]
 - [[Colique Néphrétique]]
