@@ -5,13 +5,16 @@ aliases:
   - AIS
   - Glucocorticoïdes
 created: 2026-09-23T18:28:41.335Z
-modified: 2026-11-15T15:21:19.237Z
+modified: 2026-12-28T15:52:10.396Z
 tags:
   - endocrino
   - inflam
 ---
 
-Les **glucocorticoïdes** sont des **anti-inflammatoire stéroïdien** sécretès par la [[Glande Surrénale]]. Ils ont une action **anti-inflammatoire**, **anti-allergique** et **immunosuppresseurs**.
+Les **glucocorticoïdes** sont des **anti-inflammatoire stéroïdien** sécretès par la [[glande surrénale]]. Ils ont une action:
+- **Anti-inflammatoire**
+- **Anti-allergique**
+- **Immunosuppresseurs**
 # I. Classification
 ## A) Endogène
  **Endogènes** (sécrétés par la corticosurrénale sous le contrôle de l'axe HH : CRH $\rightarrow$ ACTH) :

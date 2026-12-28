@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-20T17:20:10.045Z
-modified: 2026-12-27T13:11:22.340Z
+modified: 2026-12-28T12:58:03.690Z
 tags:
   - physio
   - urgence
@@ -171,10 +171,7 @@ Un trouble acido-basique mixte correspond à l’**association** de perturbation
 Un trouble acido-basique mixte correspond à l’**association** de perturbations élémentaires métaboliques et respiratoires allant dans le **sens opposé**:
 - **Acidose** respiratoire **+ Alcalose** métabolique
 - **Alcalose** respiratoire **+ Acidose** métabolique
-# IV. Conséquence
-Les modifications du $pH$ **altèrent** l’activité **métabolique** cellulaire.
-Certains systèmes sont plus sensibles à ces perturbations que d’autres: **cardiocirculatoire**, **neuromusculaire** et **digestif** (acidose = $\searrow$ contractilité cardiaque et musculaire, nausées, vomissements, etc…).
-# V. Cas Clinique
+# IV. Cas Clinique
 > [!info]- Valeurs Normales
 > - $pH_{\text{plasma}} = 7,40 \pm 0,02$
 > - $[HCO_3^-]_{\text{plasma}} = 24 \pm 2\ mmol/L$

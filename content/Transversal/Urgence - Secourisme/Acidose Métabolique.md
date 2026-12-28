@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-26T12:32:41.292Z
-modified: 2026-12-27T13:45:58.447Z
+modified: 2026-12-28T13:01:09.201Z
 tags:
   - acidose
   - urgence
@@ -61,6 +61,12 @@ Dans un contexte d’**acidose métabolique** (AM):
 	$\implies$ AM par **excès** d’ions $H+$
 -  $TA$ **normale**: anions et cations non mesurés normaux
 	$\implies$ AM par **perte de bicarbonates**
+# II. Conséquences
+Les modifications du $pH$ **altèrent** l’activité **métabolique** cellulaire.
+Certains systèmes sont plus sensibles à ces perturbations que d’autres:
+- **Cardiocirculatoire**: diminution de la réponse aux [[catécholamines]] (désensibilisation des récepteurs adrénergiques) et altère la contractilité.
+- **Neuromusculaire**: $\searrow$ contractilité musculaire
+- **Digestif**: nausées, vomissements, etc…
 # II. Traitement
 Traitement **étiologique**:
 - **Insuline** dans l’acidocétose diabétique (AM à $TA\nearrow$)

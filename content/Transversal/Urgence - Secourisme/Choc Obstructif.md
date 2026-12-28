@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-27T18:36:12.116Z
-modified: 2026-11-15T15:21:19.262Z
+modified: 2026-12-28T11:17:01.938Z
 tags:
   - choc
   - cardio
@@ -47,7 +47,7 @@ $\implies P_A\searrow$ quand la vasoconstriction **n’est plus suffisante** pou
 >Donc l’hypotension artérielle est un **signe tardif** du choc!
 
 > [!error] Hypotension
-> Un patient choqué et en hypotension doit être traité immédiatement et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
+> Un patient **choqué** et en **hypotension** doit être traité **immédiatement** et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
 
 - Dans une embolie pulmonaire, la **pression de remplissage** du cœur droit est **augmentée**, puisque l’artère pulmonaire est “bouchée”
 - La pression de remplissage gauche est diminuée voire normale
@@ -78,7 +78,7 @@ $\implies P_A\searrow$ quand la vasoconstriction **n’est plus suffisante** pou
 → On drainera le liquide par insertion d’un cathéter en **sous xyphoïdien**.
 # Récapitulatif
 
-| Type de choc                  | $Q_T$      | Pressions Dte (OD et VD) | Pressions Gche (OG et VG) | $RVS$      |
-| ----------------------------- | ---------- | ------------------------ | ------------------------- | ---------- |
-| **Obstructif** par EP         | $\searrow$ | $\nearrow$               | $\searrow$                | $\nearrow$ |
-| **Obstructif** par Tamponnade | $\searrow$ | $\nearrow$               | $\nearrow$                | $\nearrow$ |
+| Type de choc                      | $Q_T$      | Pressions Dte (OD et VD) | Pressions Gche (OG et VG) | $RVS$      |
+| --------------------------------- | ---------- | ------------------------ | ------------------------- | ---------- |
+| **Obstructif** par **EP**         | $\searrow$ | $\nearrow$               | $\searrow$                | $\nearrow$ |
+| **Obstructif** par **Tamponnade** | $\searrow$ | $\nearrow$               | $\nearrow$                | $\nearrow$ |

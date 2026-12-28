@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-13T13:35:27.029Z
-modified: 2026-11-15T15:21:19.275Z
+modified: 2026-12-28T11:03:15.135Z
 tags:
   - choc
   - cardio
@@ -42,7 +42,7 @@ $\implies P_A\searrow$ quand la vasoconstriction **n’est plus suffisante** pou
 >Donc l’hypotension artérielle est un **signe tardif** du choc!
 
 > [!error] Hypotension
-> Un patient choqué et en hypotension doit être traité immédiatement et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
+> Un patient **choqué** et en **hypotension** doit être traité **immédiatement** et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
 
 - Dans un choc hypovolémique, les pressions de remplissage (droite et gauches) sont diminués.
 # Récapitulatif:

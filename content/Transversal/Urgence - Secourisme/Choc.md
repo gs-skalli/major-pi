@@ -4,12 +4,13 @@ aliases:
   - ICA
   - insuffisance circulatoire aigue
 created: 2026-09-10T16:11:39.179Z
-modified: 2026-11-15T15:21:19.282Z
+modified: 2026-12-28T11:50:38.676Z
 tags:
   - choc
   - urgence
   - casclinique
   - S3
+  - ICA
 ---
 
 L’état de choc est une **insuffisance circulatoire aiguë** (ICA), responsable d’un déséquilibre entre les apports et les besoins tissulaires en O2 → **Besoin > Apport**→ **hypoxie tissulaire** = un manque d’oxygène au niveau des cellules (soit pas assez, soit ils n’arrivent pas à l’utiliser).
@@ -18,7 +19,7 @@ L’état de choc est une **insuffisance circulatoire aiguë** (ICA), responsabl
 # I. Physiologie
 L’oxygénation tissulaire dépend de plusieurs déterminants:
 - **Transport artériel de l’O2**
-- **Consommation et donc Extraction tissulaire**
+- **Consommation** et donc **Extraction tissulaire**
 
 > [!NOTE]+ Transport artériel en oxygène
 > $TaO_2 = Q_T\cdot CaO_2$
@@ -30,7 +31,7 @@ L’oxygénation tissulaire dépend de plusieurs déterminants:
 > $0,003$: Coefficient de solubilité de l’$O_2$ dans le sang
 
 Au repos, $TaO_2 = 1L/min$ (cf. [[Cardiologie Cheat Sheet]]).
-Les **besoins métaboliques de base** d’un adulte sont de 250mL
+Les **besoins métaboliques de base** d’un adulte sont de $250\ mL$
 
 > [!NOTE]+ Extraction tissulaire de l’oxygène
 > $EO_2 = \frac{VO_2}{TaO_2}$
@@ -66,14 +67,14 @@ La variation de la pression pulsée n’est **pas** un signe tardif du choc:
 Ex: dans le **choc distributif** les resistances vasculaires s’effondrent, et la $P_P$ s’élargie.
 ### B) Métabolisme anaérobie
 En choc, donc en hypoxie tissulaire (anaérobiose), le manque d’oxygène entraîne le métabolisme à produire de l’énergie par anaérobie soit la production d’**acide lactique**.
->Le taux de normal d’acide lactique dans le sang est de $2 mmol/L$.
+>Le taux de normal d’acide lactique dans le sang est de $2\ mmol/L$.
 
 ![[Ressources/Attachements/Lactate_TAO2.png|492]]
 ### C) Altération de la perfusion des organes
 En EdC tout les tissus sont mal perfusés à des échelles différentes.
 L’hypoxie cause des symptômes **facilement et immédiatement** évaluables cliniquement:
 - **Cerveau**: altération de l’état mental (= somnolence, confusion, agitation, colère etc…)
-- **Peau**: **marbrures** (tâches violacées imitant les veines, voir photo), froideur, augmentation du temps de recoloration capillaire etc…
+- **Peau**: **marbrures** (tâches violacées imitant les veines, voir photo), froideur, augmentation du **temps de recoloration capillaire** etc…
 ![[Ressources/Attachements/marbrures.png|371]]
 
 Et d’autres symptômes moins directement évaluables cliniquement:
@@ -84,11 +85,13 @@ Et d’autres symptômes moins directement évaluables cliniquement:
 > Circonstances du choc + Critères + Examen Clinique $\implies$ Etat de Choc
 
 # III. Classification et Type de chocs
-On distingue plusieurs type de chocs en fonction des causes/circonstances du choc et paramètres hémodynamiques:
+On distingue plusieurs type de chocs en fonction des **causes**/circonstances du choc et **paramètres hémodynamiques**:
 - **[[Choc Hypovolémique]]**
 - **[[Choc Cardiogénique]]**
 - **[[Choc Obstructif]]**
 - **[[Choc Distributif ]]**
+
+Le choc **quantitatif** regroupe les chocs hypovolémique, cardiogénique et obstructif, caractérisés par une baisse du débit cardiaque et donc du transport artériel en O2.
 ### Paramètres hémodynamiques:
 
 | Type de choc      | $Q_T$      | Pressions Dte (OD et VD) | Pressions Gche (OG et VG) | $RVS$              |
@@ -103,7 +106,7 @@ On distingue plusieurs type de chocs en fonction des causes/circonstances du cho
 ![[Ressources/Attachements/ecchymose.png|363]]
 
 - Il est agité, ses genoux sont marbrés et froids
-- Sa $P_A = 80 / 60 mmHg$, sa $Fc = 130$ $battements /min$
+- Sa $P_A = 80 / 60\ mmHg$, sa $Fc = 130$ $battements /min$
 - $P_A$ basse donc choc **décompensé** $\implies$ Ca fait plusieurs heures que le patient est en choc
 - Dosage du lactate sanguin = $4 mmol/L$
 
@@ -114,4 +117,4 @@ On distingue plusieurs type de chocs en fonction des causes/circonstances du cho
 
 $\implies$ Choc **hypovolémique par hémorragie interne**
 
-- Le jeune patient a été immédiatement emmené au bloc opératoire avec transfusion sanguine et ablation de la rate (il sera immunodéprimé tout sa vie)
+- Le jeune patient a été immédiatement emmené au bloc opératoire avec transfusion sanguine et ablation de la rate (il sera immunodéprimé à vie)

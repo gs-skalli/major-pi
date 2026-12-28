@@ -3,7 +3,7 @@ publish: true
 aliases:
   - IRA
 created: 2026-09-17T17:12:34.841Z
-modified: 2026-11-15T15:21:19.297Z
+modified: 2026-12-28T16:06:33.300Z
 tags:
   - urgence
   - nephro
@@ -41,13 +41,12 @@ Elle même dépend de:
 Le rein est capable d’autorégulation intrinsèque pour des $\Delta P_A$ (A rénale) entre $80$-$180mmHg$.
 # II. Classification des IRA
 En fonction de leur causes on peut définir 3 types d’IRAs:
-- **Pré rénale**: Le disfonctionnement n’est pas lié au système urinaire
-- **Rénale**: Le disfonctionnement est directement rénal
-- **Post Rénale**: Le disfonctionnement est en aval de la filtration rénale.
-
+- **Pré rénale** ou **fonctionelle**: Le disfonctionnement n’est pas lié au système urinaire
+- **Rénale** ou **organique**: Le disfonctionnement est directement rénal
+- **Post Rénale** ou **obstructive**: Le disfonctionnement est en aval de la filtration rénale.
 ## A) IRA Pré rénale (ou fonctionnelle)
 ### 1. Mécanisme
-Elle est secondaire à une baisse du flux sanguin rénal = toute **hypovolémies** (diarrhées, vomissement, hémorragies, blocage des A rénales etc…)
+Elle est secondaire à une baisse du **flux sanguin rénal** = toute **hypovolémies** (diarrhées, vomissement, hémorragies, blocage des A rénales etc…)
 $\implies P_{CG}\searrow \implies FG\searrow$.
 
 Cette baisse de pression est corrigé par:
@@ -57,12 +56,12 @@ Cette baisse de pression est corrigé par:
 L’IRA survient quand la régulation intrinsèque et extrinsèque n’est **plus suffisante** (hypoperfusion sévère) pour maintenir une $P_A$ moyenne adéquate: $P_A \lt 80mmHg$.
 
 > [!warning]+ AINS, IEC et ARA II
-> Les Anti-inflammatoire Non Stéroïdien, Inhibiteurs de l’Enzyme de Conversion et Antagonistes de Récepteurs de l’AT II (sartans) sont des **contre indications absolues** pour les patients en IRA fonctionnelle:
+> Les Anti-inflammatoire Non Stéroïdien ([[Anti-Inflammatoire Non Stéroïdien|AINS]]), Inhibiteurs de l’Enzyme de Conversion et Antagonistes de Récepteurs de l’$AT_{II}$ (sartans) sont des **contre indications absolues** pour les patients en IRA fonctionnelle:
 > - Les AINS inhibent les prostaglandines vasodilatrices de l’AA → VasoC AA
-> - Les IEC bloquent l’activation d’AT I en AT II
-> - Les ARA II bloquent les récepteurs $AT_1$ → VasoD AE
+> - Les IEC bloquent l’activation d’$AT_I$ en $AT_{II}$
+> - Les ARA II bloquent les récepteurs $AT_I$ → VasoD AE
 > 
-> Ils empêchent la régulation rénale et peut causer une nécrose papillaire:
+> Ils empêchent la régulation rénale et peut causer une **nécrose papillaire**:
 > Sujet agé: **diabétique** ([[Microangiopathies diabétique]]) + **HTA** ([[Athérosclérose]]), prend souvent des IEC/ARA II. Si on donne **AINS**: effet cumulatif avec autres médicaments et plus de perfusion → **Nécrose papillaire**, donc contre indication absolue
 
 L’IRA fonctionnelle est **réversible** rapidement quand la perfusion reprend (therapie = remplissage vasculaire.
@@ -103,7 +102,7 @@ L’IRA organique est un disfonctionnement par lésion du rein, le plus souvent 
 	
 6. **Rétrodiffusion du filtrat glomérulaire** vers capillaires péritubulaire $\implies$**[[Oligurie]]**
 	
-7. **Reprogrammation métabolique**, économie d’énergie (glycolyse) qui perdure dans le temps provoque fibroses = **[[Insuffisance Rénale Chronique]]**
+7. **Reprogrammation métabolique**, économie d’énergie (glycolyse) qui perdure dans le temps provoque **fibroses** = **[[Insuffisance Rénale Chronique]]**
 	![[Ressources/Attachements/IRA_metabolisme_cellulaire.png|592]]
 
 NTA se fait en 3 phases:
@@ -119,7 +118,7 @@ Les IRA organiques sont causés par des lésions rénales telles que:
 - **Nécroses papillaire**: [[Microangiopathies diabétique]]
 
 La NTA peut notamment être provoquée par:
-- Etats de choc, le plus souvent un [[Choc Septique|sepsis]]
+- Etats de **choc**, le plus souvent un [[Choc Septique|sepsis]]
 - Rhabdomyolyse
 - Hémolyse: libération massive d’hémoglobine, toxique pour épithélium tubulaire → VasoC locale
 - Intoxication: endogène (ex: acide urique, hémolyse etc…) ou exogène (produits de contrastes, aminoglycosides etc…)
@@ -131,10 +130,10 @@ La NTA peut notamment être provoquée par:
 
 > [!info] Approche Clinique
 > On doit d’**abord** éliminer le diagnostic post rénal, puisque la réhydratation aggrave les problèmes de miction (distension brutale des voies urinaires, risque de rupture):
-> → On cherche la rétention aiguë d’abord par interrogatoire puis cliniquement ( globe vésical ou distention de la vessie palpable), sinon par sondage vésical.
+> → On cherche la rétention aiguë d’abord par interrogatoire puis cliniquement (globe vésical ou distention de la vessie palpable), sinon par sondage vésical.
 Elle est secondaire à un obstacle dans les voies excrétrices rénales (uretères, vessie, urètre).
 ### 1. Mécanisme
-- Obstruction, donc pression en amont de l’obstacle augmente
+- **Obstruction**, donc pression en amont de l’obstacle augmente
 - $P_{EB}\nearrow \implies DFG\searrow$
 - Le rein est sain dans un premier temps
 - Fonction rénale inopérant par interruption du flux urinaire
@@ -143,10 +142,10 @@ Elle est secondaire à un obstacle dans les voies excrétrices rénales (uretèr
 - Au stade d’anurie, les urines stagnent donc risque d’infection et de **Pyélonéphrite**
 ### 2. Causes
 Les IRA post rénales sont secondaire à des obstructions notamment causés par:
-- Compression: tumeur pelvienne
-- Obstacles cervicoprostatiques: hypertrophie bégnine de la prostate (HBP), cancer de la prostate, sclérose du col de l’utérus etc…
-- Obstacle urétral (par sténose)
-- Calculs ou lithiases
+- **Compression**: tumeur pelvienne
+- **Obstacles cervicoprostatiques**: hypertrophie bégnine de la prostate (HBP), cancer de la prostate, sclérose du col de l’utérus etc…
+- Obstacle **urétral** (par sténose)
+- Calculs ou **lithiases**
 
 > [!info] IRA Obstructive
 > L’obstruction ne cause une IRA que si:
@@ -164,7 +163,7 @@ Les IRA post rénales sont secondaire à des obstructions notamment causés par:
 # III. Clinique
 ## A) Conséquences
 ### 1. Oligo/Anurie
-- Diurèse $\lt 20ml/h$
+- **Diurèse** $\lt 20ml/h$
 ### 2. Rétention Azotée
 Accumulation anormale de déchets de dégradation azotés dans le sang: urée, créatinine, acide urique etc…
 #### $\uparrow$ Urée sanguine
@@ -176,24 +175,24 @@ Accumulation anormale de déchets de dégradation azotés dans le sang: urée, c
 #### Inflation hydrique
 - Syndrome **Œdémateux**: Œdème néphrogénique du poumon (devient noyé = patient **orthopnéïque**)
 #### Hyperkaliémie
-- La plus grave → troubles du rythmes et conduction du cœur
+- La plus grave: troubles du **rythmes** et **conduction** du cœur
 - Incapacité d’élimination rénale
 - Hyper catabolisme: libération de $K^+$ à partir des cellules lysés/nécrosés
-- **Acidose**: Transfert $K^+ \leftrightharpoons H^+$ des cellules vers le sang (acidose cellulaire)
+- [[Acidose Métabolique|Acidose]]: Transfert $K^+ \leftrightharpoons H^+$ des cellules vers le sang (acidose cellulaire)
 #### Hyponatrémie
 - Dilution
 - Déplétion
 
 > [!info] Approche Clinique
-> Le premier réflexe avec un patient en IRA et d’évaluer l’acidose et l’hyperkalième:
-> - ECG pour les troubles du rythmes
-> - Gazométrie pour l’acidose métabolique
+> Le premier réflexe avec un patient en IRA et d’évaluer l’**acidose** et l’**hyperkalième**:
+> - **ECG** pour les troubles du rythmes
+> - **Gazométrie** pour l’acidose métabolique
 ### 4. Toxine
 - Accumulation des toxines
 - **Encéphalopathie Urémique**
-## B) Remarques Clinique
-Approche clinique
-- On doit d’**abord** éliminer le diagnostic post rénal: la réhydratation aggrave les problèmes de miction (distension brutale des voies urinaires, risque de rupture):
+## B) Approche Clinique
+Approche clinique:
+- On doit **d’abord éliminer le diagnostic **post rénal**: la réhydratation aggrave les problèmes de miction (distension brutale des voies urinaires, risque de rupture):
 	1. Chercher une rétention aiguë d’abord par interrogatoire puis cliniquement (recherche du globe vésical), sinon par sondage vésical
 - Examen clinique du [[Choc]] (temps de recoloration etc…) et interrogatoire
 - **ECG** et **Gazométrie** pour évaluer l’acidose et l’hyperkaliémie

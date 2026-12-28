@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-27T09:46:28.942Z
-modified: 2026-12-27T13:45:58.373Z
+modified: 2026-12-28T13:19:35.573Z
 tags:
   - urgence
   - acidose
@@ -30,6 +30,16 @@ Elle peut être accompagnée (ou non) d’une **augmentation compensatrice** du 
 > - **Hyperventilation alvéolaire** $= P_aCO_2 \searrow =$ **Hypocapnie** ($<35\ mmHg$)
 
 L’acidose respiratoire est caractérisée par une **hypercapnie** synonyme d’une **hypoventilation alvéolaire**.
+
+
+> [!info] Effet Bohr
+> ![[Ressources/Attachements/Pasted image 20261228130708.png|400]]
+> *Courbe de dissociation oxygène-hémoglobine*
+> L'**effet Bohr** est la **diminution de l'affinité** de l'hémoglobine pour l'oxygène ($O_2$) lors d'une $\nearrow P_aCO_2$ ou d'une $\searrow pH$:
+> La courbe se **décale vers la droite** (voir courbe rouge), donc à $P_aO_2$ égale, l'$Hb$ retient encore moins l'$O_2$.
+> $\implies$ L’oxygène est libéré plus facilement vers les tissus.
+
+Lors d'une acidose respiratoire, l'**effet Bohr** s'accentue (la courbe de dissociation se décale vers la droite) $\implies$Facilite la **libération** d'O₂ vers les tissus.
 
 L’**hypoventilation alvéolaire** peut être causée par:
 - **Dépression** des centres respiratoires (ex: comas)

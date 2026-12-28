@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-27T12:55:16.817Z
-modified: 2026-11-15T15:21:19.250Z
+modified: 2026-12-28T11:55:26.859Z
 tags:
   - choc
   - cardio
@@ -21,6 +21,7 @@ Aux urgences/réanimation, il est exploré par **échographie** cardiaque avec l
 	![[Ressources/Attachements/echo_cardiaque_choc_cardiogenique.png|512]]
 - Coupe **petit axe** (sur le sternum) pour observer les ventricule:
 	![[Ressources/Attachements/Capture d'écran 2026-09-27 181639 1.png|464]]
+	>**NB**: L’épanchement péricardique est une cause du [[choc obstructif]] **≠** cardiogénique!! (l’image ci-dessus illustre juste la coupe petit axe)
 # Mécanisme:
 Le choc cardiogénique est une défaillance de la pompe $\implies VES\searrow$
 Le volume sanguin circulant n’est pas diminué ($\neq$ [[Choc Hypovolémique]])
@@ -51,9 +52,14 @@ $\implies P_A\searrow$ quand la vasoconstriction **n’est plus suffisante** pou
 >Donc l’hypotension artérielle est un **signe tardif** du choc!
 
 > [!error] Hypotension
-> Un patient choqué et en hypotension doit être traité immédiatement et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
+> Un patient **choqué** et en **hypotension** doit être traité **immédiatement** et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
 
 - Dans un choc cardiogénique, les **pressions de remplissage** (droite et gauches) sont **très augmentés**, puisque le cœur n’arrive pas à éjecter le sang qui fait pression sur les cavités.
+
+> [!info]- Rappel Pression pulsée (ou différenciée)
+> $P_P = PAS - PAD$
+> $PAS$: Pression artérielle systolique
+- La $P_P$ est **pincée**
 # Récapitulatif:
 | Type de choc      | $Q_T$      | Pressions Dte (OD et VD) | Pressions Gche (OG et VG) | $RVS$      |
 | ----------------- | ---------- | ------------------------ | ------------------------- | ---------- |

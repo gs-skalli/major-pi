@@ -4,7 +4,7 @@ aliases:
   - choc anaphylactique
   - choc septique
 created: 2026-09-28T11:02:56.198Z
-modified: 2026-11-15T15:21:19.256Z
+modified: 2026-12-28T11:23:37.461Z
 tags:
   - choc
   - urgence
@@ -35,7 +35,7 @@ Importante **vasodilatation** et résistances **effondrées** $\implies RVS\sear
 >Donc l’hypotension artérielle est un **signe tardif** du choc!
 
 > [!error] Hypotension
-> Un patient choqué et en hypotension doit être traité immédiatement et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
+> Un patient **choqué** et en **hypotension** doit être traité **immédiatement** et le pronostic du choc dépend souvent de la rapidité de prise en charge du patient.
 
 > [!info]- Rappel Pression pulsée (ou différenciée)
 > $P_P = PAS - PAD$
@@ -49,7 +49,7 @@ $\implies EO_2\searrow$
 - Dans un choc septique, les **pressions de remplissage** (droite et gauches) sont variables.
 - Le choc septique est **progressive** (plusieurs heures à plusieurs jours)
 ## 2. Choc Anaphylactique
-Le choc septique est secondaire à une **réaction immunitaire à un allergène**:
+Le choc anaphylactique est secondaire à une **réaction immunitaire à un allergène**:
 Elle provoque une libération massive d’**histamine**.
 **Perméabilité cellulaire** $\nearrow$ (œdèmes), **vasodilatation** et résistances **effondrées** 
 $\implies RVS\searrow\searrow$ 
