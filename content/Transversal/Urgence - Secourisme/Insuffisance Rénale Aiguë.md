@@ -3,7 +3,7 @@ publish: true
 aliases:
   - IRA
 created: 2026-09-17T17:12:34.841Z
-modified: 2026-12-28T16:06:33.300Z
+modified: 2026-12-28T16:18:35.281Z
 tags:
   - urgence
   - nephro
@@ -38,7 +38,7 @@ Elle même dépend de:
 >- intrinsèque (autorégulation) → myogènique ou tubuloglomérulaire (cf. [[Autorégulation Rénale]]), production de prostaglandines (VasoD AA) etc…
 >- ou extrinsèque (neurohormone) → [[Système Rénine Angiotensine Aldostérone|SRAA]], sympathique, substances vasoactives etc…
 
-Le rein est capable d’autorégulation intrinsèque pour des $\Delta P_A$ (A rénale) entre $80$-$180mmHg$.
+Le rein est capable d’**autorégulation** intrinsèque pour des $\Delta P_A$ (A rénale) entre $80-180\ mmHg$.
 # II. Classification des IRA
 En fonction de leur causes on peut définir 3 types d’IRAs:
 - **Pré rénale** ou **fonctionelle**: Le disfonctionnement n’est pas lié au système urinaire
